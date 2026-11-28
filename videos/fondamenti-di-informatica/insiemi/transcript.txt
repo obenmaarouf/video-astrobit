@@ -1,0 +1,25 @@
+[00:00.0] Allora ragazzi, oggi parliamo di insieme e diamo subito una definizione, cos 'è un
+[00:05.2] insieme? È una collezione di elementi, semplicemente, che può essere, appunto, elementi di qualunque
+[00:12.2] tipo,
+[00:14.7] quindi numeri, oggetti,
+[00:18.3] boh, stringe, colori, tutto quello che vogliamo.
+[00:23.1] Quando è che si dice che due insieme sono uguali? Si hanno gli stessi
+[00:27.4] elementi, anche se compaiono in ordine diverse, ovviamente, quindi non contano le ripedizioni.
+[00:34.8] Si può definire in due modi un insieme in maniera estenzionale oppure intenzionale. Estenzionale
+[00:40.4] significa che andiamo a eumerare tutti gli elementi che appartengono all 'insieme, ad esempio,
+[00:46.8] x uguale a bc è un 'ennumberazione oppure intenzionale, ovvero diciamo che l 'insieme
+[00:52.6] x grande è uguale all 'insieme degli x tali che rispettano una certa proprietà
+[00:58.6] pdx, che potrebbe essere, per esempio,
+[01:01.5] pdx potrebbe essere x e pari.
+[01:05.6] Poi, cardinalità, si riferisceivasce al numero di elementi che appartengono all 'insieme, ovviamente, elementi
+[01:15.7] distinti, per quello che abbiamo detto prima.
+[01:18.8] Sotto insieme,
+[01:21.1] che significa? Vuol dire che se a è sotto insieme di b, allora, significa
+[01:26.7] che ogni elemento di a sta anche in b
+[01:29.4] e sotto insieme proprio significa che vale anche che a è diverso da b.
+[01:35.0] perché banalmente potrebbero essere due uguali, due insieme potrebbero essere uguali, anche se sono
+[01:42.0] sotto insieme.
+[01:45.7] Quindi per il ripilogando abbiamo detto che un insieme è una collezione di elementi,
+[01:50.0] abbiamo due modi per descriverla, abbiamo parlato della cardinalità che è il numero di
+[01:54.8] elementi che compongono un insieme e del sotto insieme
+[02:02.0] come appunto un insieme che è contenuto all 'interno di un altro.

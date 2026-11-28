@@ -1,0 +1,8757 @@
+[
+  {
+    "word": "Hello",
+    "start": 0.0,
+    "end": 1.52
+  },
+  {
+    "word": "Mundo!",
+    "start": 1.52,
+    "end": 1.92
+  },
+  {
+    "word": "Oggi",
+    "start": 2.52,
+    "end": 2.86
+  },
+  {
+    "word": "vorrei",
+    "start": 2.86,
+    "end": 3.1
+  },
+  {
+    "word": "parlare",
+    "start": 3.1,
+    "end": 3.54
+  },
+  {
+    "word": "di",
+    "start": 3.54,
+    "end": 3.86
+  },
+  {
+    "word": "affidabilità",
+    "start": 3.86,
+    "end": 4.76
+  },
+  {
+    "word": "nei",
+    "start": 4.76,
+    "end": 5.26
+  },
+  {
+    "word": "database,",
+    "start": 5.26,
+    "end": 5.7
+  },
+  {
+    "word": "in",
+    "start": 6.56,
+    "end": 6.7
+  },
+  {
+    "word": "particolare",
+    "start": 6.7,
+    "end": 7.38
+  },
+  {
+    "word": "cosa",
+    "start": 7.38,
+    "end": 8.5
+  },
+  {
+    "word": "succede",
+    "start": 8.5,
+    "end": 9.24
+  },
+  {
+    "word": "ai",
+    "start": 9.24,
+    "end": 9.66
+  },
+  {
+    "word": "dati",
+    "start": 9.66,
+    "end": 10.1
+  },
+  {
+    "word": "quando",
+    "start": 10.1,
+    "end": 10.46
+  },
+  {
+    "word": "c",
+    "start": 10.46,
+    "end": 10.68
+  },
+  {
+    "word": "'è",
+    "start": 10.68,
+    "end": 10.72
+  },
+  {
+    "word": "un",
+    "start": 10.72,
+    "end": 10.86
+  },
+  {
+    "word": "guasto,",
+    "start": 10.86,
+    "end": 11.28
+  },
+  {
+    "word": "ad",
+    "start": 11.96,
+    "end": 12.12
+  },
+  {
+    "word": "esempio",
+    "start": 12.12,
+    "end": 12.46
+  },
+  {
+    "word": "se",
+    "start": 12.46,
+    "end": 12.66
+  },
+  {
+    "word": "salta",
+    "start": 12.66,
+    "end": 12.94
+  },
+  {
+    "word": "la",
+    "start": 12.94,
+    "end": 13.06
+  },
+  {
+    "word": "corrente?",
+    "start": 13.06,
+    "end": 13.4
+  },
+  {
+    "word": "Immagina",
+    "start": 15.940000000000003,
+    "end": 16.78
+  },
+  {
+    "word": "di",
+    "start": 16.78,
+    "end": 17.38
+  },
+  {
+    "word": "voler",
+    "start": 17.38,
+    "end": 17.7
+  },
+  {
+    "word": "spostare",
+    "start": 17.7,
+    "end": 18.44
+  },
+  {
+    "word": "100€",
+    "start": 18.44,
+    "end": 19.4
+  },
+  {
+    "word": "dal",
+    "start": 19.4,
+    "end": 19.64
+  },
+  {
+    "word": "conto",
+    "start": 19.64,
+    "end": 20.1
+  },
+  {
+    "word": "corrente",
+    "start": 20.1,
+    "end": 20.52
+  },
+  {
+    "word": "A",
+    "start": 20.52,
+    "end": 20.88
+  },
+  {
+    "word": "al",
+    "start": 20.88,
+    "end": 21.38
+  },
+  {
+    "word": "conto",
+    "start": 21.38,
+    "end": 21.72
+  },
+  {
+    "word": "corrente",
+    "start": 21.72,
+    "end": 22.1
+  },
+  {
+    "word": "B.",
+    "start": 22.1,
+    "end": 22.44
+  },
+  {
+    "word": "Premi",
+    "start": 22.44,
+    "end": 23.62
+  },
+  {
+    "word": "il",
+    "start": 23.62,
+    "end": 23.74
+  },
+  {
+    "word": "tasto",
+    "start": 23.74,
+    "end": 24.16
+  },
+  {
+    "word": "conferma",
+    "start": 24.16,
+    "end": 25.0
+  },
+  {
+    "word": "e",
+    "start": 25.0,
+    "end": 25.5
+  },
+  {
+    "word": "in",
+    "start": 25.5,
+    "end": 25.56
+  },
+  {
+    "word": "quell",
+    "start": 25.56,
+    "end": 25.76
+  },
+  {
+    "word": "'istante,",
+    "start": 25.76,
+    "end": 26.22
+  },
+  {
+    "word": "nel",
+    "start": 26.6,
+    "end": 26.88
+  },
+  {
+    "word": "datacenter",
+    "start": 26.88,
+    "end": 27.4
+  },
+  {
+    "word": "della",
+    "start": 27.4,
+    "end": 27.66
+  },
+  {
+    "word": "banca,",
+    "start": 27.66,
+    "end": 28.08
+  },
+  {
+    "word": "salta",
+    "start": 28.5,
+    "end": 28.76
+  },
+  {
+    "word": "la",
+    "start": 28.76,
+    "end": 28.88
+  },
+  {
+    "word": "corrente.",
+    "start": 28.88,
+    "end": 29.3
+  },
+  {
+    "word": "Quindi",
+    "start": 30.84,
+    "end": 31.5
+  },
+  {
+    "word": "al",
+    "start": 31.5,
+    "end": 31.7
+  },
+  {
+    "word": "riavvio",
+    "start": 31.7,
+    "end": 32.1
+  },
+  {
+    "word": "questi",
+    "start": 32.1,
+    "end": 32.6
+  },
+  {
+    "word": "100€",
+    "start": 32.6,
+    "end": 33.3
+  },
+  {
+    "word": "dove",
+    "start": 33.3,
+    "end": 33.5
+  },
+  {
+    "word": "sono",
+    "start": 33.5,
+    "end": 33.78
+  },
+  {
+    "word": "finiti,",
+    "start": 33.78,
+    "end": 34.22
+  },
+  {
+    "word": "sono",
+    "start": 34.34,
+    "end": 34.44
+  },
+  {
+    "word": "sul",
+    "start": 34.44,
+    "end": 34.64
+  },
+  {
+    "word": "conto",
+    "start": 34.64,
+    "end": 34.94
+  },
+  {
+    "word": "corrente",
+    "start": 34.94,
+    "end": 35.3
+  },
+  {
+    "word": "A,",
+    "start": 35.3,
+    "end": 35.62
+  },
+  {
+    "word": "sono",
+    "start": 35.78,
+    "end": 35.86
+  },
+  {
+    "word": "andati",
+    "start": 35.86,
+    "end": 36.14
+  },
+  {
+    "word": "su",
+    "start": 36.14,
+    "end": 36.36
+  },
+  {
+    "word": "B,",
+    "start": 36.36,
+    "end": 36.62
+  },
+  {
+    "word": "oppure",
+    "start": 36.86,
+    "end": 37.12
+  },
+  {
+    "word": "sono",
+    "start": 37.12,
+    "end": 37.3
+  },
+  {
+    "word": "spariti?",
+    "start": 37.3,
+    "end": 37.76
+  },
+  {
+    "word": "La",
+    "start": 39.12,
+    "end": 39.28
+  },
+  {
+    "word": "risposta",
+    "start": 39.28,
+    "end": 39.82
+  },
+  {
+    "word": "ovviamente",
+    "start": 39.82,
+    "end": 40.68
+  },
+  {
+    "word": "è",
+    "start": 40.68,
+    "end": 41.0
+  },
+  {
+    "word": "una",
+    "start": 41.0,
+    "end": 41.16
+  },
+  {
+    "word": "sola,",
+    "start": 41.16,
+    "end": 41.54
+  },
+  {
+    "word": "il",
+    "start": 42.02,
+    "end": 42.36
+  },
+  {
+    "word": "bonifico",
+    "start": 42.36,
+    "end": 43.12
+  },
+  {
+    "word": "o",
+    "start": 43.12,
+    "end": 43.5
+  },
+  {
+    "word": "è",
+    "start": 43.5,
+    "end": 43.62
+  },
+  {
+    "word": "avvenuto",
+    "start": 43.62,
+    "end": 44.0
+  },
+  {
+    "word": "tutto",
+    "start": 44.0,
+    "end": 44.4
+  },
+  {
+    "word": "oppure",
+    "start": 44.4,
+    "end": 45.36
+  },
+  {
+    "word": "non",
+    "start": 45.36,
+    "end": 45.5
+  },
+  {
+    "word": "è",
+    "start": 45.5,
+    "end": 45.64
+  },
+  {
+    "word": "avvenuto",
+    "start": 45.64,
+    "end": 45.92
+  },
+  {
+    "word": "per",
+    "start": 45.92,
+    "end": 46.14
+  },
+  {
+    "word": "niente?",
+    "start": 46.14,
+    "end": 46.6
+  },
+  {
+    "word": "E",
+    "start": 47.6,
+    "end": 48.06
+  },
+  {
+    "word": "da",
+    "start": 48.06,
+    "end": 48.16
+  },
+  {
+    "word": "qui",
+    "start": 48.16,
+    "end": 48.32
+  },
+  {
+    "word": "ci",
+    "start": 48.32,
+    "end": 48.5
+  },
+  {
+    "word": "colleghiamo",
+    "start": 48.5,
+    "end": 49.06
+  },
+  {
+    "word": "anche",
+    "start": 49.06,
+    "end": 49.38
+  },
+  {
+    "word": "a",
+    "start": 49.38,
+    "end": 49.62
+  },
+  {
+    "word": "cos",
+    "start": 49.62,
+    "end": 49.78
+  },
+  {
+    "word": "'è",
+    "start": 49.78,
+    "end": 49.94
+  },
+  {
+    "word": "una",
+    "start": 49.94,
+    "end": 50.06
+  },
+  {
+    "word": "transazione,",
+    "start": 50.06,
+    "end": 50.8
+  },
+  {
+    "word": "ovvero",
+    "start": 51.52,
+    "end": 52.26
+  },
+  {
+    "word": "una",
+    "start": 52.26,
+    "end": 52.6
+  },
+  {
+    "word": "transazione",
+    "start": 52.6,
+    "end": 53.48
+  },
+  {
+    "word": "è",
+    "start": 53.48,
+    "end": 54.46
+  },
+  {
+    "word": "una",
+    "start": 54.46,
+    "end": 54.64
+  },
+  {
+    "word": "sequenza",
+    "start": 54.64,
+    "end": 55.24
+  },
+  {
+    "word": "di",
+    "start": 55.24,
+    "end": 55.44
+  },
+  {
+    "word": "operazioni",
+    "start": 55.44,
+    "end": 56.2
+  },
+  {
+    "word": "indivisibili,",
+    "start": 56.2,
+    "end": 57.86
+  },
+  {
+    "word": "ovvero",
+    "start": 58.44,
+    "end": 59.24
+  },
+  {
+    "word": "che",
+    "start": 59.24,
+    "end": 59.5
+  },
+  {
+    "word": "devono",
+    "start": 59.5,
+    "end": 59.8
+  },
+  {
+    "word": "essere",
+    "start": 59.8,
+    "end": 60.1
+  },
+  {
+    "word": "eseguite",
+    "start": 60.1,
+    "end": 60.88
+  },
+  {
+    "word": "in",
+    "start": 60.88,
+    "end": 61.18
+  },
+  {
+    "word": "modo",
+    "start": 61.18,
+    "end": 61.4
+  },
+  {
+    "word": "atomico,",
+    "start": 61.4,
+    "end": 62.1
+  },
+  {
+    "word": "dove",
+    "start": 62.42,
+    "end": 63.12
+  },
+  {
+    "word": "vale",
+    "start": 63.12,
+    "end": 63.52
+  },
+  {
+    "word": "la",
+    "start": 63.52,
+    "end": 64.36
+  },
+  {
+    "word": "proprietà",
+    "start": 64.36,
+    "end": 65.04
+  },
+  {
+    "word": "o",
+    "start": 65.04,
+    "end": 65.82
+  },
+  {
+    "word": "tutto",
+    "start": 65.82,
+    "end": 66.2
+  },
+  {
+    "word": "o",
+    "start": 66.2,
+    "end": 66.58
+  },
+  {
+    "word": "niente.",
+    "start": 66.58,
+    "end": 67.0
+  },
+  {
+    "word": "In",
+    "start": 68.7,
+    "end": 69.42
+  },
+  {
+    "word": "particolare",
+    "start": 69.42,
+    "end": 70.06
+  },
+  {
+    "word": "una",
+    "start": 70.06,
+    "end": 70.44
+  },
+  {
+    "word": "transazione",
+    "start": 70.44,
+    "end": 70.98
+  },
+  {
+    "word": "è",
+    "start": 70.98,
+    "end": 71.2
+  },
+  {
+    "word": "proprio",
+    "start": 71.2,
+    "end": 71.26
+  },
+  {
+    "word": "questo,",
+    "start": 71.26,
+    "end": 71.8
+  },
+  {
+    "word": "ovvero",
+    "start": 72.1,
+    "end": 72.48
+  },
+  {
+    "word": "una",
+    "start": 72.48,
+    "end": 72.66
+  },
+  {
+    "word": "sequenza",
+    "start": 72.66,
+    "end": 73.18
+  },
+  {
+    "word": "di",
+    "start": 73.18,
+    "end": 73.32
+  },
+  {
+    "word": "operazioni",
+    "start": 73.32,
+    "end": 73.98
+  },
+  {
+    "word": "di",
+    "start": 73.98,
+    "end": 74.42
+  },
+  {
+    "word": "lettura",
+    "start": 74.42,
+    "end": 74.78
+  },
+  {
+    "word": "e",
+    "start": 74.78,
+    "end": 74.9
+  },
+  {
+    "word": "scrittura",
+    "start": 74.9,
+    "end": 75.48
+  },
+  {
+    "word": "che",
+    "start": 75.48,
+    "end": 75.84
+  },
+  {
+    "word": "il",
+    "start": 75.84,
+    "end": 76.3
+  },
+  {
+    "word": "DBMS,",
+    "start": 76.3,
+    "end": 77.3
+  },
+  {
+    "word": "database",
+    "start": 77.78,
+    "end": 78.4
+  },
+  {
+    "word": "management",
+    "start": 78.4,
+    "end": 78.9
+  },
+  {
+    "word": "system,",
+    "start": 78.9,
+    "end": 79.74
+  },
+  {
+    "word": "tratta",
+    "start": 80.62,
+    "end": 81.28
+  },
+  {
+    "word": "come",
+    "start": 81.28,
+    "end": 81.56
+  },
+  {
+    "word": "un",
+    "start": 81.56,
+    "end": 81.88
+  },
+  {
+    "word": "'unica",
+    "start": 81.88,
+    "end": 82.18
+  },
+  {
+    "word": "unità",
+    "start": 82.18,
+    "end": 82.48
+  },
+  {
+    "word": "di",
+    "start": 82.48,
+    "end": 82.6
+  },
+  {
+    "word": "lavoro.",
+    "start": 82.6,
+    "end": 82.96
+  },
+  {
+    "word": "Quindi",
+    "start": 84.02,
+    "end": 84.02
+  },
+  {
+    "word": "ovvanno",
+    "start": 84.02,
+    "end": 84.56
+  },
+  {
+    "word": "tutte",
+    "start": 84.56,
+    "end": 84.82
+  },
+  {
+    "word": "a",
+    "start": 84.82,
+    "end": 85.06
+  },
+  {
+    "word": "buon",
+    "start": 85.06,
+    "end": 85.24
+  },
+  {
+    "word": "fine",
+    "start": 85.24,
+    "end": 85.52
+  },
+  {
+    "word": "oppure",
+    "start": 85.52,
+    "end": 86.18
+  },
+  {
+    "word": "è",
+    "start": 86.18,
+    "end": 86.46
+  },
+  {
+    "word": "come",
+    "start": 86.46,
+    "end": 86.56
+  },
+  {
+    "word": "se",
+    "start": 86.56,
+    "end": 86.74
+  },
+  {
+    "word": "nessuna",
+    "start": 86.74,
+    "end": 87.06
+  },
+  {
+    "word": "fosse",
+    "start": 87.06,
+    "end": 87.32
+  },
+  {
+    "word": "mai",
+    "start": 87.32,
+    "end": 87.62
+  },
+  {
+    "word": "stata",
+    "start": 87.62,
+    "end": 87.84
+  },
+  {
+    "word": "fatta.",
+    "start": 87.84,
+    "end": 88.42
+  },
+  {
+    "word": "Quindi",
+    "start": 89.38,
+    "end": 90.1
+  },
+  {
+    "word": "una",
+    "start": 90.1,
+    "end": 90.3
+  },
+  {
+    "word": "transazione",
+    "start": 90.3,
+    "end": 91.0
+  },
+  {
+    "word": "può",
+    "start": 91.0,
+    "end": 91.28
+  },
+  {
+    "word": "finire",
+    "start": 91.28,
+    "end": 91.6
+  },
+  {
+    "word": "in",
+    "start": 91.6,
+    "end": 91.7
+  },
+  {
+    "word": "due",
+    "start": 91.7,
+    "end": 91.82
+  },
+  {
+    "word": "modi.",
+    "start": 91.82,
+    "end": 92.48
+  },
+  {
+    "word": "Ovviene",
+    "start": 92.48,
+    "end": 93.0
+  },
+  {
+    "word": "confermata",
+    "start": 93.0,
+    "end": 93.82
+  },
+  {
+    "word": "grazie",
+    "start": 93.82,
+    "end": 94.78
+  },
+  {
+    "word": "a",
+    "start": 94.78,
+    "end": 95.1
+  },
+  {
+    "word": "un",
+    "start": 95.1,
+    "end": 95.2
+  },
+  {
+    "word": "'operazione",
+    "start": 95.2,
+    "end": 95.58
+  },
+  {
+    "word": "commit",
+    "start": 95.58,
+    "end": 96.18
+  },
+  {
+    "word": "che",
+    "start": 96.18,
+    "end": 96.4
+  },
+  {
+    "word": "vedremo",
+    "start": 96.4,
+    "end": 96.74
+  },
+  {
+    "word": "dopo",
+    "start": 96.74,
+    "end": 97.14
+  },
+  {
+    "word": "e",
+    "start": 97.14,
+    "end": 98.48
+  },
+  {
+    "word": "i",
+    "start": 98.48,
+    "end": 98.62
+  },
+  {
+    "word": "suoi",
+    "start": 98.62,
+    "end": 98.72
+  },
+  {
+    "word": "effetti",
+    "start": 98.72,
+    "end": 99.16
+  },
+  {
+    "word": "diventano",
+    "start": 99.16,
+    "end": 99.86
+  },
+  {
+    "word": "definitivi,",
+    "start": 99.86,
+    "end": 100.8
+  },
+  {
+    "word": "oppure",
+    "start": 101.48,
+    "end": 102.04
+  },
+  {
+    "word": "questa",
+    "start": 102.04,
+    "end": 102.46
+  },
+  {
+    "word": "operazione",
+    "start": 102.46,
+    "end": 102.84
+  },
+  {
+    "word": "può",
+    "start": 102.84,
+    "end": 103.1
+  },
+  {
+    "word": "essere",
+    "start": 103.1,
+    "end": 103.34
+  },
+  {
+    "word": "annullata",
+    "start": 103.34,
+    "end": 103.94
+  },
+  {
+    "word": "con",
+    "start": 103.94,
+    "end": 104.32
+  },
+  {
+    "word": "la",
+    "start": 104.32,
+    "end": 104.5
+  },
+  {
+    "word": "BORT,",
+    "start": 104.5,
+    "end": 104.86
+  },
+  {
+    "word": "ovvero",
+    "start": 105.58,
+    "end": 106.34
+  },
+  {
+    "word": "come",
+    "start": 106.34,
+    "end": 106.56
+  },
+  {
+    "word": "se",
+    "start": 106.56,
+    "end": 106.74
+  },
+  {
+    "word": "non",
+    "start": 106.74,
+    "end": 106.88
+  },
+  {
+    "word": "fosse",
+    "start": 106.88,
+    "end": 107.24
+  },
+  {
+    "word": "mai",
+    "start": 107.24,
+    "end": 107.54
+  },
+  {
+    "word": "iniziata.",
+    "start": 107.54,
+    "end": 108.18
+  },
+  {
+    "word": "Chiaramente",
+    "start": 109.2,
+    "end": 109.78
+  },
+  {
+    "word": "l",
+    "start": 109.78,
+    "end": 110.26
+  },
+  {
+    "word": "'operazione",
+    "start": 110.26,
+    "end": 110.6
+  },
+  {
+    "word": "di",
+    "start": 110.6,
+    "end": 110.76
+  },
+  {
+    "word": "abort",
+    "start": 110.76,
+    "end": 110.96
+  },
+  {
+    "word": "non",
+    "start": 110.96,
+    "end": 111.42
+  },
+  {
+    "word": "si",
+    "start": 111.42,
+    "end": 111.58
+  },
+  {
+    "word": "decide",
+    "start": 111.58,
+    "end": 111.9
+  },
+  {
+    "word": "prima",
+    "start": 111.9,
+    "end": 112.38
+  },
+  {
+    "word": "altrimenti",
+    "start": 112.38,
+    "end": 113.38
+  },
+  {
+    "word": "non",
+    "start": 113.38,
+    "end": 113.54
+  },
+  {
+    "word": "avrebbe",
+    "start": 113.54,
+    "end": 113.78
+  },
+  {
+    "word": "neanche",
+    "start": 113.78,
+    "end": 114.1
+  },
+  {
+    "word": "senso",
+    "start": 114.1,
+    "end": 114.44
+  },
+  {
+    "word": "che",
+    "start": 114.44,
+    "end": 114.54
+  },
+  {
+    "word": "partisse",
+    "start": 114.54,
+    "end": 115.2
+  },
+  {
+    "word": "una",
+    "start": 115.2,
+    "end": 115.52
+  },
+  {
+    "word": "transazione.",
+    "start": 115.52,
+    "end": 116.2
+  },
+  {
+    "word": "La",
+    "start": 117.56,
+    "end": 118.16
+  },
+  {
+    "word": "BORT",
+    "start": 118.16,
+    "end": 118.4
+  },
+  {
+    "word": "si",
+    "start": 118.4,
+    "end": 118.58
+  },
+  {
+    "word": "decide",
+    "start": 118.58,
+    "end": 118.96
+  },
+  {
+    "word": "quindi",
+    "start": 118.96,
+    "end": 119.42
+  },
+  {
+    "word": "a",
+    "start": 119.42,
+    "end": 119.78
+  },
+  {
+    "word": "runtime.",
+    "start": 119.78,
+    "end": 120.12
+  },
+  {
+    "word": "Durante",
+    "start": 120.58,
+    "end": 120.88
+  },
+  {
+    "word": "l",
+    "start": 120.88,
+    "end": 121.0
+  },
+  {
+    "word": "'esecuzione,",
+    "start": 121.0,
+    "end": 121.76
+  },
+  {
+    "word": "ad",
+    "start": 122.4,
+    "end": 122.52
+  },
+  {
+    "word": "esempio,",
+    "start": 122.52,
+    "end": 122.98
+  },
+  {
+    "word": "se",
+    "start": 123.24,
+    "end": 123.44
+  },
+  {
+    "word": "viene",
+    "start": 123.44,
+    "end": 123.74
+  },
+  {
+    "word": "violato",
+    "start": 123.74,
+    "end": 124.32
+  },
+  {
+    "word": "un",
+    "start": 124.32,
+    "end": 124.44
+  },
+  {
+    "word": "vincolo,",
+    "start": 124.44,
+    "end": 124.9
+  },
+  {
+    "word": "per",
+    "start": 125.52,
+    "end": 125.66
+  },
+  {
+    "word": "esempio",
+    "start": 125.66,
+    "end": 126.1
+  },
+  {
+    "word": "nel",
+    "start": 126.1,
+    "end": 126.78
+  },
+  {
+    "word": "caso",
+    "start": 126.78,
+    "end": 127.02
+  },
+  {
+    "word": "del",
+    "start": 127.02,
+    "end": 127.2
+  },
+  {
+    "word": "bonifico,",
+    "start": 127.2,
+    "end": 127.78
+  },
+  {
+    "word": "se",
+    "start": 128.02,
+    "end": 128.04
+  },
+  {
+    "word": "dobbiamo",
+    "start": 128.04,
+    "end": 129.4
+  },
+  {
+    "word": "spostare",
+    "start": 129.4,
+    "end": 129.9
+  },
+  {
+    "word": "100",
+    "start": 129.9,
+    "end": 130.2
+  },
+  {
+    "word": "euro",
+    "start": 130.2,
+    "end": 130.64
+  },
+  {
+    "word": "dal",
+    "start": 130.64,
+    "end": 130.86
+  },
+  {
+    "word": "conto",
+    "start": 130.86,
+    "end": 131.3
+  },
+  {
+    "word": "A",
+    "start": 131.3,
+    "end": 131.44
+  },
+  {
+    "word": "al",
+    "start": 131.44,
+    "end": 131.68
+  },
+  {
+    "word": "conto",
+    "start": 131.68,
+    "end": 131.98
+  },
+  {
+    "word": "B,",
+    "start": 131.98,
+    "end": 132.24
+  },
+  {
+    "word": "se",
+    "start": 132.76,
+    "end": 133.16
+  },
+  {
+    "word": "il",
+    "start": 133.16,
+    "end": 133.3
+  },
+  {
+    "word": "conto",
+    "start": 133.3,
+    "end": 133.72
+  },
+  {
+    "word": "A",
+    "start": 133.72,
+    "end": 133.94
+  },
+  {
+    "word": "fosse",
+    "start": 133.94,
+    "end": 134.78
+  },
+  {
+    "word": "inferiore",
+    "start": 134.78,
+    "end": 135.38
+  },
+  {
+    "word": "al",
+    "start": 135.38,
+    "end": 135.52
+  },
+  {
+    "word": "100",
+    "start": 135.52,
+    "end": 135.76
+  },
+  {
+    "word": "euro,",
+    "start": 135.76,
+    "end": 136.22
+  },
+  {
+    "word": "ad",
+    "start": 136.46,
+    "end": 136.56
+  },
+  {
+    "word": "esempio",
+    "start": 136.56,
+    "end": 136.86
+  },
+  {
+    "word": "ci",
+    "start": 136.86,
+    "end": 137.06
+  },
+  {
+    "word": "sono",
+    "start": 137.06,
+    "end": 137.26
+  },
+  {
+    "word": "80",
+    "start": 137.26,
+    "end": 137.72
+  },
+  {
+    "word": "euro",
+    "start": 137.72,
+    "end": 137.98
+  },
+  {
+    "word": "sopra,",
+    "start": 137.98,
+    "end": 138.42
+  },
+  {
+    "word": "questa",
+    "start": 139.12,
+    "end": 139.34
+  },
+  {
+    "word": "transazione",
+    "start": 139.34,
+    "end": 139.92
+  },
+  {
+    "word": "non",
+    "start": 139.92,
+    "end": 140.2
+  },
+  {
+    "word": "si",
+    "start": 140.2,
+    "end": 140.34
+  },
+  {
+    "word": "può",
+    "start": 140.34,
+    "end": 140.5
+  },
+  {
+    "word": "fare,",
+    "start": 140.5,
+    "end": 140.86
+  },
+  {
+    "word": "ovviamente,",
+    "start": 141.12,
+    "end": 142.04
+  },
+  {
+    "word": "perché",
+    "start": 142.26,
+    "end": 142.38
+  },
+  {
+    "word": "si",
+    "start": 142.38,
+    "end": 142.54
+  },
+  {
+    "word": "sposterebbe",
+    "start": 142.54,
+    "end": 143.36
+  },
+  {
+    "word": "una",
+    "start": 143.36,
+    "end": 144.02
+  },
+  {
+    "word": "quantità",
+    "start": 144.02,
+    "end": 144.44
+  },
+  {
+    "word": "superiore",
+    "start": 144.44,
+    "end": 144.96
+  },
+  {
+    "word": "di",
+    "start": 144.96,
+    "end": 145.1
+  },
+  {
+    "word": "quello",
+    "start": 145.1,
+    "end": 145.26
+  },
+  {
+    "word": "che",
+    "start": 145.26,
+    "end": 145.44
+  },
+  {
+    "word": "c",
+    "start": 145.44,
+    "end": 145.62
+  },
+  {
+    "word": "'è.",
+    "start": 145.62,
+    "end": 145.7
+  },
+  {
+    "word": "Quindi",
+    "start": 146.70000000000002,
+    "end": 147.92
+  },
+  {
+    "word": "le",
+    "start": 147.92,
+    "end": 148.48
+  },
+  {
+    "word": "proprietà",
+    "start": 148.48,
+    "end": 148.94
+  },
+  {
+    "word": "di",
+    "start": 148.94,
+    "end": 149.08
+  },
+  {
+    "word": "una",
+    "start": 149.08,
+    "end": 149.18
+  },
+  {
+    "word": "transazione",
+    "start": 149.18,
+    "end": 149.84
+  },
+  {
+    "word": "si",
+    "start": 149.84,
+    "end": 150.08
+  },
+  {
+    "word": "riassumono",
+    "start": 150.08,
+    "end": 150.7
+  },
+  {
+    "word": "nell",
+    "start": 150.7,
+    "end": 151.02
+  },
+  {
+    "word": "'acronimo",
+    "start": 151.02,
+    "end": 151.54
+  },
+  {
+    "word": "ACID",
+    "start": 151.54,
+    "end": 152.32
+  },
+  {
+    "word": "che",
+    "start": 152.32,
+    "end": 153.2
+  },
+  {
+    "word": "sta",
+    "start": 153.2,
+    "end": 153.48
+  },
+  {
+    "word": "per",
+    "start": 153.48,
+    "end": 153.94
+  },
+  {
+    "word": "atomicità,",
+    "start": 153.94,
+    "end": 154.72
+  },
+  {
+    "word": "consistenza,",
+    "start": 155.38,
+    "end": 156.28
+  },
+  {
+    "word": "isolamento",
+    "start": 157.16,
+    "end": 157.86
+  },
+  {
+    "word": "e",
+    "start": 157.86,
+    "end": 158.6
+  },
+  {
+    "word": "durabiliti,",
+    "start": 158.6,
+    "end": 159.66
+  },
+  {
+    "word": "ovvero",
+    "start": 159.88,
+    "end": 160.18
+  },
+  {
+    "word": "persistenza.",
+    "start": 160.18,
+    "end": 161.18
+  },
+  {
+    "word": "In",
+    "start": 162.22,
+    "end": 162.36
+  },
+  {
+    "word": "questo",
+    "start": 162.36,
+    "end": 162.58
+  },
+  {
+    "word": "video",
+    "start": 162.58,
+    "end": 162.9
+  },
+  {
+    "word": "stiamo",
+    "start": 162.9,
+    "end": 164.02
+  },
+  {
+    "word": "considerando",
+    "start": 164.02,
+    "end": 164.88
+  },
+  {
+    "word": "soltanto",
+    "start": 164.88,
+    "end": 165.7
+  },
+  {
+    "word": "le",
+    "start": 165.7,
+    "end": 166.18
+  },
+  {
+    "word": "lettere",
+    "start": 166.18,
+    "end": 166.68
+  },
+  {
+    "word": "A",
+    "start": 166.68,
+    "end": 168.06
+  },
+  {
+    "word": "e",
+    "start": 168.06,
+    "end": 168.84
+  },
+  {
+    "word": "D,",
+    "start": 168.84,
+    "end": 169.04
+  },
+  {
+    "word": "quindi",
+    "start": 169.54,
+    "end": 169.54
+  },
+  {
+    "word": "atomicità",
+    "start": 169.54,
+    "end": 170.32
+  },
+  {
+    "word": "e",
+    "start": 170.32,
+    "end": 171.18
+  },
+  {
+    "word": "persistenza,",
+    "start": 171.18,
+    "end": 171.84
+  },
+  {
+    "word": "ovvero",
+    "start": 171.84,
+    "end": 172.62
+  },
+  {
+    "word": "quello",
+    "start": 172.62,
+    "end": 172.9
+  },
+  {
+    "word": "di",
+    "start": 172.9,
+    "end": 173.36
+  },
+  {
+    "word": "cui",
+    "start": 173.36,
+    "end": 173.5
+  },
+  {
+    "word": "si",
+    "start": 173.5,
+    "end": 173.68
+  },
+  {
+    "word": "occupa",
+    "start": 173.68,
+    "end": 174.12
+  },
+  {
+    "word": "il",
+    "start": 174.12,
+    "end": 174.24
+  },
+  {
+    "word": "gestore",
+    "start": 174.24,
+    "end": 174.58
+  },
+  {
+    "word": "della",
+    "start": 174.58,
+    "end": 174.8
+  },
+  {
+    "word": "fidabilità.",
+    "start": 174.8,
+    "end": 175.42
+  },
+  {
+    "word": "Per",
+    "start": 176.48,
+    "end": 177.0
+  },
+  {
+    "word": "capire",
+    "start": 177.0,
+    "end": 177.64
+  },
+  {
+    "word": "come",
+    "start": 177.64,
+    "end": 178.26
+  },
+  {
+    "word": "i",
+    "start": 178.26,
+    "end": 178.44
+  },
+  {
+    "word": "dati",
+    "start": 178.44,
+    "end": 178.72
+  },
+  {
+    "word": "sono",
+    "start": 178.72,
+    "end": 179.02
+  },
+  {
+    "word": "al",
+    "start": 179.02,
+    "end": 179.26
+  },
+  {
+    "word": "sicuro",
+    "start": 179.26,
+    "end": 179.66
+  },
+  {
+    "word": "anche",
+    "start": 179.66,
+    "end": 179.98
+  },
+  {
+    "word": "a",
+    "start": 179.98,
+    "end": 180.18
+  },
+  {
+    "word": "seguito",
+    "start": 180.18,
+    "end": 180.48
+  },
+  {
+    "word": "di",
+    "start": 180.48,
+    "end": 180.64
+  },
+  {
+    "word": "un",
+    "start": 180.64,
+    "end": 180.74
+  },
+  {
+    "word": "guasto,",
+    "start": 180.74,
+    "end": 181.18
+  },
+  {
+    "word": "dobbiamo",
+    "start": 181.3,
+    "end": 181.68
+  },
+  {
+    "word": "partire",
+    "start": 181.68,
+    "end": 182.32
+  },
+  {
+    "word": "parlando",
+    "start": 182.32,
+    "end": 183.04
+  },
+  {
+    "word": "della",
+    "start": 183.04,
+    "end": 184.52
+  },
+  {
+    "word": "memoria.",
+    "start": 184.52,
+    "end": 185.1
+  },
+  {
+    "word": "In",
+    "start": 186.58,
+    "end": 186.78
+  },
+  {
+    "word": "particolare",
+    "start": 186.78,
+    "end": 187.46
+  },
+  {
+    "word": "il",
+    "start": 187.46,
+    "end": 187.94
+  },
+  {
+    "word": "DBMS",
+    "start": 187.94,
+    "end": 188.64
+  },
+  {
+    "word": "è",
+    "start": 188.64,
+    "end": 188.92
+  },
+  {
+    "word": "lavoro",
+    "start": 188.92,
+    "end": 189.04
+  },
+  {
+    "word": "con",
+    "start": 189.04,
+    "end": 189.32
+  },
+  {
+    "word": "due",
+    "start": 189.32,
+    "end": 189.44
+  },
+  {
+    "word": "memorie.",
+    "start": 189.44,
+    "end": 189.96
+  },
+  {
+    "word": "Abbiamo",
+    "start": 190.34,
+    "end": 190.76
+  },
+  {
+    "word": "la",
+    "start": 190.76,
+    "end": 190.94
+  },
+  {
+    "word": "memoria",
+    "start": 190.94,
+    "end": 191.28
+  },
+  {
+    "word": "RAM,",
+    "start": 191.28,
+    "end": 191.66
+  },
+  {
+    "word": "che",
+    "start": 192.12,
+    "end": 192.7
+  },
+  {
+    "word": "è",
+    "start": 192.7,
+    "end": 192.78
+  },
+  {
+    "word": "la",
+    "start": 192.78,
+    "end": 192.86
+  },
+  {
+    "word": "memoria",
+    "start": 192.86,
+    "end": 193.16
+  },
+  {
+    "word": "volatile,",
+    "start": 193.16,
+    "end": 193.66
+  },
+  {
+    "word": "e",
+    "start": 194.74000000000004,
+    "end": 195.66000000000003
+  },
+  {
+    "word": "la",
+    "start": 195.66000000000003,
+    "end": 196.58
+  },
+  {
+    "word": "memoria",
+    "start": 196.58,
+    "end": 197.02
+  },
+  {
+    "word": "permanente",
+    "start": 197.02,
+    "end": 197.92
+  },
+  {
+    "word": "che",
+    "start": 197.92,
+    "end": 198.74
+  },
+  {
+    "word": "chiamiamo",
+    "start": 198.74,
+    "end": 199.12
+  },
+  {
+    "word": "disco,",
+    "start": 199.12,
+    "end": 199.6
+  },
+  {
+    "word": "quale",
+    "start": 199.92,
+    "end": 200.5
+  },
+  {
+    "word": "è",
+    "start": 200.5,
+    "end": 200.58
+  },
+  {
+    "word": "la",
+    "start": 200.58,
+    "end": 200.64
+  },
+  {
+    "word": "differenza?",
+    "start": 200.64,
+    "end": 201.1
+  },
+  {
+    "word": "La",
+    "start": 201.5,
+    "end": 201.56
+  },
+  {
+    "word": "differenza",
+    "start": 201.56,
+    "end": 202.02
+  },
+  {
+    "word": "è",
+    "start": 202.02,
+    "end": 202.26
+  },
+  {
+    "word": "che",
+    "start": 202.26,
+    "end": 202.8
+  },
+  {
+    "word": "nella",
+    "start": 202.8,
+    "end": 204.68
+  },
+  {
+    "word": "RAM",
+    "start": 204.68,
+    "end": 205.12
+  },
+  {
+    "word": "se",
+    "start": 205.12,
+    "end": 205.7
+  },
+  {
+    "word": "c",
+    "start": 205.7,
+    "end": 205.88
+  },
+  {
+    "word": "'è",
+    "start": 205.88,
+    "end": 205.88
+  },
+  {
+    "word": "un",
+    "start": 205.88,
+    "end": 206.04
+  },
+  {
+    "word": "guasto",
+    "start": 206.04,
+    "end": 206.44
+  },
+  {
+    "word": "i",
+    "start": 206.44,
+    "end": 207.0
+  },
+  {
+    "word": "dati",
+    "start": 207.0,
+    "end": 207.26
+  },
+  {
+    "word": "che",
+    "start": 207.26,
+    "end": 207.36
+  },
+  {
+    "word": "sono",
+    "start": 207.36,
+    "end": 207.56
+  },
+  {
+    "word": "al",
+    "start": 207.56,
+    "end": 207.7
+  },
+  {
+    "word": "suo",
+    "start": 207.7,
+    "end": 207.82
+  },
+  {
+    "word": "interno",
+    "start": 207.82,
+    "end": 208.38
+  },
+  {
+    "word": "vengono",
+    "start": 208.38,
+    "end": 208.84
+  },
+  {
+    "word": "persi,",
+    "start": 208.84,
+    "end": 209.8
+  },
+  {
+    "word": "mentre",
+    "start": 209.8,
+    "end": 211.1
+  },
+  {
+    "word": "nel",
+    "start": 211.1,
+    "end": 212.06
+  },
+  {
+    "word": "disco",
+    "start": 212.06,
+    "end": 212.56
+  },
+  {
+    "word": "i",
+    "start": 212.56,
+    "end": 213.26
+  },
+  {
+    "word": "dati",
+    "start": 213.26,
+    "end": 213.52
+  },
+  {
+    "word": "sono",
+    "start": 213.52,
+    "end": 213.7
+  },
+  {
+    "word": "permanenti,",
+    "start": 213.7,
+    "end": 214.26
+  },
+  {
+    "word": "quindi",
+    "start": 214.38,
+    "end": 214.52
+  },
+  {
+    "word": "sopravvivono",
+    "start": 214.52,
+    "end": 215.28
+  },
+  {
+    "word": "anche",
+    "start": 215.28,
+    "end": 215.92
+  },
+  {
+    "word": "dopo",
+    "start": 215.92,
+    "end": 216.62
+  },
+  {
+    "word": "un",
+    "start": 216.62,
+    "end": 216.76
+  },
+  {
+    "word": "guasto.",
+    "start": 216.76,
+    "end": 217.14
+  },
+  {
+    "word": "Quindi",
+    "start": 218.26000000000002,
+    "end": 218.96
+  },
+  {
+    "word": "se",
+    "start": 218.96,
+    "end": 219.14
+  },
+  {
+    "word": "dovesse",
+    "start": 219.14,
+    "end": 219.56
+  },
+  {
+    "word": "saltare",
+    "start": 219.56,
+    "end": 220.0
+  },
+  {
+    "word": "la",
+    "start": 220.0,
+    "end": 220.14
+  },
+  {
+    "word": "corrente,",
+    "start": 220.14,
+    "end": 220.76
+  },
+  {
+    "word": "la",
+    "start": 221.34,
+    "end": 222.06
+  },
+  {
+    "word": "RAM",
+    "start": 222.06,
+    "end": 222.24
+  },
+  {
+    "word": "sparisce",
+    "start": 222.24,
+    "end": 222.94
+  },
+  {
+    "word": "e",
+    "start": 222.94,
+    "end": 223.58
+  },
+  {
+    "word": "resta",
+    "start": 223.58,
+    "end": 223.84
+  },
+  {
+    "word": "solamente",
+    "start": 223.84,
+    "end": 224.2
+  },
+  {
+    "word": "il",
+    "start": 224.2,
+    "end": 224.5
+  },
+  {
+    "word": "disco.",
+    "start": 224.5,
+    "end": 224.84
+  },
+  {
+    "word": "In",
+    "start": 225.68,
+    "end": 225.78
+  },
+  {
+    "word": "questo",
+    "start": 225.78,
+    "end": 226.04
+  },
+  {
+    "word": "caso",
+    "start": 226.04,
+    "end": 226.3
+  },
+  {
+    "word": "qua",
+    "start": 226.3,
+    "end": 226.58
+  },
+  {
+    "word": "il",
+    "start": 226.58,
+    "end": 226.76
+  },
+  {
+    "word": "disco",
+    "start": 226.76,
+    "end": 227.12
+  },
+  {
+    "word": "non",
+    "start": 227.12,
+    "end": 227.98
+  },
+  {
+    "word": "è",
+    "start": 227.98,
+    "end": 228.16
+  },
+  {
+    "word": "in",
+    "start": 228.16,
+    "end": 228.26
+  },
+  {
+    "word": "uno",
+    "start": 228.26,
+    "end": 228.38
+  },
+  {
+    "word": "stato",
+    "start": 228.38,
+    "end": 228.76
+  },
+  {
+    "word": "che",
+    "start": 228.76,
+    "end": 228.96
+  },
+  {
+    "word": "noi",
+    "start": 228.96,
+    "end": 229.12
+  },
+  {
+    "word": "vorremmo",
+    "start": 229.12,
+    "end": 229.8
+  },
+  {
+    "word": "e",
+    "start": 229.8,
+    "end": 230.64
+  },
+  {
+    "word": "può",
+    "start": 230.64,
+    "end": 230.82
+  },
+  {
+    "word": "essere",
+    "start": 230.82,
+    "end": 231.18
+  },
+  {
+    "word": "in",
+    "start": 231.18,
+    "end": 231.5
+  },
+  {
+    "word": "due",
+    "start": 231.5,
+    "end": 231.64
+  },
+  {
+    "word": "modi",
+    "start": 231.64,
+    "end": 232.04
+  },
+  {
+    "word": "che",
+    "start": 232.04,
+    "end": 232.14
+  },
+  {
+    "word": "sono",
+    "start": 232.14,
+    "end": 232.4
+  },
+  {
+    "word": "opposti,",
+    "start": 232.4,
+    "end": 233.1
+  },
+  {
+    "word": "che",
+    "start": 233.16,
+    "end": 233.44
+  },
+  {
+    "word": "dopo",
+    "start": 233.44,
+    "end": 233.66
+  },
+  {
+    "word": "vedremo",
+    "start": 233.66,
+    "end": 234.12
+  },
+  {
+    "word": "in",
+    "start": 234.12,
+    "end": 234.64
+  },
+  {
+    "word": "modo",
+    "start": 234.64,
+    "end": 234.78
+  },
+  {
+    "word": "più",
+    "start": 234.78,
+    "end": 234.98
+  },
+  {
+    "word": "specifico.",
+    "start": 234.98,
+    "end": 235.72
+  },
+  {
+    "word": "Può",
+    "start": 236.58,
+    "end": 237.28
+  },
+  {
+    "word": "essere",
+    "start": 237.28,
+    "end": 237.64
+  },
+  {
+    "word": "avanti,",
+    "start": 237.64,
+    "end": 239.18
+  },
+  {
+    "word": "ovvero",
+    "start": 240.44,
+    "end": 240.7
+  },
+  {
+    "word": "contiene",
+    "start": 240.7,
+    "end": 241.24
+  },
+  {
+    "word": "già",
+    "start": 241.24,
+    "end": 241.98
+  },
+  {
+    "word": "metà",
+    "start": 241.98,
+    "end": 243.88
+  },
+  {
+    "word": "di",
+    "start": 243.88,
+    "end": 244.1
+  },
+  {
+    "word": "un",
+    "start": 244.1,
+    "end": 244.2
+  },
+  {
+    "word": "bonifico",
+    "start": 244.2,
+    "end": 244.76
+  },
+  {
+    "word": "che",
+    "start": 244.76,
+    "end": 244.94
+  },
+  {
+    "word": "nessuno",
+    "start": 244.94,
+    "end": 245.54
+  },
+  {
+    "word": "ha",
+    "start": 245.54,
+    "end": 245.64
+  },
+  {
+    "word": "confermato,",
+    "start": 245.64,
+    "end": 246.22
+  },
+  {
+    "word": "ovvero",
+    "start": 246.22,
+    "end": 246.82
+  },
+  {
+    "word": "nel",
+    "start": 246.82,
+    "end": 247.82
+  },
+  {
+    "word": "disco",
+    "start": 247.82,
+    "end": 248.12
+  },
+  {
+    "word": "sono",
+    "start": 248.12,
+    "end": 248.38
+  },
+  {
+    "word": "state",
+    "start": 248.38,
+    "end": 248.8
+  },
+  {
+    "word": "effettivamente",
+    "start": 248.8,
+    "end": 249.74
+  },
+  {
+    "word": "riportate",
+    "start": 249.74,
+    "end": 250.6
+  },
+  {
+    "word": "le",
+    "start": 250.6,
+    "end": 251.92
+  },
+  {
+    "word": "operazioni",
+    "start": 251.92,
+    "end": 252.76
+  },
+  {
+    "word": "parziali",
+    "start": 252.76,
+    "end": 254.36
+  },
+  {
+    "word": "non",
+    "start": 254.36,
+    "end": 254.52
+  },
+  {
+    "word": "confermate,",
+    "start": 254.52,
+    "end": 255.34
+  },
+  {
+    "word": "oppure",
+    "start": 256.32,
+    "end": 257.34
+  },
+  {
+    "word": "il",
+    "start": 257.34,
+    "end": 258.34
+  },
+  {
+    "word": "disco,",
+    "start": 258.34,
+    "end": 258.84
+  },
+  {
+    "word": "quindi",
+    "start": 258.96,
+    "end": 259.08
+  },
+  {
+    "word": "la",
+    "start": 259.08,
+    "end": 259.24
+  },
+  {
+    "word": "memoria",
+    "start": 259.24,
+    "end": 259.5
+  },
+  {
+    "word": "permanente,",
+    "start": 259.5,
+    "end": 260.28
+  },
+  {
+    "word": "può",
+    "start": 260.88,
+    "end": 261.44
+  },
+  {
+    "word": "essere",
+    "start": 261.44,
+    "end": 261.8
+  },
+  {
+    "word": "indietro,",
+    "start": 261.8,
+    "end": 262.72
+  },
+  {
+    "word": "ovvero",
+    "start": 263.68,
+    "end": 264.16
+  },
+  {
+    "word": "manca",
+    "start": 264.16,
+    "end": 265.74
+  },
+  {
+    "word": "un",
+    "start": 265.74,
+    "end": 265.9
+  },
+  {
+    "word": "bonifico,",
+    "start": 265.9,
+    "end": 266.54
+  },
+  {
+    "word": "quindi",
+    "start": 266.98,
+    "end": 267.3
+  },
+  {
+    "word": "tutta",
+    "start": 267.3,
+    "end": 268.02
+  },
+  {
+    "word": "la",
+    "start": 268.02,
+    "end": 268.16
+  },
+  {
+    "word": "transazione,",
+    "start": 268.16,
+    "end": 268.82
+  },
+  {
+    "word": "che",
+    "start": 269.16,
+    "end": 269.26
+  },
+  {
+    "word": "in",
+    "start": 269.26,
+    "end": 269.36
+  },
+  {
+    "word": "realtà",
+    "start": 269.36,
+    "end": 269.68
+  },
+  {
+    "word": "però",
+    "start": 269.68,
+    "end": 269.94
+  },
+  {
+    "word": "è",
+    "start": 269.94,
+    "end": 270.08
+  },
+  {
+    "word": "stata",
+    "start": 270.08,
+    "end": 270.24
+  },
+  {
+    "word": "confermata,",
+    "start": 270.24,
+    "end": 271.12
+  },
+  {
+    "word": "perché",
+    "start": 271.12,
+    "end": 272.52
+  },
+  {
+    "word": "questa",
+    "start": 272.52,
+    "end": 272.9
+  },
+  {
+    "word": "è",
+    "start": 272.9,
+    "end": 273.04
+  },
+  {
+    "word": "rimasta",
+    "start": 273.04,
+    "end": 273.42
+  },
+  {
+    "word": "dentro",
+    "start": 273.42,
+    "end": 274.04
+  },
+  {
+    "word": "la",
+    "start": 274.04,
+    "end": 274.32
+  },
+  {
+    "word": "RAM.",
+    "start": 274.32,
+    "end": 274.62
+  },
+  {
+    "word": "Questa",
+    "start": 278.8,
+    "end": 279.72
+  },
+  {
+    "word": "informazione",
+    "start": 279.72,
+    "end": 280.54
+  },
+  {
+    "word": "è",
+    "start": 280.54,
+    "end": 281.32
+  },
+  {
+    "word": "il",
+    "start": 281.32,
+    "end": 281.82
+  },
+  {
+    "word": "file",
+    "start": 281.82,
+    "end": 282.32
+  },
+  {
+    "word": "di",
+    "start": 282.32,
+    "end": 282.52
+  },
+  {
+    "word": "log,",
+    "start": 282.52,
+    "end": 282.84
+  },
+  {
+    "word": "che",
+    "start": 283.34,
+    "end": 283.7
+  },
+  {
+    "word": "è",
+    "start": 283.7,
+    "end": 283.84
+  },
+  {
+    "word": "un",
+    "start": 283.84,
+    "end": 284.12
+  },
+  {
+    "word": "diario",
+    "start": 284.12,
+    "end": 284.64
+  },
+  {
+    "word": "in",
+    "start": 284.64,
+    "end": 285.12
+  },
+  {
+    "word": "cui",
+    "start": 285.12,
+    "end": 285.42
+  },
+  {
+    "word": "il",
+    "start": 285.42,
+    "end": 285.76
+  },
+  {
+    "word": "DBMS",
+    "start": 285.76,
+    "end": 286.54
+  },
+  {
+    "word": "annota",
+    "start": 287.12,
+    "end": 288.12
+  },
+  {
+    "word": "ogni",
+    "start": 288.12,
+    "end": 288.56
+  },
+  {
+    "word": "evento",
+    "start": 288.56,
+    "end": 289.08
+  },
+  {
+    "word": "in",
+    "start": 289.08,
+    "end": 290.2
+  },
+  {
+    "word": "coda",
+    "start": 290.2,
+    "end": 290.64
+  },
+  {
+    "word": "esattamente",
+    "start": 290.64,
+    "end": 291.64
+  },
+  {
+    "word": "nell",
+    "start": 291.64,
+    "end": 291.96
+  },
+  {
+    "word": "'ordine",
+    "start": 291.96,
+    "end": 292.38
+  },
+  {
+    "word": "in",
+    "start": 292.38,
+    "end": 292.56
+  },
+  {
+    "word": "cui",
+    "start": 292.56,
+    "end": 292.64
+  },
+  {
+    "word": "accade.",
+    "start": 292.64,
+    "end": 293.12
+  },
+  {
+    "word": "Ogni",
+    "start": 293.84,
+    "end": 294.52
+  },
+  {
+    "word": "evento",
+    "start": 294.52,
+    "end": 294.84
+  },
+  {
+    "word": "ha",
+    "start": 294.84,
+    "end": 295.16
+  },
+  {
+    "word": "la",
+    "start": 295.16,
+    "end": 295.26
+  },
+  {
+    "word": "sua",
+    "start": 295.26,
+    "end": 295.42
+  },
+  {
+    "word": "notazione,",
+    "start": 295.42,
+    "end": 296.06
+  },
+  {
+    "word": "in",
+    "start": 297.48,
+    "end": 297.58
+  },
+  {
+    "word": "particolare",
+    "start": 297.58,
+    "end": 298.1
+  },
+  {
+    "word": "questa",
+    "start": 298.1,
+    "end": 298.36
+  },
+  {
+    "word": "notazione",
+    "start": 298.36,
+    "end": 298.78
+  },
+  {
+    "word": "si",
+    "start": 298.78,
+    "end": 298.98
+  },
+  {
+    "word": "chiama",
+    "start": 298.98,
+    "end": 299.28
+  },
+  {
+    "word": "record,",
+    "start": 299.28,
+    "end": 299.96
+  },
+  {
+    "word": "che",
+    "start": 300.64,
+    "end": 300.94
+  },
+  {
+    "word": "può",
+    "start": 300.94,
+    "end": 301.16
+  },
+  {
+    "word": "essere",
+    "start": 301.16,
+    "end": 301.5
+  },
+  {
+    "word": "l",
+    "start": 301.5,
+    "end": 301.82
+  },
+  {
+    "word": "'inizio",
+    "start": 301.82,
+    "end": 302.26
+  },
+  {
+    "word": "di",
+    "start": 302.26,
+    "end": 302.34
+  },
+  {
+    "word": "una",
+    "start": 302.34,
+    "end": 302.44
+  },
+  {
+    "word": "transazione",
+    "start": 302.44,
+    "end": 303.18
+  },
+  {
+    "word": "chiamata",
+    "start": 303.18,
+    "end": 304.22
+  },
+  {
+    "word": "Begin,",
+    "start": 304.22,
+    "end": 304.74
+  },
+  {
+    "word": "oppure",
+    "start": 305.22,
+    "end": 306.04
+  },
+  {
+    "word": "delle",
+    "start": 306.04,
+    "end": 306.32
+  },
+  {
+    "word": "modifiche",
+    "start": 306.32,
+    "end": 307.04
+  },
+  {
+    "word": "che",
+    "start": 307.04,
+    "end": 308.2
+  },
+  {
+    "word": "possono",
+    "start": 308.2,
+    "end": 308.42
+  },
+  {
+    "word": "essere",
+    "start": 308.42,
+    "end": 308.76
+  },
+  {
+    "word": "insert,",
+    "start": 308.76,
+    "end": 309.3
+  },
+  {
+    "word": "update",
+    "start": 309.7,
+    "end": 310.08
+  },
+  {
+    "word": "e",
+    "start": 310.08,
+    "end": 311.02
+  },
+  {
+    "word": "poi",
+    "start": 311.02,
+    "end": 311.18
+  },
+  {
+    "word": "abbiamo",
+    "start": 311.18,
+    "end": 311.46
+  },
+  {
+    "word": "anche",
+    "start": 311.46,
+    "end": 311.7
+  },
+  {
+    "word": "il",
+    "start": 311.7,
+    "end": 311.82
+  },
+  {
+    "word": "commit",
+    "start": 311.82,
+    "end": 312.22
+  },
+  {
+    "word": "o",
+    "start": 312.22,
+    "end": 312.74
+  },
+  {
+    "word": "la",
+    "start": 312.74,
+    "end": 312.84
+  },
+  {
+    "word": "board.",
+    "start": 312.84,
+    "end": 313.16
+  },
+  {
+    "word": "Nel",
+    "start": 314.66,
+    "end": 315.6
+  },
+  {
+    "word": "caso",
+    "start": 315.6,
+    "end": 315.84
+  },
+  {
+    "word": "del",
+    "start": 315.84,
+    "end": 316.06
+  },
+  {
+    "word": "nostro",
+    "start": 316.06,
+    "end": 316.28
+  },
+  {
+    "word": "bonifico",
+    "start": 316.28,
+    "end": 316.84
+  },
+  {
+    "word": "iniziale",
+    "start": 316.84,
+    "end": 317.36
+  },
+  {
+    "word": "ad",
+    "start": 317.36,
+    "end": 317.5
+  },
+  {
+    "word": "esempio",
+    "start": 317.5,
+    "end": 317.98
+  },
+  {
+    "word": "lasciava",
+    "start": 317.98,
+    "end": 320.24
+  },
+  {
+    "word": "4",
+    "start": 320.24,
+    "end": 320.98
+  },
+  {
+    "word": "record,",
+    "start": 320.98,
+    "end": 321.54
+  },
+  {
+    "word": "inizio",
+    "start": 322.0,
+    "end": 323.28
+  },
+  {
+    "word": "Begin,",
+    "start": 323.28,
+    "end": 323.66
+  },
+  {
+    "word": "la",
+    "start": 324.4,
+    "end": 324.98
+  },
+  {
+    "word": "modifica",
+    "start": 324.98,
+    "end": 325.42
+  },
+  {
+    "word": "del",
+    "start": 325.42,
+    "end": 325.62
+  },
+  {
+    "word": "conto",
+    "start": 325.62,
+    "end": 325.9
+  },
+  {
+    "word": "corrente",
+    "start": 325.9,
+    "end": 326.22
+  },
+  {
+    "word": "A,",
+    "start": 326.22,
+    "end": 326.56
+  },
+  {
+    "word": "la",
+    "start": 327.16,
+    "end": 327.28
+  },
+  {
+    "word": "modifica",
+    "start": 327.28,
+    "end": 327.78
+  },
+  {
+    "word": "del",
+    "start": 327.78,
+    "end": 327.98
+  },
+  {
+    "word": "conto",
+    "start": 327.98,
+    "end": 328.28
+  },
+  {
+    "word": "corrente",
+    "start": 328.28,
+    "end": 328.6
+  },
+  {
+    "word": "B",
+    "start": 328.6,
+    "end": 328.92
+  },
+  {
+    "word": "e",
+    "start": 328.92,
+    "end": 329.64
+  },
+  {
+    "word": "il",
+    "start": 329.64,
+    "end": 329.72
+  },
+  {
+    "word": "commit,",
+    "start": 329.72,
+    "end": 329.94
+  },
+  {
+    "word": "4",
+    "start": 330.6,
+    "end": 331.14
+  },
+  {
+    "word": "record.",
+    "start": 331.14,
+    "end": 331.76
+  },
+  {
+    "word": "Per",
+    "start": 333.18,
+    "end": 334.12
+  },
+  {
+    "word": "ogni",
+    "start": 334.12,
+    "end": 334.4
+  },
+  {
+    "word": "record",
+    "start": 334.4,
+    "end": 334.88
+  },
+  {
+    "word": "di",
+    "start": 334.88,
+    "end": 335.1
+  },
+  {
+    "word": "modifica",
+    "start": 335.1,
+    "end": 335.74
+  },
+  {
+    "word": "si",
+    "start": 335.74,
+    "end": 336.48
+  },
+  {
+    "word": "annota",
+    "start": 336.48,
+    "end": 336.9
+  },
+  {
+    "word": "il",
+    "start": 336.9,
+    "end": 337.08
+  },
+  {
+    "word": "valore",
+    "start": 337.08,
+    "end": 337.58
+  },
+  {
+    "word": "prima",
+    "start": 337.58,
+    "end": 339.12
+  },
+  {
+    "word": "della",
+    "start": 339.12,
+    "end": 339.36
+  },
+  {
+    "word": "modifica",
+    "start": 339.36,
+    "end": 340.0
+  },
+  {
+    "word": "e",
+    "start": 340.0,
+    "end": 340.42
+  },
+  {
+    "word": "il",
+    "start": 340.42,
+    "end": 340.54
+  },
+  {
+    "word": "valore",
+    "start": 340.54,
+    "end": 340.94
+  },
+  {
+    "word": "dopo",
+    "start": 340.94,
+    "end": 341.44
+  },
+  {
+    "word": "la",
+    "start": 341.44,
+    "end": 341.6
+  },
+  {
+    "word": "modifica,",
+    "start": 341.6,
+    "end": 342.2
+  },
+  {
+    "word": "questi",
+    "start": 342.2,
+    "end": 343.36
+  },
+  {
+    "word": "qua",
+    "start": 343.36,
+    "end": 343.62
+  },
+  {
+    "word": "si",
+    "start": 343.62,
+    "end": 343.8
+  },
+  {
+    "word": "chiamano",
+    "start": 343.8,
+    "end": 344.26
+  },
+  {
+    "word": "before",
+    "start": 344.26,
+    "end": 344.58
+  },
+  {
+    "word": "state",
+    "start": 344.58,
+    "end": 345.18
+  },
+  {
+    "word": "e",
+    "start": 345.18,
+    "end": 345.68
+  },
+  {
+    "word": "after",
+    "start": 345.68,
+    "end": 345.94
+  },
+  {
+    "word": "state.",
+    "start": 345.94,
+    "end": 346.54
+  },
+  {
+    "word": "Per",
+    "start": 348.2,
+    "end": 348.94
+  },
+  {
+    "word": "tornare",
+    "start": 348.94,
+    "end": 349.28
+  },
+  {
+    "word": "all",
+    "start": 349.28,
+    "end": 349.42
+  },
+  {
+    "word": "'esempio",
+    "start": 349.42,
+    "end": 349.74
+  },
+  {
+    "word": "del",
+    "start": 349.74,
+    "end": 349.92
+  },
+  {
+    "word": "bonifico,",
+    "start": 349.92,
+    "end": 350.7
+  },
+  {
+    "word": "se",
+    "start": 351.76,
+    "end": 352.1
+  },
+  {
+    "word": "in",
+    "start": 352.1,
+    "end": 352.3
+  },
+  {
+    "word": "A",
+    "start": 352.3,
+    "end": 352.44
+  },
+  {
+    "word": "ci",
+    "start": 352.44,
+    "end": 352.8
+  },
+  {
+    "word": "fossero",
+    "start": 352.8,
+    "end": 353.22
+  },
+  {
+    "word": "stati",
+    "start": 353.22,
+    "end": 353.58
+  },
+  {
+    "word": "100",
+    "start": 353.58,
+    "end": 353.92
+  },
+  {
+    "word": "euro,",
+    "start": 353.92,
+    "end": 354.42
+  },
+  {
+    "word": "ci",
+    "start": 355.3,
+    "end": 355.76
+  },
+  {
+    "word": "dovremmo",
+    "start": 355.76,
+    "end": 356.1
+  },
+  {
+    "word": "notare",
+    "start": 356.1,
+    "end": 356.7
+  },
+  {
+    "word": "100",
+    "start": 356.7,
+    "end": 358.46
+  },
+  {
+    "word": "euro,",
+    "start": 358.46,
+    "end": 358.92
+  },
+  {
+    "word": "che",
+    "start": 359.0,
+    "end": 359.04
+  },
+  {
+    "word": "è",
+    "start": 359.04,
+    "end": 359.14
+  },
+  {
+    "word": "il",
+    "start": 359.14,
+    "end": 359.14
+  },
+  {
+    "word": "valore",
+    "start": 359.14,
+    "end": 359.38
+  },
+  {
+    "word": "iniziale",
+    "start": 359.38,
+    "end": 359.98
+  },
+  {
+    "word": "prima",
+    "start": 359.98,
+    "end": 360.24
+  },
+  {
+    "word": "della",
+    "start": 360.24,
+    "end": 360.46
+  },
+  {
+    "word": "modifica,",
+    "start": 360.46,
+    "end": 361.06
+  },
+  {
+    "word": "poi",
+    "start": 361.62,
+    "end": 362.2
+  },
+  {
+    "word": "0,",
+    "start": 362.2,
+    "end": 362.72
+  },
+  {
+    "word": "che",
+    "start": 363.08,
+    "end": 363.16
+  },
+  {
+    "word": "è",
+    "start": 363.16,
+    "end": 363.22
+  },
+  {
+    "word": "l",
+    "start": 363.22,
+    "end": 363.34
+  },
+  {
+    "word": "'after",
+    "start": 363.34,
+    "end": 363.56
+  },
+  {
+    "word": "state,",
+    "start": 363.56,
+    "end": 364.18
+  },
+  {
+    "word": "quindi",
+    "start": 364.32,
+    "end": 364.6
+  },
+  {
+    "word": "come",
+    "start": 364.6,
+    "end": 366.4
+  },
+  {
+    "word": "cambia",
+    "start": 366.4,
+    "end": 367.34
+  },
+  {
+    "word": "il",
+    "start": 367.34,
+    "end": 368.38
+  },
+  {
+    "word": "conto",
+    "start": 368.38,
+    "end": 369.12
+  },
+  {
+    "word": "corrente",
+    "start": 369.12,
+    "end": 369.5
+  },
+  {
+    "word": "A",
+    "start": 369.5,
+    "end": 369.92
+  },
+  {
+    "word": "e",
+    "start": 371.38,
+    "end": 372.14
+  },
+  {
+    "word": "anche",
+    "start": 372.14,
+    "end": 372.44
+  },
+  {
+    "word": "per",
+    "start": 372.44,
+    "end": 372.74
+  },
+  {
+    "word": "l",
+    "start": 372.74,
+    "end": 372.96
+  },
+  {
+    "word": "'operazione",
+    "start": 372.96,
+    "end": 373.4
+  },
+  {
+    "word": "B,",
+    "start": 373.4,
+    "end": 373.68
+  },
+  {
+    "word": "quindi",
+    "start": 373.98,
+    "end": 373.98
+  },
+  {
+    "word": "l",
+    "start": 373.98,
+    "end": 374.14
+  },
+  {
+    "word": "'aggiornamento",
+    "start": 374.14,
+    "end": 374.96
+  },
+  {
+    "word": "del",
+    "start": 374.96,
+    "end": 375.38
+  },
+  {
+    "word": "conto",
+    "start": 375.38,
+    "end": 375.7
+  },
+  {
+    "word": "corrente",
+    "start": 375.7,
+    "end": 376.0
+  },
+  {
+    "word": "B",
+    "start": 376.0,
+    "end": 376.3
+  },
+  {
+    "word": "dovremmo",
+    "start": 376.3,
+    "end": 376.68
+  },
+  {
+    "word": "segnare",
+    "start": 376.68,
+    "end": 377.22
+  },
+  {
+    "word": "il",
+    "start": 377.22,
+    "end": 377.6
+  },
+  {
+    "word": "before",
+    "start": 377.6,
+    "end": 377.84
+  },
+  {
+    "word": "state,",
+    "start": 377.84,
+    "end": 378.36
+  },
+  {
+    "word": "che",
+    "start": 379.64,
+    "end": 379.94
+  },
+  {
+    "word": "ne",
+    "start": 379.94,
+    "end": 380.02
+  },
+  {
+    "word": "so,",
+    "start": 380.02,
+    "end": 380.2
+  },
+  {
+    "word": "diciamo",
+    "start": 380.7,
+    "end": 381.08
+  },
+  {
+    "word": "che",
+    "start": 381.08,
+    "end": 381.22
+  },
+  {
+    "word": "il",
+    "start": 381.22,
+    "end": 381.3
+  },
+  {
+    "word": "conto",
+    "start": 381.3,
+    "end": 381.58
+  },
+  {
+    "word": "corrente",
+    "start": 381.58,
+    "end": 381.92
+  },
+  {
+    "word": "B",
+    "start": 381.92,
+    "end": 382.24
+  },
+  {
+    "word": "partiva",
+    "start": 382.24,
+    "end": 382.64
+  },
+  {
+    "word": "da",
+    "start": 382.64,
+    "end": 382.78
+  },
+  {
+    "word": "200",
+    "start": 382.78,
+    "end": 383.2
+  },
+  {
+    "word": "euro,",
+    "start": 383.2,
+    "end": 383.66
+  },
+  {
+    "word": "quindi",
+    "start": 384.3,
+    "end": 385.24
+  },
+  {
+    "word": "200",
+    "start": 385.24,
+    "end": 385.66
+  },
+  {
+    "word": "euro",
+    "start": 385.66,
+    "end": 386.08
+  },
+  {
+    "word": "come",
+    "start": 386.08,
+    "end": 386.26
+  },
+  {
+    "word": "before",
+    "start": 386.26,
+    "end": 386.52
+  },
+  {
+    "word": "state",
+    "start": 386.52,
+    "end": 387.02
+  },
+  {
+    "word": "e",
+    "start": 387.88,
+    "end": 388.26
+  },
+  {
+    "word": "300",
+    "start": 388.26,
+    "end": 388.64
+  },
+  {
+    "word": "euro",
+    "start": 388.64,
+    "end": 389.24
+  },
+  {
+    "word": "come",
+    "start": 389.24,
+    "end": 389.48
+  },
+  {
+    "word": "after",
+    "start": 389.48,
+    "end": 389.86
+  },
+  {
+    "word": "state.",
+    "start": 389.86,
+    "end": 390.44
+  },
+  {
+    "word": "Tra",
+    "start": 391.2,
+    "end": 391.94
+  },
+  {
+    "word": "poco",
+    "start": 391.94,
+    "end": 392.22
+  },
+  {
+    "word": "vedremo",
+    "start": 392.22,
+    "end": 392.72
+  },
+  {
+    "word": "a",
+    "start": 392.72,
+    "end": 393.0
+  },
+  {
+    "word": "cosa",
+    "start": 393.0,
+    "end": 393.16
+  },
+  {
+    "word": "servono",
+    "start": 393.16,
+    "end": 393.74
+  },
+  {
+    "word": "questi",
+    "start": 393.74,
+    "end": 394.52
+  },
+  {
+    "word": "due",
+    "start": 394.52,
+    "end": 395.82
+  },
+  {
+    "word": "stati.",
+    "start": 395.82,
+    "end": 396.84
+  },
+  {
+    "word": "Per",
+    "start": 396.84,
+    "end": 397.94
+  },
+  {
+    "word": "adesso",
+    "start": 397.94,
+    "end": 398.32
+  },
+  {
+    "word": "dobbiamo",
+    "start": 398.32,
+    "end": 398.7
+  },
+  {
+    "word": "solo",
+    "start": 398.7,
+    "end": 399.04
+  },
+  {
+    "word": "ricordarci",
+    "start": 399.04,
+    "end": 399.8
+  },
+  {
+    "word": "che",
+    "start": 399.8,
+    "end": 399.94
+  },
+  {
+    "word": "sul",
+    "start": 399.94,
+    "end": 400.2
+  },
+  {
+    "word": "disco",
+    "start": 400.2,
+    "end": 400.54
+  },
+  {
+    "word": "ci",
+    "start": 400.54,
+    "end": 400.72
+  },
+  {
+    "word": "sono",
+    "start": 400.72,
+    "end": 400.92
+  },
+  {
+    "word": "due",
+    "start": 400.92,
+    "end": 401.1
+  },
+  {
+    "word": "cose,",
+    "start": 401.1,
+    "end": 401.5
+  },
+  {
+    "word": "la",
+    "start": 402.22,
+    "end": 402.58
+  },
+  {
+    "word": "base",
+    "start": 402.58,
+    "end": 402.8
+  },
+  {
+    "word": "di",
+    "start": 402.8,
+    "end": 402.96
+  },
+  {
+    "word": "dati",
+    "start": 402.96,
+    "end": 403.38
+  },
+  {
+    "word": "database,",
+    "start": 403.38,
+    "end": 403.94
+  },
+  {
+    "word": "che",
+    "start": 404.78,
+    "end": 405.02
+  },
+  {
+    "word": "chiamiamo",
+    "start": 405.02,
+    "end": 405.44
+  },
+  {
+    "word": "stato",
+    "start": 405.44,
+    "end": 405.72
+  },
+  {
+    "word": "fisico",
+    "start": 405.72,
+    "end": 406.3
+  },
+  {
+    "word": "e",
+    "start": 406.3,
+    "end": 407.52
+  },
+  {
+    "word": "il",
+    "start": 407.52,
+    "end": 407.88
+  },
+  {
+    "word": "file",
+    "start": 407.88,
+    "end": 408.1
+  },
+  {
+    "word": "di",
+    "start": 408.1,
+    "end": 408.26
+  },
+  {
+    "word": "log,",
+    "start": 408.26,
+    "end": 408.56
+  },
+  {
+    "word": "che",
+    "start": 409.5,
+    "end": 409.54
+  },
+  {
+    "word": "è",
+    "start": 409.54,
+    "end": 410.38
+  },
+  {
+    "word": "quello",
+    "start": 410.38,
+    "end": 410.6
+  },
+  {
+    "word": "da",
+    "start": 410.6,
+    "end": 410.76
+  },
+  {
+    "word": "cui",
+    "start": 410.76,
+    "end": 410.94
+  },
+  {
+    "word": "si",
+    "start": 410.94,
+    "end": 411.1
+  },
+  {
+    "word": "ricava",
+    "start": 411.1,
+    "end": 411.46
+  },
+  {
+    "word": "il",
+    "start": 411.46,
+    "end": 411.72
+  },
+  {
+    "word": "cosiddetto",
+    "start": 411.72,
+    "end": 412.16
+  },
+  {
+    "word": "statologico,",
+    "start": 412.16,
+    "end": 413.18
+  },
+  {
+    "word": "quello",
+    "start": 413.82,
+    "end": 414.08
+  },
+  {
+    "word": "che",
+    "start": 414.08,
+    "end": 414.26
+  },
+  {
+    "word": "dovrebbe",
+    "start": 414.26,
+    "end": 414.7
+  },
+  {
+    "word": "esserci",
+    "start": 414.7,
+    "end": 415.5
+  },
+  {
+    "word": "sul",
+    "start": 415.5,
+    "end": 416.3
+  },
+  {
+    "word": "database,",
+    "start": 416.3,
+    "end": 416.72
+  },
+  {
+    "word": "quindi",
+    "start": 417.38,
+    "end": 417.64
+  },
+  {
+    "word": "nello",
+    "start": 417.64,
+    "end": 417.88
+  },
+  {
+    "word": "stato",
+    "start": 417.88,
+    "end": 418.06
+  },
+  {
+    "word": "fisico.",
+    "start": 418.06,
+    "end": 418.58
+  },
+  {
+    "word": "Ovviamente",
+    "start": 419.56,
+    "end": 420.06
+  },
+  {
+    "word": "se",
+    "start": 420.06,
+    "end": 420.28
+  },
+  {
+    "word": "c",
+    "start": 420.28,
+    "end": 420.38
+  },
+  {
+    "word": "'è",
+    "start": 420.38,
+    "end": 420.4
+  },
+  {
+    "word": "stato",
+    "start": 420.4,
+    "end": 420.58
+  },
+  {
+    "word": "un",
+    "start": 420.58,
+    "end": 420.74
+  },
+  {
+    "word": "guasto,",
+    "start": 420.74,
+    "end": 421.14
+  },
+  {
+    "word": "questi",
+    "start": 421.34,
+    "end": 421.7
+  },
+  {
+    "word": "due",
+    "start": 421.7,
+    "end": 421.88
+  },
+  {
+    "word": "stati",
+    "start": 421.88,
+    "end": 422.34
+  },
+  {
+    "word": "possono",
+    "start": 422.34,
+    "end": 422.74
+  },
+  {
+    "word": "divergere.",
+    "start": 422.74,
+    "end": 423.6
+  },
+  {
+    "word": "La",
+    "start": 425.18,
+    "end": 425.86
+  },
+  {
+    "word": "cosa",
+    "start": 425.86,
+    "end": 426.08
+  },
+  {
+    "word": "importante",
+    "start": 426.08,
+    "end": 426.74
+  },
+  {
+    "word": "da",
+    "start": 426.74,
+    "end": 426.88
+  },
+  {
+    "word": "capire",
+    "start": 426.88,
+    "end": 427.22
+  },
+  {
+    "word": "per",
+    "start": 427.22,
+    "end": 427.42
+  },
+  {
+    "word": "adesso",
+    "start": 427.42,
+    "end": 427.84
+  },
+  {
+    "word": "è",
+    "start": 427.84,
+    "end": 428.04
+  },
+  {
+    "word": "che",
+    "start": 428.04,
+    "end": 428.3
+  },
+  {
+    "word": "tutti",
+    "start": 428.3,
+    "end": 428.84
+  },
+  {
+    "word": "e",
+    "start": 428.84,
+    "end": 429.04
+  },
+  {
+    "word": "due,",
+    "start": 429.04,
+    "end": 429.3
+  },
+  {
+    "word": "quindi",
+    "start": 429.42,
+    "end": 429.66
+  },
+  {
+    "word": "sia",
+    "start": 429.66,
+    "end": 430.04
+  },
+  {
+    "word": "il",
+    "start": 430.04,
+    "end": 430.22
+  },
+  {
+    "word": "file",
+    "start": 430.22,
+    "end": 430.38
+  },
+  {
+    "word": "di",
+    "start": 430.38,
+    "end": 430.58
+  },
+  {
+    "word": "log",
+    "start": 430.58,
+    "end": 430.94
+  },
+  {
+    "word": "che",
+    "start": 430.94,
+    "end": 432.22
+  },
+  {
+    "word": "lo",
+    "start": 432.22,
+    "end": 432.48
+  },
+  {
+    "word": "stato",
+    "start": 432.48,
+    "end": 432.86
+  },
+  {
+    "word": "del",
+    "start": 432.86,
+    "end": 433.08
+  },
+  {
+    "word": "database,",
+    "start": 433.08,
+    "end": 433.54
+  },
+  {
+    "word": "quindi",
+    "start": 433.78,
+    "end": 433.88
+  },
+  {
+    "word": "il",
+    "start": 433.88,
+    "end": 434.06
+  },
+  {
+    "word": "database",
+    "start": 434.06,
+    "end": 434.48
+  },
+  {
+    "word": "stesso,",
+    "start": 434.48,
+    "end": 435.02
+  },
+  {
+    "word": "stanno",
+    "start": 435.44,
+    "end": 435.6
+  },
+  {
+    "word": "entrambi",
+    "start": 435.6,
+    "end": 436.26
+  },
+  {
+    "word": "sul",
+    "start": 436.26,
+    "end": 436.42
+  },
+  {
+    "word": "disco",
+    "start": 436.42,
+    "end": 436.74
+  },
+  {
+    "word": "fisico,",
+    "start": 436.74,
+    "end": 437.2
+  },
+  {
+    "word": "quindi",
+    "start": 437.42,
+    "end": 437.5
+  },
+  {
+    "word": "in",
+    "start": 437.5,
+    "end": 437.86
+  },
+  {
+    "word": "memoria",
+    "start": 437.86,
+    "end": 438.18
+  },
+  {
+    "word": "permanente.",
+    "start": 438.18,
+    "end": 438.94
+  },
+  {
+    "word": "Per",
+    "start": 439.86,
+    "end": 440.2
+  },
+  {
+    "word": "questo",
+    "start": 440.2,
+    "end": 440.68
+  },
+  {
+    "word": "dopo",
+    "start": 440.68,
+    "end": 441.64
+  },
+  {
+    "word": "un",
+    "start": 441.64,
+    "end": 441.8
+  },
+  {
+    "word": "guasto",
+    "start": 441.8,
+    "end": 442.24
+  },
+  {
+    "word": "il",
+    "start": 442.24,
+    "end": 442.56
+  },
+  {
+    "word": "DBMS",
+    "start": 442.56,
+    "end": 443.2
+  },
+  {
+    "word": "gli",
+    "start": 443.2,
+    "end": 443.72
+  },
+  {
+    "word": "ha",
+    "start": 443.72,
+    "end": 443.78
+  },
+  {
+    "word": "ancora",
+    "start": 443.78,
+    "end": 444.04
+  },
+  {
+    "word": "disponibili",
+    "start": 444.04,
+    "end": 444.58
+  },
+  {
+    "word": "entrambi",
+    "start": 444.58,
+    "end": 445.22
+  },
+  {
+    "word": "e",
+    "start": 445.22,
+    "end": 445.52
+  },
+  {
+    "word": "può",
+    "start": 445.52,
+    "end": 445.78
+  },
+  {
+    "word": "confrontarli",
+    "start": 445.78,
+    "end": 446.74
+  },
+  {
+    "word": "e",
+    "start": 446.74,
+    "end": 447.56
+  },
+  {
+    "word": "ripristinare",
+    "start": 447.56,
+    "end": 448.3
+  },
+  {
+    "word": "uno",
+    "start": 448.3,
+    "end": 448.84
+  },
+  {
+    "word": "stato",
+    "start": 448.84,
+    "end": 449.18
+  },
+  {
+    "word": "coerente.",
+    "start": 449.18,
+    "end": 449.82
+  },
+  {
+    "word": "Ripristinabile",
+    "start": 451.94,
+    "end": 452.98
+  },
+  {
+    "word": "chiaramente",
+    "start": 452.98,
+    "end": 453.68
+  },
+  {
+    "word": "da",
+    "start": 453.68,
+    "end": 454.44
+  },
+  {
+    "word": "situazioni",
+    "start": 454.44,
+    "end": 455.44
+  },
+  {
+    "word": "anomale",
+    "start": 455.44,
+    "end": 455.94
+  },
+  {
+    "word": "che",
+    "start": 455.94,
+    "end": 456.84
+  },
+  {
+    "word": "hanno",
+    "start": 456.84,
+    "end": 457.42
+  },
+  {
+    "word": "un",
+    "start": 457.42,
+    "end": 457.72
+  },
+  {
+    "word": "nome",
+    "start": 457.72,
+    "end": 457.9
+  },
+  {
+    "word": "preciso,",
+    "start": 457.9,
+    "end": 458.44
+  },
+  {
+    "word": "ovvero",
+    "start": 458.7,
+    "end": 459.12
+  },
+  {
+    "word": "lo",
+    "start": 459.12,
+    "end": 459.28
+  },
+  {
+    "word": "stato",
+    "start": 459.28,
+    "end": 459.48
+  },
+  {
+    "word": "fisico",
+    "start": 459.48,
+    "end": 460.08
+  },
+  {
+    "word": "è",
+    "start": 460.08,
+    "end": 460.34
+  },
+  {
+    "word": "avanti",
+    "start": 460.34,
+    "end": 460.92
+  },
+  {
+    "word": "rispetto",
+    "start": 460.92,
+    "end": 461.48
+  },
+  {
+    "word": "allo",
+    "start": 461.48,
+    "end": 461.74
+  },
+  {
+    "word": "stato",
+    "start": 461.74,
+    "end": 461.84
+  },
+  {
+    "word": "logico",
+    "start": 461.84,
+    "end": 462.46
+  },
+  {
+    "word": "oppure",
+    "start": 462.46,
+    "end": 463.86
+  },
+  {
+    "word": "lo",
+    "start": 463.86,
+    "end": 464.06
+  },
+  {
+    "word": "stato",
+    "start": 464.06,
+    "end": 464.42
+  },
+  {
+    "word": "fisico",
+    "start": 464.42,
+    "end": 465.26
+  },
+  {
+    "word": "è",
+    "start": 465.26,
+    "end": 465.6
+  },
+  {
+    "word": "indietro",
+    "start": 465.6,
+    "end": 466.26
+  },
+  {
+    "word": "rispetto",
+    "start": 466.26,
+    "end": 466.62
+  },
+  {
+    "word": "allo",
+    "start": 466.62,
+    "end": 466.88
+  },
+  {
+    "word": "stato",
+    "start": 466.88,
+    "end": 467.0
+  },
+  {
+    "word": "logico.",
+    "start": 467.0,
+    "end": 467.92
+  },
+  {
+    "word": "Capiamo",
+    "start": 470.62,
+    "end": 471.62
+  },
+  {
+    "word": "intanto",
+    "start": 471.62,
+    "end": 472.2
+  },
+  {
+    "word": "come",
+    "start": 472.2,
+    "end": 473.58
+  },
+  {
+    "word": "si",
+    "start": 473.58,
+    "end": 473.76
+  },
+  {
+    "word": "aggiungono",
+    "start": 473.76,
+    "end": 474.02
+  },
+  {
+    "word": "allo",
+    "start": 474.02,
+    "end": 474.2
+  },
+  {
+    "word": "stato",
+    "start": 474.2,
+    "end": 474.32
+  },
+  {
+    "word": "logico.",
+    "start": 474.32,
+    "end": 474.92
+  },
+  {
+    "word": "Lo",
+    "start": 475.1,
+    "end": 475.64
+  },
+  {
+    "word": "stato",
+    "start": 475.64,
+    "end": 475.82
+  },
+  {
+    "word": "logico",
+    "start": 475.82,
+    "end": 476.5
+  },
+  {
+    "word": "avvanza",
+    "start": 476.5,
+    "end": 478.16
+  },
+  {
+    "word": "con",
+    "start": 478.16,
+    "end": 479.02
+  },
+  {
+    "word": "dei",
+    "start": 479.02,
+    "end": 479.84
+  },
+  {
+    "word": "commit,",
+    "start": 479.84,
+    "end": 480.38
+  },
+  {
+    "word": "cioè",
+    "start": 481.1,
+    "end": 481.18
+  },
+  {
+    "word": "noi",
+    "start": 481.18,
+    "end": 481.34
+  },
+  {
+    "word": "potremmo",
+    "start": 481.34,
+    "end": 482.04
+  },
+  {
+    "word": "anche",
+    "start": 482.04,
+    "end": 483.26
+  },
+  {
+    "word": "non",
+    "start": 483.26,
+    "end": 483.6
+  },
+  {
+    "word": "avere",
+    "start": 483.6,
+    "end": 484.0
+  },
+  {
+    "word": "quelli",
+    "start": 484.0,
+    "end": 484.96
+  },
+  {
+    "word": "operazioni",
+    "start": 484.96,
+    "end": 485.62
+  },
+  {
+    "word": "fatte",
+    "start": 485.62,
+    "end": 487.04
+  },
+  {
+    "word": "all",
+    "start": 487.04,
+    "end": 487.84
+  },
+  {
+    "word": "'interno",
+    "start": 487.84,
+    "end": 488.26
+  },
+  {
+    "word": "del",
+    "start": 488.26,
+    "end": 488.42
+  },
+  {
+    "word": "database,",
+    "start": 488.42,
+    "end": 488.84
+  },
+  {
+    "word": "potrebbero",
+    "start": 489.26,
+    "end": 489.86
+  },
+  {
+    "word": "non",
+    "start": 489.86,
+    "end": 490.1
+  },
+  {
+    "word": "essere",
+    "start": 490.1,
+    "end": 490.44
+  },
+  {
+    "word": "riportate",
+    "start": 490.44,
+    "end": 491.72
+  },
+  {
+    "word": "nel",
+    "start": 491.72,
+    "end": 491.92
+  },
+  {
+    "word": "database,",
+    "start": 491.92,
+    "end": 492.36
+  },
+  {
+    "word": "ma",
+    "start": 493.24,
+    "end": 493.86
+  },
+  {
+    "word": "logicamente",
+    "start": 493.86,
+    "end": 494.98
+  },
+  {
+    "word": "sono",
+    "start": 494.98,
+    "end": 496.02
+  },
+  {
+    "word": "state",
+    "start": 496.02,
+    "end": 496.28
+  },
+  {
+    "word": "validate",
+    "start": 496.28,
+    "end": 496.78
+  },
+  {
+    "word": "con",
+    "start": 496.78,
+    "end": 496.96
+  },
+  {
+    "word": "un",
+    "start": 496.96,
+    "end": 497.08
+  },
+  {
+    "word": "commit,",
+    "start": 497.08,
+    "end": 497.4
+  },
+  {
+    "word": "perché",
+    "start": 497.4,
+    "end": 497.98
+  },
+  {
+    "word": "appunto",
+    "start": 497.98,
+    "end": 498.64
+  },
+  {
+    "word": "abbiamo",
+    "start": 498.64,
+    "end": 498.84
+  },
+  {
+    "word": "visto",
+    "start": 498.84,
+    "end": 499.26
+  },
+  {
+    "word": "che",
+    "start": 499.26,
+    "end": 499.56
+  },
+  {
+    "word": "gli",
+    "start": 499.56,
+    "end": 500.62
+  },
+  {
+    "word": "operazioni",
+    "start": 500.62,
+    "end": 501.18
+  },
+  {
+    "word": "possono",
+    "start": 501.18,
+    "end": 501.76
+  },
+  {
+    "word": "eseguire",
+    "start": 501.76,
+    "end": 502.84
+  },
+  {
+    "word": "quei",
+    "start": 502.84,
+    "end": 503.1
+  },
+  {
+    "word": "dati,",
+    "start": 503.1,
+    "end": 503.52
+  },
+  {
+    "word": "non",
+    "start": 503.6,
+    "end": 503.68
+  },
+  {
+    "word": "ci",
+    "start": 503.68,
+    "end": 503.82
+  },
+  {
+    "word": "sono",
+    "start": 503.82,
+    "end": 504.0
+  },
+  {
+    "word": "problemi,",
+    "start": 504.0,
+    "end": 504.68
+  },
+  {
+    "word": "il",
+    "start": 504.84,
+    "end": 504.9
+  },
+  {
+    "word": "conto",
+    "start": 504.9,
+    "end": 505.22
+  },
+  {
+    "word": "corrente",
+    "start": 505.22,
+    "end": 505.72
+  },
+  {
+    "word": "ha",
+    "start": 505.72,
+    "end": 506.76
+  },
+  {
+    "word": "più",
+    "start": 506.76,
+    "end": 507.7
+  },
+  {
+    "word": "di",
+    "start": 507.7,
+    "end": 507.86
+  },
+  {
+    "word": "100",
+    "start": 507.86,
+    "end": 508.02
+  },
+  {
+    "word": "euro",
+    "start": 508.02,
+    "end": 508.58
+  },
+  {
+    "word": "e",
+    "start": 508.58,
+    "end": 508.88
+  },
+  {
+    "word": "possiamo",
+    "start": 508.88,
+    "end": 509.28
+  },
+  {
+    "word": "far",
+    "start": 509.28,
+    "end": 509.56
+  },
+  {
+    "word": "andare",
+    "start": 509.56,
+    "end": 509.8
+  },
+  {
+    "word": "tutto",
+    "start": 509.8,
+    "end": 510.08
+  },
+  {
+    "word": "a",
+    "start": 510.08,
+    "end": 510.36
+  },
+  {
+    "word": "buon",
+    "start": 510.36,
+    "end": 510.46
+  },
+  {
+    "word": "fine.",
+    "start": 510.46,
+    "end": 510.68
+  },
+  {
+    "word": "Quindi",
+    "start": 510.86,
+    "end": 510.98
+  },
+  {
+    "word": "queste",
+    "start": 510.98,
+    "end": 511.3
+  },
+  {
+    "word": "operazioni",
+    "start": 511.3,
+    "end": 511.7
+  },
+  {
+    "word": "vengono",
+    "start": 511.7,
+    "end": 512.1
+  },
+  {
+    "word": "validate",
+    "start": 512.1,
+    "end": 512.76
+  },
+  {
+    "word": "e",
+    "start": 512.76,
+    "end": 513.8
+  },
+  {
+    "word": "scritte",
+    "start": 513.8,
+    "end": 514.44
+  },
+  {
+    "word": "in",
+    "start": 514.44,
+    "end": 515.4
+  },
+  {
+    "word": "un",
+    "start": 515.4,
+    "end": 515.54
+  },
+  {
+    "word": "file",
+    "start": 515.54,
+    "end": 515.74
+  },
+  {
+    "word": "di",
+    "start": 515.74,
+    "end": 515.9
+  },
+  {
+    "word": "log.",
+    "start": 515.9,
+    "end": 516.18
+  },
+  {
+    "word": "Il",
+    "start": 516.48,
+    "end": 516.6
+  },
+  {
+    "word": "file",
+    "start": 516.6,
+    "end": 516.82
+  },
+  {
+    "word": "di",
+    "start": 516.82,
+    "end": 516.96
+  },
+  {
+    "word": "log",
+    "start": 516.96,
+    "end": 517.24
+  },
+  {
+    "word": "quindi",
+    "start": 517.24,
+    "end": 517.48
+  },
+  {
+    "word": "viene",
+    "start": 517.48,
+    "end": 517.88
+  },
+  {
+    "word": "scritto",
+    "start": 517.88,
+    "end": 518.62
+  },
+  {
+    "word": "dentro",
+    "start": 518.62,
+    "end": 520.06
+  },
+  {
+    "word": "il",
+    "start": 520.06,
+    "end": 520.32
+  },
+  {
+    "word": "disco",
+    "start": 520.32,
+    "end": 520.6
+  },
+  {
+    "word": "fisico",
+    "start": 520.6,
+    "end": 521.08
+  },
+  {
+    "word": "quando",
+    "start": 521.08,
+    "end": 521.34
+  },
+  {
+    "word": "facciamo",
+    "start": 521.34,
+    "end": 521.76
+  },
+  {
+    "word": "un",
+    "start": 521.76,
+    "end": 521.92
+  },
+  {
+    "word": "commit.",
+    "start": 521.92,
+    "end": 522.26
+  },
+  {
+    "word": "In",
+    "start": 523.4000000000001,
+    "end": 523.96
+  },
+  {
+    "word": "quel",
+    "start": 523.96,
+    "end": 524.1
+  },
+  {
+    "word": "momento",
+    "start": 524.1,
+    "end": 524.34
+  },
+  {
+    "word": "la",
+    "start": 524.34,
+    "end": 524.58
+  },
+  {
+    "word": "transazione",
+    "start": 524.58,
+    "end": 525.1
+  },
+  {
+    "word": "è",
+    "start": 525.1,
+    "end": 525.3
+  },
+  {
+    "word": "confermata",
+    "start": 525.3,
+    "end": 526.02
+  },
+  {
+    "word": "e",
+    "start": 526.02,
+    "end": 527.02
+  },
+  {
+    "word": "lo",
+    "start": 527.02,
+    "end": 527.16
+  },
+  {
+    "word": "stato",
+    "start": 527.16,
+    "end": 527.38
+  },
+  {
+    "word": "logico",
+    "start": 527.38,
+    "end": 527.98
+  },
+  {
+    "word": "è",
+    "start": 527.98,
+    "end": 528.28
+  },
+  {
+    "word": "al",
+    "start": 528.28,
+    "end": 528.44
+  },
+  {
+    "word": "sicuro",
+    "start": 528.44,
+    "end": 528.92
+  },
+  {
+    "word": "nella",
+    "start": 528.92,
+    "end": 529.26
+  },
+  {
+    "word": "memoria",
+    "start": 529.26,
+    "end": 529.6
+  },
+  {
+    "word": "permanente",
+    "start": 529.6,
+    "end": 530.34
+  },
+  {
+    "word": "e",
+    "start": 530.34,
+    "end": 531.46
+  },
+  {
+    "word": "le",
+    "start": 531.46,
+    "end": 531.72
+  },
+  {
+    "word": "pagine",
+    "start": 531.72,
+    "end": 532.42
+  },
+  {
+    "word": "potrebbero",
+    "start": 532.42,
+    "end": 532.98
+  },
+  {
+    "word": "anche",
+    "start": 532.98,
+    "end": 533.26
+  },
+  {
+    "word": "non",
+    "start": 533.26,
+    "end": 533.44
+  },
+  {
+    "word": "essere",
+    "start": 533.44,
+    "end": 533.7
+  },
+  {
+    "word": "state",
+    "start": 533.7,
+    "end": 533.98
+  },
+  {
+    "word": "modificate,",
+    "start": 533.98,
+    "end": 534.66
+  },
+  {
+    "word": "come",
+    "start": 534.82,
+    "end": 534.94
+  },
+  {
+    "word": "dicevo",
+    "start": 534.94,
+    "end": 535.28
+  },
+  {
+    "word": "prima,",
+    "start": 535.28,
+    "end": 535.48
+  },
+  {
+    "word": "e",
+    "start": 535.6,
+    "end": 535.68
+  },
+  {
+    "word": "sono",
+    "start": 535.68,
+    "end": 535.82
+  },
+  {
+    "word": "ancora",
+    "start": 535.82,
+    "end": 536.12
+  },
+  {
+    "word": "i",
+    "start": 536.12,
+    "end": 536.28
+  },
+  {
+    "word": "RAM.",
+    "start": 536.28,
+    "end": 536.46
+  },
+  {
+    "word": "Quando",
+    "start": 537.54,
+    "end": 537.88
+  },
+  {
+    "word": "è",
+    "start": 537.88,
+    "end": 538.16
+  },
+  {
+    "word": "che",
+    "start": 538.16,
+    "end": 538.28
+  },
+  {
+    "word": "invece",
+    "start": 538.28,
+    "end": 538.52
+  },
+  {
+    "word": "le",
+    "start": 538.52,
+    "end": 538.72
+  },
+  {
+    "word": "pagine",
+    "start": 538.72,
+    "end": 539.16
+  },
+  {
+    "word": "vengono",
+    "start": 539.16,
+    "end": 539.72
+  },
+  {
+    "word": "scritte",
+    "start": 539.72,
+    "end": 540.32
+  },
+  {
+    "word": "dalla",
+    "start": 540.32,
+    "end": 540.64
+  },
+  {
+    "word": "RAM",
+    "start": 540.64,
+    "end": 541.22
+  },
+  {
+    "word": "al",
+    "start": 541.22,
+    "end": 542.08
+  },
+  {
+    "word": "disco,",
+    "start": 542.08,
+    "end": 542.48
+  },
+  {
+    "word": "quando",
+    "start": 542.6,
+    "end": 542.72
+  },
+  {
+    "word": "è",
+    "start": 542.72,
+    "end": 542.88
+  },
+  {
+    "word": "che",
+    "start": 542.88,
+    "end": 542.96
+  },
+  {
+    "word": "si",
+    "start": 542.96,
+    "end": 543.14
+  },
+  {
+    "word": "fa",
+    "start": 543.14,
+    "end": 543.36
+  },
+  {
+    "word": "questo",
+    "start": 543.36,
+    "end": 543.7
+  },
+  {
+    "word": "flush,",
+    "start": 543.7,
+    "end": 544.26
+  },
+  {
+    "word": "flash?",
+    "start": 544.68,
+    "end": 544.88
+  },
+  {
+    "word": "Lo",
+    "start": 545.96,
+    "end": 546.88
+  },
+  {
+    "word": "stato",
+    "start": 546.88,
+    "end": 547.14
+  },
+  {
+    "word": "fisico",
+    "start": 547.14,
+    "end": 547.76
+  },
+  {
+    "word": "avanza",
+    "start": 547.76,
+    "end": 549.02
+  },
+  {
+    "word": "quando",
+    "start": 549.02,
+    "end": 549.72
+  },
+  {
+    "word": "il",
+    "start": 549.72,
+    "end": 550.26
+  },
+  {
+    "word": "DBMS",
+    "start": 550.26,
+    "end": 551.46
+  },
+  {
+    "word": "scrive",
+    "start": 551.46,
+    "end": 552.88
+  },
+  {
+    "word": "le",
+    "start": 552.88,
+    "end": 553.04
+  },
+  {
+    "word": "pagine",
+    "start": 553.04,
+    "end": 553.28
+  },
+  {
+    "word": "sul",
+    "start": 553.28,
+    "end": 553.52
+  },
+  {
+    "word": "disco,",
+    "start": 553.52,
+    "end": 553.92
+  },
+  {
+    "word": "quando",
+    "start": 554.76,
+    "end": 554.88
+  },
+  {
+    "word": "magari",
+    "start": 554.88,
+    "end": 555.76
+  },
+  {
+    "word": "li",
+    "start": 555.76,
+    "end": 555.96
+  },
+  {
+    "word": "serve",
+    "start": 555.96,
+    "end": 556.1
+  },
+  {
+    "word": "spazio,",
+    "start": 556.1,
+    "end": 556.82
+  },
+  {
+    "word": "ma",
+    "start": 557.4,
+    "end": 557.52
+  },
+  {
+    "word": "sicuramente",
+    "start": 557.52,
+    "end": 558.14
+  },
+  {
+    "word": "quando",
+    "start": 558.14,
+    "end": 558.48
+  },
+  {
+    "word": "si",
+    "start": 558.48,
+    "end": 558.72
+  },
+  {
+    "word": "fa",
+    "start": 558.72,
+    "end": 558.94
+  },
+  {
+    "word": "un",
+    "start": 558.94,
+    "end": 559.18
+  },
+  {
+    "word": "checkpoint,",
+    "start": 559.18,
+    "end": 559.64
+  },
+  {
+    "word": "quindi",
+    "start": 559.96,
+    "end": 560.14
+  },
+  {
+    "word": "il",
+    "start": 560.14,
+    "end": 561.04
+  },
+  {
+    "word": "checkpoint",
+    "start": 561.04,
+    "end": 561.46
+  },
+  {
+    "word": "è",
+    "start": 561.46,
+    "end": 561.76
+  },
+  {
+    "word": "un",
+    "start": 561.76,
+    "end": 561.78
+  },
+  {
+    "word": "'operazione",
+    "start": 561.78,
+    "end": 562.16
+  },
+  {
+    "word": "periodica,",
+    "start": 562.16,
+    "end": 563.14
+  },
+  {
+    "word": "cioè",
+    "start": 563.3,
+    "end": 563.54
+  },
+  {
+    "word": "eseguita",
+    "start": 563.54,
+    "end": 564.1
+  },
+  {
+    "word": "intervalli",
+    "start": 564.1,
+    "end": 564.6
+  },
+  {
+    "word": "regolari,",
+    "start": 564.6,
+    "end": 565.18
+  },
+  {
+    "word": "che",
+    "start": 565.98,
+    "end": 567.68
+  },
+  {
+    "word": "copia",
+    "start": 567.68,
+    "end": 568.66
+  },
+  {
+    "word": "sul",
+    "start": 568.66,
+    "end": 569.18
+  },
+  {
+    "word": "disco",
+    "start": 569.18,
+    "end": 569.8
+  },
+  {
+    "word": "tutte",
+    "start": 569.8,
+    "end": 570.48
+  },
+  {
+    "word": "le",
+    "start": 570.48,
+    "end": 570.8
+  },
+  {
+    "word": "pagine",
+    "start": 570.8,
+    "end": 571.1
+  },
+  {
+    "word": "modificate,",
+    "start": 571.1,
+    "end": 571.84
+  },
+  {
+    "word": "anche",
+    "start": 571.84,
+    "end": 572.64
+  },
+  {
+    "word": "quelle",
+    "start": 572.64,
+    "end": 573.04
+  },
+  {
+    "word": "di",
+    "start": 573.04,
+    "end": 573.42
+  },
+  {
+    "word": "transazioni",
+    "start": 573.42,
+    "end": 574.14
+  },
+  {
+    "word": "che",
+    "start": 574.14,
+    "end": 574.6
+  },
+  {
+    "word": "non",
+    "start": 574.6,
+    "end": 574.76
+  },
+  {
+    "word": "hanno",
+    "start": 574.76,
+    "end": 574.96
+  },
+  {
+    "word": "ancora",
+    "start": 574.96,
+    "end": 575.22
+  },
+  {
+    "word": "fatto",
+    "start": 575.22,
+    "end": 575.48
+  },
+  {
+    "word": "il",
+    "start": 575.48,
+    "end": 575.64
+  },
+  {
+    "word": "commit.",
+    "start": 575.64,
+    "end": 575.94
+  },
+  {
+    "word": "Quindi,",
+    "start": 576.6600000000001,
+    "end": 577.34
+  },
+  {
+    "word": "diciamo",
+    "start": 577.9,
+    "end": 578.22
+  },
+  {
+    "word": "così,",
+    "start": 578.22,
+    "end": 578.54
+  },
+  {
+    "word": "la",
+    "start": 579.44,
+    "end": 579.56
+  },
+  {
+    "word": "scrittura",
+    "start": 579.56,
+    "end": 580.26
+  },
+  {
+    "word": "dello",
+    "start": 580.26,
+    "end": 582.04
+  },
+  {
+    "word": "stato",
+    "start": 582.04,
+    "end": 582.34
+  },
+  {
+    "word": "fisico,",
+    "start": 582.34,
+    "end": 583.0
+  },
+  {
+    "word": "quindi",
+    "start": 583.32,
+    "end": 583.6
+  },
+  {
+    "word": "della",
+    "start": 583.6,
+    "end": 583.88
+  },
+  {
+    "word": "base",
+    "start": 583.88,
+    "end": 584.18
+  },
+  {
+    "word": "di",
+    "start": 584.18,
+    "end": 584.34
+  },
+  {
+    "word": "dati,",
+    "start": 584.34,
+    "end": 585.02
+  },
+  {
+    "word": "è",
+    "start": 585.46,
+    "end": 586.16
+  },
+  {
+    "word": "indipendente",
+    "start": 586.16,
+    "end": 587.42
+  },
+  {
+    "word": "dalla",
+    "start": 587.42,
+    "end": 588.0
+  },
+  {
+    "word": "scrittura",
+    "start": 588.0,
+    "end": 589.02
+  },
+  {
+    "word": "dello",
+    "start": 589.02,
+    "end": 589.56
+  },
+  {
+    "word": "stato",
+    "start": 589.56,
+    "end": 589.88
+  },
+  {
+    "word": "logico,",
+    "start": 589.88,
+    "end": 590.48
+  },
+  {
+    "word": "quindi",
+    "start": 590.6,
+    "end": 590.74
+  },
+  {
+    "word": "del",
+    "start": 590.74,
+    "end": 590.96
+  },
+  {
+    "word": "file",
+    "start": 590.96,
+    "end": 591.16
+  },
+  {
+    "word": "di",
+    "start": 591.16,
+    "end": 591.3
+  },
+  {
+    "word": "log.",
+    "start": 591.3,
+    "end": 591.56
+  },
+  {
+    "word": "Lo",
+    "start": 592.34,
+    "end": 592.58
+  },
+  {
+    "word": "ripeto,",
+    "start": 592.58,
+    "end": 592.94
+  },
+  {
+    "word": "quando",
+    "start": 593.1,
+    "end": 593.18
+  },
+  {
+    "word": "dico",
+    "start": 593.18,
+    "end": 593.6
+  },
+  {
+    "word": "scrittura,",
+    "start": 593.6,
+    "end": 594.28
+  },
+  {
+    "word": "intendo",
+    "start": 594.42,
+    "end": 594.9
+  },
+  {
+    "word": "scrittura",
+    "start": 594.9,
+    "end": 595.6
+  },
+  {
+    "word": "sul",
+    "start": 595.6,
+    "end": 595.82
+  },
+  {
+    "word": "disco",
+    "start": 595.82,
+    "end": 596.12
+  },
+  {
+    "word": "fisso.",
+    "start": 596.12,
+    "end": 596.64
+  },
+  {
+    "word": "Nel",
+    "start": 598.4,
+    "end": 599.56
+  },
+  {
+    "word": "file",
+    "start": 599.56,
+    "end": 600.5
+  },
+  {
+    "word": "di",
+    "start": 600.5,
+    "end": 601.24
+  },
+  {
+    "word": "log,",
+    "start": 601.24,
+    "end": 601.98
+  },
+  {
+    "word": "oltre",
+    "start": 602.58,
+    "end": 603.86
+  },
+  {
+    "word": "ai",
+    "start": 603.86,
+    "end": 604.82
+  },
+  {
+    "word": "record",
+    "start": 604.82,
+    "end": 605.3
+  },
+  {
+    "word": "delle",
+    "start": 605.3,
+    "end": 605.64
+  },
+  {
+    "word": "operazioni",
+    "start": 605.64,
+    "end": 606.08
+  },
+  {
+    "word": "che",
+    "start": 606.08,
+    "end": 606.24
+  },
+  {
+    "word": "vengono",
+    "start": 606.24,
+    "end": 606.54
+  },
+  {
+    "word": "scritte,",
+    "start": 606.54,
+    "end": 607.12
+  },
+  {
+    "word": "ci",
+    "start": 607.6,
+    "end": 608.38
+  },
+  {
+    "word": "viene",
+    "start": 608.38,
+    "end": 608.58
+  },
+  {
+    "word": "scritto",
+    "start": 608.58,
+    "end": 609.22
+  },
+  {
+    "word": "anche",
+    "start": 609.22,
+    "end": 609.96
+  },
+  {
+    "word": "l",
+    "start": 609.96,
+    "end": 610.1
+  },
+  {
+    "word": "'operazione",
+    "start": 610.1,
+    "end": 610.72
+  },
+  {
+    "word": "di",
+    "start": 610.72,
+    "end": 611.26
+  },
+  {
+    "word": "checkpoint,",
+    "start": 611.26,
+    "end": 612.46
+  },
+  {
+    "word": "quindi",
+    "start": 613.52,
+    "end": 614.16
+  },
+  {
+    "word": "quando",
+    "start": 614.16,
+    "end": 614.38
+  },
+  {
+    "word": "vengono",
+    "start": 614.38,
+    "end": 614.76
+  },
+  {
+    "word": "trasferite",
+    "start": 614.76,
+    "end": 615.38
+  },
+  {
+    "word": "le",
+    "start": 615.38,
+    "end": 616.22
+  },
+  {
+    "word": "pagine",
+    "start": 616.22,
+    "end": 616.6
+  },
+  {
+    "word": "dalla",
+    "start": 616.6,
+    "end": 616.98
+  },
+  {
+    "word": "RAM",
+    "start": 616.98,
+    "end": 617.44
+  },
+  {
+    "word": "al",
+    "start": 617.44,
+    "end": 618.42
+  },
+  {
+    "word": "disco",
+    "start": 618.42,
+    "end": 618.6
+  },
+  {
+    "word": "fisso,",
+    "start": 618.6,
+    "end": 619.0
+  },
+  {
+    "word": "quindi",
+    "start": 619.0,
+    "end": 619.22
+  },
+  {
+    "word": "vengono",
+    "start": 619.22,
+    "end": 620.84
+  },
+  {
+    "word": "presi",
+    "start": 620.84,
+    "end": 621.16
+  },
+  {
+    "word": "le",
+    "start": 621.16,
+    "end": 621.24
+  },
+  {
+    "word": "operazioni",
+    "start": 621.24,
+    "end": 621.94
+  },
+  {
+    "word": "che",
+    "start": 621.94,
+    "end": 623.76
+  },
+  {
+    "word": "hanno,",
+    "start": 623.76,
+    "end": 624.0
+  },
+  {
+    "word": "cioè",
+    "start": 624.24,
+    "end": 624.28
+  },
+  {
+    "word": "le",
+    "start": 624.28,
+    "end": 624.82
+  },
+  {
+    "word": "pagine",
+    "start": 624.82,
+    "end": 625.1
+  },
+  {
+    "word": "modificate",
+    "start": 625.1,
+    "end": 625.78
+  },
+  {
+    "word": "dalle",
+    "start": 625.78,
+    "end": 626.0
+  },
+  {
+    "word": "operazioni",
+    "start": 626.0,
+    "end": 626.74
+  },
+  {
+    "word": "e",
+    "start": 628.22,
+    "end": 628.82
+  },
+  {
+    "word": "vengono",
+    "start": 628.82,
+    "end": 629.12
+  },
+  {
+    "word": "riportate",
+    "start": 629.12,
+    "end": 629.9
+  },
+  {
+    "word": "sulla",
+    "start": 629.9,
+    "end": 630.14
+  },
+  {
+    "word": "base",
+    "start": 630.14,
+    "end": 630.4
+  },
+  {
+    "word": "di",
+    "start": 630.4,
+    "end": 630.54
+  },
+  {
+    "word": "dati",
+    "start": 630.54,
+    "end": 630.9
+  },
+  {
+    "word": "fisica",
+    "start": 630.9,
+    "end": 631.74
+  },
+  {
+    "word": "dentro",
+    "start": 631.74,
+    "end": 632.24
+  },
+  {
+    "word": "il",
+    "start": 632.24,
+    "end": 632.74
+  },
+  {
+    "word": "disco,",
+    "start": 632.74,
+    "end": 633.1
+  },
+  {
+    "word": "e",
+    "start": 633.74,
+    "end": 634.34
+  },
+  {
+    "word": "viene",
+    "start": 634.34,
+    "end": 634.6
+  },
+  {
+    "word": "anche",
+    "start": 634.6,
+    "end": 634.9
+  },
+  {
+    "word": "segnato",
+    "start": 634.9,
+    "end": 635.5
+  },
+  {
+    "word": "nel",
+    "start": 635.5,
+    "end": 636.92
+  },
+  {
+    "word": "file",
+    "start": 636.92,
+    "end": 637.12
+  },
+  {
+    "word": "di",
+    "start": 637.12,
+    "end": 637.28
+  },
+  {
+    "word": "log",
+    "start": 637.28,
+    "end": 637.5
+  },
+  {
+    "word": "con",
+    "start": 637.5,
+    "end": 637.74
+  },
+  {
+    "word": "un",
+    "start": 637.74,
+    "end": 637.94
+  },
+  {
+    "word": "record",
+    "start": 637.94,
+    "end": 639.0
+  },
+  {
+    "word": "ck",
+    "start": 639.0,
+    "end": 639.62
+  },
+  {
+    "word": "checkpoint.",
+    "start": 639.62,
+    "end": 640.5
+  },
+  {
+    "word": "C",
+    "start": 642.22,
+    "end": 642.82
+  },
+  {
+    "word": "'è",
+    "start": 642.82,
+    "end": 642.92
+  },
+  {
+    "word": "da",
+    "start": 642.92,
+    "end": 643.04
+  },
+  {
+    "word": "parlare",
+    "start": 643.04,
+    "end": 643.96
+  },
+  {
+    "word": "anche",
+    "start": 643.96,
+    "end": 644.24
+  },
+  {
+    "word": "di",
+    "start": 644.24,
+    "end": 644.4
+  },
+  {
+    "word": "una",
+    "start": 644.4,
+    "end": 644.54
+  },
+  {
+    "word": "regola",
+    "start": 644.54,
+    "end": 644.82
+  },
+  {
+    "word": "che",
+    "start": 644.82,
+    "end": 645.02
+  },
+  {
+    "word": "tiene",
+    "start": 645.02,
+    "end": 645.24
+  },
+  {
+    "word": "in",
+    "start": 645.24,
+    "end": 645.4
+  },
+  {
+    "word": "piedi",
+    "start": 645.4,
+    "end": 645.6
+  },
+  {
+    "word": "tutto,",
+    "start": 645.6,
+    "end": 645.96
+  },
+  {
+    "word": "ovvero",
+    "start": 645.96,
+    "end": 647.28
+  },
+  {
+    "word": "prima",
+    "start": 647.28,
+    "end": 647.84
+  },
+  {
+    "word": "di",
+    "start": 647.84,
+    "end": 648.02
+  },
+  {
+    "word": "scrivere",
+    "start": 648.02,
+    "end": 648.36
+  },
+  {
+    "word": "una",
+    "start": 648.36,
+    "end": 648.52
+  },
+  {
+    "word": "pagina",
+    "start": 648.52,
+    "end": 648.78
+  },
+  {
+    "word": "sul",
+    "start": 648.78,
+    "end": 649.02
+  },
+  {
+    "word": "disco,",
+    "start": 649.02,
+    "end": 649.46
+  },
+  {
+    "word": "il",
+    "start": 650.64,
+    "end": 650.94
+  },
+  {
+    "word": "dbms",
+    "start": 650.94,
+    "end": 651.94
+  },
+  {
+    "word": "scrive",
+    "start": 651.94,
+    "end": 653.56
+  },
+  {
+    "word": "nel",
+    "start": 653.56,
+    "end": 653.96
+  },
+  {
+    "word": "log",
+    "start": 653.96,
+    "end": 654.42
+  },
+  {
+    "word": "il",
+    "start": 654.42,
+    "end": 654.66
+  },
+  {
+    "word": "valore",
+    "start": 654.66,
+    "end": 654.94
+  },
+  {
+    "word": "vecchio,",
+    "start": 654.94,
+    "end": 655.46
+  },
+  {
+    "word": "questa",
+    "start": 657.74,
+    "end": 658.82
+  },
+  {
+    "word": "si",
+    "start": 658.82,
+    "end": 659.54
+  },
+  {
+    "word": "chiama",
+    "start": 659.54,
+    "end": 660.08
+  },
+  {
+    "word": "write",
+    "start": 660.08,
+    "end": 661.48
+  },
+  {
+    "word": "-head",
+    "start": 661.48,
+    "end": 662.14
+  },
+  {
+    "word": "-log,",
+    "start": 662.14,
+    "end": 662.68
+  },
+  {
+    "word": "così",
+    "start": 663.3,
+    "end": 664.4
+  },
+  {
+    "word": "se",
+    "start": 664.4,
+    "end": 665.12
+  },
+  {
+    "word": "sul",
+    "start": 665.12,
+    "end": 665.46
+  },
+  {
+    "word": "disco",
+    "start": 665.46,
+    "end": 665.9
+  },
+  {
+    "word": "finisce",
+    "start": 665.9,
+    "end": 666.36
+  },
+  {
+    "word": "rounds,",
+    "start": 666.36,
+    "end": 666.36
+  },
+  {
+    "word": "c",
+    "start": 666.36,
+    "end": 666.76
+  },
+  {
+    "word": "'è",
+    "start": 666.76,
+    "end": 666.78
+  },
+  {
+    "word": "qualcosa",
+    "start": 666.78,
+    "end": 666.78
+  },
+  {
+    "word": "di",
+    "start": 666.78,
+    "end": 667.0
+  },
+  {
+    "word": "non",
+    "start": 667.0,
+    "end": 667.12
+  },
+  {
+    "word": "confermato,",
+    "start": 667.12,
+    "end": 667.96
+  },
+  {
+    "word": "il",
+    "start": 668.72,
+    "end": 669.2
+  },
+  {
+    "word": "modo",
+    "start": 669.2,
+    "end": 669.58
+  },
+  {
+    "word": "per",
+    "start": 669.58,
+    "end": 670.3
+  },
+  {
+    "word": "disfare,",
+    "start": 670.3,
+    "end": 670.9
+  },
+  {
+    "word": "quindi",
+    "start": 671.02,
+    "end": 671.24
+  },
+  {
+    "word": "per",
+    "start": 671.24,
+    "end": 671.52
+  },
+  {
+    "word": "annullare",
+    "start": 671.52,
+    "end": 672.4
+  },
+  {
+    "word": "quei",
+    "start": 672.4,
+    "end": 673.66
+  },
+  {
+    "word": "operazioni",
+    "start": 673.66,
+    "end": 674.36
+  },
+  {
+    "word": "è",
+    "start": 674.36,
+    "end": 674.94
+  },
+  {
+    "word": "già",
+    "start": 674.94,
+    "end": 675.14
+  },
+  {
+    "word": "nel",
+    "start": 675.14,
+    "end": 675.34
+  },
+  {
+    "word": "log,",
+    "start": 675.34,
+    "end": 675.72
+  },
+  {
+    "word": "quindi",
+    "start": 677.8000000000001,
+    "end": 678.6
+  },
+  {
+    "word": "lo",
+    "start": 678.6,
+    "end": 679.4
+  },
+  {
+    "word": "stato",
+    "start": 679.4,
+    "end": 679.66
+  },
+  {
+    "word": "logico",
+    "start": 679.66,
+    "end": 680.3
+  },
+  {
+    "word": "avanza",
+    "start": 680.3,
+    "end": 681.0
+  },
+  {
+    "word": "con",
+    "start": 681.0,
+    "end": 681.46
+  },
+  {
+    "word": "il",
+    "start": 681.46,
+    "end": 681.6
+  },
+  {
+    "word": "commit",
+    "start": 681.6,
+    "end": 681.98
+  },
+  {
+    "word": "e",
+    "start": 681.98,
+    "end": 682.64
+  },
+  {
+    "word": "si",
+    "start": 682.64,
+    "end": 682.8
+  },
+  {
+    "word": "legge",
+    "start": 682.8,
+    "end": 683.02
+  },
+  {
+    "word": "nel",
+    "start": 683.02,
+    "end": 683.22
+  },
+  {
+    "word": "log,",
+    "start": 683.22,
+    "end": 683.56
+  },
+  {
+    "word": "lo",
+    "start": 683.8,
+    "end": 683.92
+  },
+  {
+    "word": "stato",
+    "start": 683.92,
+    "end": 684.16
+  },
+  {
+    "word": "fisico",
+    "start": 684.16,
+    "end": 684.66
+  },
+  {
+    "word": "avanza",
+    "start": 684.66,
+    "end": 685.4
+  },
+  {
+    "word": "quando",
+    "start": 685.4,
+    "end": 685.64
+  },
+  {
+    "word": "le",
+    "start": 685.64,
+    "end": 685.9
+  },
+  {
+    "word": "pagine",
+    "start": 685.9,
+    "end": 686.34
+  },
+  {
+    "word": "scendono",
+    "start": 686.34,
+    "end": 687.5
+  },
+  {
+    "word": "sul",
+    "start": 687.5,
+    "end": 687.98
+  },
+  {
+    "word": "disco",
+    "start": 687.98,
+    "end": 688.42
+  },
+  {
+    "word": "e",
+    "start": 688.42,
+    "end": 689.24
+  },
+  {
+    "word": "si",
+    "start": 689.24,
+    "end": 689.4
+  },
+  {
+    "word": "leggono",
+    "start": 689.4,
+    "end": 689.8
+  },
+  {
+    "word": "nella",
+    "start": 689.8,
+    "end": 691.2
+  },
+  {
+    "word": "base",
+    "start": 691.2,
+    "end": 691.46
+  },
+  {
+    "word": "di",
+    "start": 691.46,
+    "end": 691.62
+  },
+  {
+    "word": "dati.",
+    "start": 691.62,
+    "end": 692.04
+  },
+  {
+    "word": "Ora",
+    "start": 693.98,
+    "end": 694.72
+  },
+  {
+    "word": "mettiamo",
+    "start": 694.72,
+    "end": 695.18
+  },
+  {
+    "word": "il",
+    "start": 695.18,
+    "end": 695.36
+  },
+  {
+    "word": "bonifico",
+    "start": 695.36,
+    "end": 696.1
+  },
+  {
+    "word": "su",
+    "start": 696.1,
+    "end": 696.48
+  },
+  {
+    "word": "una",
+    "start": 696.48,
+    "end": 696.64
+  },
+  {
+    "word": "linea",
+    "start": 696.64,
+    "end": 696.9
+  },
+  {
+    "word": "temporale,",
+    "start": 696.9,
+    "end": 697.64
+  },
+  {
+    "word": "in",
+    "start": 698.16,
+    "end": 698.62
+  },
+  {
+    "word": "alto",
+    "start": 698.62,
+    "end": 698.86
+  },
+  {
+    "word": "il",
+    "start": 698.86,
+    "end": 699.06
+  },
+  {
+    "word": "log,",
+    "start": 699.06,
+    "end": 699.42
+  },
+  {
+    "word": "in",
+    "start": 700.08,
+    "end": 700.3
+  },
+  {
+    "word": "mezzo",
+    "start": 700.3,
+    "end": 700.58
+  },
+  {
+    "word": "la",
+    "start": 700.58,
+    "end": 700.74
+  },
+  {
+    "word": "RAM,",
+    "start": 700.74,
+    "end": 701.1
+  },
+  {
+    "word": "in",
+    "start": 701.5,
+    "end": 701.94
+  },
+  {
+    "word": "basso",
+    "start": 701.94,
+    "end": 702.24
+  },
+  {
+    "word": "il",
+    "start": 702.24,
+    "end": 702.38
+  },
+  {
+    "word": "disco,",
+    "start": 702.38,
+    "end": 702.72
+  },
+  {
+    "word": "t",
+    "start": 704.34,
+    "end": 704.6
+  },
+  {
+    "word": "porta",
+    "start": 704.6,
+    "end": 705.5
+  },
+  {
+    "word": "a",
+    "start": 705.5,
+    "end": 706.02
+  },
+  {
+    "word": "a",
+    "start": 706.02,
+    "end": 706.36
+  },
+  {
+    "word": "400,",
+    "start": 706.36,
+    "end": 706.82
+  },
+  {
+    "word": "poi",
+    "start": 707.84,
+    "end": 708.12
+  },
+  {
+    "word": "arriva",
+    "start": 708.12,
+    "end": 708.34
+  },
+  {
+    "word": "un",
+    "start": 708.34,
+    "end": 708.48
+  },
+  {
+    "word": "checkpoint,",
+    "start": 708.48,
+    "end": 708.82
+  },
+  {
+    "word": "a",
+    "start": 710.1,
+    "end": 710.44
+  },
+  {
+    "word": "che",
+    "start": 710.44,
+    "end": 710.92
+  },
+  {
+    "word": "vale",
+    "start": 710.92,
+    "end": 711.12
+  },
+  {
+    "word": "400",
+    "start": 711.12,
+    "end": 711.78
+  },
+  {
+    "word": "viene",
+    "start": 711.78,
+    "end": 712.56
+  },
+  {
+    "word": "scritto",
+    "start": 712.56,
+    "end": 713.02
+  },
+  {
+    "word": "sul",
+    "start": 713.02,
+    "end": 713.24
+  },
+  {
+    "word": "disco,",
+    "start": 713.24,
+    "end": 713.64
+  },
+  {
+    "word": "anche",
+    "start": 713.64,
+    "end": 714.68
+  },
+  {
+    "word": "se",
+    "start": 714.68,
+    "end": 714.84
+  },
+  {
+    "word": "il",
+    "start": 714.84,
+    "end": 714.96
+  },
+  {
+    "word": "commit",
+    "start": 714.96,
+    "end": 715.14
+  },
+  {
+    "word": "non",
+    "start": 715.14,
+    "end": 715.4
+  },
+  {
+    "word": "c",
+    "start": 715.4,
+    "end": 715.58
+  },
+  {
+    "word": "'è",
+    "start": 715.58,
+    "end": 715.6
+  },
+  {
+    "word": "ancora,",
+    "start": 715.6,
+    "end": 716.0
+  },
+  {
+    "word": "poi",
+    "start": 717.1,
+    "end": 717.54
+  },
+  {
+    "word": "t",
+    "start": 717.54,
+    "end": 718.12
+  },
+  {
+    "word": "porta",
+    "start": 718.12,
+    "end": 718.86
+  },
+  {
+    "word": "b",
+    "start": 718.86,
+    "end": 719.3
+  },
+  {
+    "word": "a",
+    "start": 719.3,
+    "end": 719.6
+  },
+  {
+    "word": "300",
+    "start": 719.6,
+    "end": 719.96
+  },
+  {
+    "word": "ed",
+    "start": 719.96,
+    "end": 721.2
+  },
+  {
+    "word": "ecco",
+    "start": 721.2,
+    "end": 721.56
+  },
+  {
+    "word": "il",
+    "start": 721.56,
+    "end": 721.84
+  },
+  {
+    "word": "commit,",
+    "start": 721.84,
+    "end": 722.3
+  },
+  {
+    "word": "lo",
+    "start": 723.1,
+    "end": 723.34
+  },
+  {
+    "word": "stato",
+    "start": 723.34,
+    "end": 723.5
+  },
+  {
+    "word": "logico",
+    "start": 723.5,
+    "end": 724.04
+  },
+  {
+    "word": "avanza,",
+    "start": 724.04,
+    "end": 724.68
+  },
+  {
+    "word": "ma",
+    "start": 725.88,
+    "end": 726.4
+  },
+  {
+    "word": "b",
+    "start": 726.4,
+    "end": 726.8
+  },
+  {
+    "word": "uguale",
+    "start": 726.8,
+    "end": 727.48
+  },
+  {
+    "word": "a",
+    "start": 727.48,
+    "end": 727.54
+  },
+  {
+    "word": "300",
+    "start": 727.54,
+    "end": 728.02
+  },
+  {
+    "word": "e",
+    "start": 728.02,
+    "end": 728.22
+  },
+  {
+    "word": "ancora",
+    "start": 728.22,
+    "end": 728.52
+  },
+  {
+    "word": "solamente",
+    "start": 728.52,
+    "end": 728.9
+  },
+  {
+    "word": "in",
+    "start": 728.9,
+    "end": 729.26
+  },
+  {
+    "word": "RAM,",
+    "start": 729.26,
+    "end": 729.48
+  },
+  {
+    "word": "quindi",
+    "start": 730.4,
+    "end": 731.3
+  },
+  {
+    "word": "al",
+    "start": 731.3,
+    "end": 731.5
+  },
+  {
+    "word": "checkpoint",
+    "start": 731.5,
+    "end": 731.88
+  },
+  {
+    "word": "successivo",
+    "start": 731.88,
+    "end": 732.94
+  },
+  {
+    "word": "anche",
+    "start": 732.94,
+    "end": 734.04
+  },
+  {
+    "word": "b",
+    "start": 734.04,
+    "end": 734.34
+  },
+  {
+    "word": "viene",
+    "start": 734.34,
+    "end": 734.52
+  },
+  {
+    "word": "scritto",
+    "start": 734.52,
+    "end": 734.96
+  },
+  {
+    "word": "dentro",
+    "start": 734.96,
+    "end": 735.18
+  },
+  {
+    "word": "il",
+    "start": 735.18,
+    "end": 735.34
+  },
+  {
+    "word": "disco",
+    "start": 735.34,
+    "end": 735.56
+  },
+  {
+    "word": "fisso",
+    "start": 735.56,
+    "end": 736.06
+  },
+  {
+    "word": "e",
+    "start": 736.06,
+    "end": 736.4
+  },
+  {
+    "word": "a",
+    "start": 736.4,
+    "end": 736.48
+  },
+  {
+    "word": "quel",
+    "start": 736.48,
+    "end": 736.62
+  },
+  {
+    "word": "punto",
+    "start": 736.62,
+    "end": 737.02
+  },
+  {
+    "word": "i",
+    "start": 737.02,
+    "end": 737.54
+  },
+  {
+    "word": "due",
+    "start": 737.54,
+    "end": 737.64
+  },
+  {
+    "word": "stati",
+    "start": 737.64,
+    "end": 738.04
+  },
+  {
+    "word": "coincidono.",
+    "start": 738.04,
+    "end": 738.66
+  },
+  {
+    "word": "Ora",
+    "start": 740.02,
+    "end": 740.78
+  },
+  {
+    "word": "spostiamo",
+    "start": 740.78,
+    "end": 741.2
+  },
+  {
+    "word": "il",
+    "start": 741.2,
+    "end": 741.34
+  },
+  {
+    "word": "guasto,",
+    "start": 741.34,
+    "end": 741.68
+  },
+  {
+    "word": "prima",
+    "start": 742.22,
+    "end": 742.42
+  },
+  {
+    "word": "del",
+    "start": 742.42,
+    "end": 742.58
+  },
+  {
+    "word": "commit",
+    "start": 742.58,
+    "end": 742.98
+  },
+  {
+    "word": "ti",
+    "start": 742.98,
+    "end": 743.86
+  },
+  {
+    "word": "non",
+    "start": 743.86,
+    "end": 743.98
+  },
+  {
+    "word": "è",
+    "start": 743.98,
+    "end": 744.12
+  },
+  {
+    "word": "confermata",
+    "start": 744.12,
+    "end": 744.72
+  },
+  {
+    "word": "e",
+    "start": 744.72,
+    "end": 744.84
+  },
+  {
+    "word": "va",
+    "start": 744.84,
+    "end": 744.98
+  },
+  {
+    "word": "disfatta,",
+    "start": 744.98,
+    "end": 745.6
+  },
+  {
+    "word": "se",
+    "start": 746.3,
+    "end": 746.48
+  },
+  {
+    "word": "un",
+    "start": 746.48,
+    "end": 746.62
+  },
+  {
+    "word": "checkpoint",
+    "start": 746.62,
+    "end": 747.0
+  },
+  {
+    "word": "ha",
+    "start": 747.0,
+    "end": 747.44
+  },
+  {
+    "word": "già",
+    "start": 747.44,
+    "end": 747.52
+  },
+  {
+    "word": "portato",
+    "start": 747.52,
+    "end": 748.06
+  },
+  {
+    "word": "a",
+    "start": 748.06,
+    "end": 748.5
+  },
+  {
+    "word": "uguale",
+    "start": 748.5,
+    "end": 748.86
+  },
+  {
+    "word": "a",
+    "start": 748.86,
+    "end": 748.96
+  },
+  {
+    "word": "400",
+    "start": 748.96,
+    "end": 749.38
+  },
+  {
+    "word": "sul",
+    "start": 749.38,
+    "end": 749.76
+  },
+  {
+    "word": "disco,",
+    "start": 749.76,
+    "end": 750.18
+  },
+  {
+    "word": "il",
+    "start": 751.36,
+    "end": 751.64
+  },
+  {
+    "word": "disco",
+    "start": 751.64,
+    "end": 752.02
+  },
+  {
+    "word": "è",
+    "start": 752.02,
+    "end": 752.32
+  },
+  {
+    "word": "avanti",
+    "start": 752.32,
+    "end": 752.84
+  },
+  {
+    "word": "rispetto",
+    "start": 752.84,
+    "end": 753.26
+  },
+  {
+    "word": "al",
+    "start": 753.26,
+    "end": 753.52
+  },
+  {
+    "word": "log,",
+    "start": 753.52,
+    "end": 753.82
+  },
+  {
+    "word": "tra",
+    "start": 754.66,
+    "end": 754.9
+  },
+  {
+    "word": "il",
+    "start": 754.9,
+    "end": 755.04
+  },
+  {
+    "word": "commit",
+    "start": 755.04,
+    "end": 755.34
+  },
+  {
+    "word": "e",
+    "start": 755.34,
+    "end": 755.8
+  },
+  {
+    "word": "il",
+    "start": 755.8,
+    "end": 755.94
+  },
+  {
+    "word": "checkpoint",
+    "start": 755.94,
+    "end": 756.36
+  },
+  {
+    "word": "il",
+    "start": 756.36,
+    "end": 757.12
+  },
+  {
+    "word": "disco",
+    "start": 757.12,
+    "end": 757.46
+  },
+  {
+    "word": "è",
+    "start": 757.46,
+    "end": 757.58
+  },
+  {
+    "word": "indietro,",
+    "start": 757.58,
+    "end": 758.06
+  },
+  {
+    "word": "li",
+    "start": 758.68,
+    "end": 758.86
+  },
+  {
+    "word": "manca",
+    "start": 758.86,
+    "end": 759.26
+  },
+  {
+    "word": "una",
+    "start": 759.26,
+    "end": 759.64
+  },
+  {
+    "word": "modifica",
+    "start": 759.64,
+    "end": 760.12
+  },
+  {
+    "word": "confermata",
+    "start": 760.12,
+    "end": 760.88
+  },
+  {
+    "word": "che",
+    "start": 760.88,
+    "end": 761.36
+  },
+  {
+    "word": "va",
+    "start": 761.36,
+    "end": 761.54
+  },
+  {
+    "word": "rifatta,",
+    "start": 761.54,
+    "end": 762.0
+  },
+  {
+    "word": "dopo",
+    "start": 763.0,
+    "end": 763.36
+  },
+  {
+    "word": "il",
+    "start": 763.36,
+    "end": 763.52
+  },
+  {
+    "word": "checkpoint",
+    "start": 763.52,
+    "end": 763.84
+  },
+  {
+    "word": "è",
+    "start": 763.84,
+    "end": 764.76
+  },
+  {
+    "word": "tutto",
+    "start": 764.76,
+    "end": 764.98
+  },
+  {
+    "word": "alineato,",
+    "start": 764.98,
+    "end": 765.56
+  },
+  {
+    "word": "quindi",
+    "start": 766.1,
+    "end": 768.38
+  },
+  {
+    "word": "siamo",
+    "start": 768.38,
+    "end": 768.84
+  },
+  {
+    "word": "arrivati",
+    "start": 768.84,
+    "end": 769.2
+  },
+  {
+    "word": "al",
+    "start": 769.2,
+    "end": 769.32
+  },
+  {
+    "word": "punto",
+    "start": 769.32,
+    "end": 769.54
+  },
+  {
+    "word": "del",
+    "start": 769.54,
+    "end": 769.78
+  },
+  {
+    "word": "riavvio,",
+    "start": 769.78,
+    "end": 770.24
+  },
+  {
+    "word": "torna",
+    "start": 770.52,
+    "end": 770.82
+  },
+  {
+    "word": "alla",
+    "start": 770.82,
+    "end": 770.98
+  },
+  {
+    "word": "corrente,",
+    "start": 770.98,
+    "end": 771.5
+  },
+  {
+    "word": "il",
+    "start": 772.14,
+    "end": 772.22
+  },
+  {
+    "word": "DBMS",
+    "start": 772.22,
+    "end": 772.88
+  },
+  {
+    "word": "riparte,",
+    "start": 772.88,
+    "end": 773.66
+  },
+  {
+    "word": "ma",
+    "start": 774.2,
+    "end": 774.46
+  },
+  {
+    "word": "la",
+    "start": 774.46,
+    "end": 774.6
+  },
+  {
+    "word": "base",
+    "start": 774.6,
+    "end": 774.88
+  },
+  {
+    "word": "di",
+    "start": 774.88,
+    "end": 775.06
+  },
+  {
+    "word": "dati",
+    "start": 775.06,
+    "end": 775.46
+  },
+  {
+    "word": "resta",
+    "start": 775.46,
+    "end": 775.9
+  },
+  {
+    "word": "chiusa",
+    "start": 775.9,
+    "end": 776.54
+  },
+  {
+    "word": "agli",
+    "start": 776.54,
+    "end": 776.88
+  },
+  {
+    "word": "utenti,",
+    "start": 776.88,
+    "end": 777.42
+  },
+  {
+    "word": "finché",
+    "start": 777.74,
+    "end": 778.62
+  },
+  {
+    "word": "non",
+    "start": 778.62,
+    "end": 778.74
+  },
+  {
+    "word": "è",
+    "start": 778.74,
+    "end": 778.88
+  },
+  {
+    "word": "stata",
+    "start": 778.88,
+    "end": 779.02
+  },
+  {
+    "word": "rimesso",
+    "start": 779.02,
+    "end": 779.4
+  },
+  {
+    "word": "apposto",
+    "start": 779.4,
+    "end": 779.98
+  },
+  {
+    "word": "e",
+    "start": 779.98,
+    "end": 782.34
+  },
+  {
+    "word": "lo",
+    "start": 782.34,
+    "end": 782.46
+  },
+  {
+    "word": "fa",
+    "start": 782.46,
+    "end": 782.64
+  },
+  {
+    "word": "con",
+    "start": 782.64,
+    "end": 782.82
+  },
+  {
+    "word": "la",
+    "start": 782.82,
+    "end": 782.94
+  },
+  {
+    "word": "procedura",
+    "start": 782.94,
+    "end": 783.52
+  },
+  {
+    "word": "di",
+    "start": 783.52,
+    "end": 783.82
+  },
+  {
+    "word": "ripresa",
+    "start": 783.82,
+    "end": 784.66
+  },
+  {
+    "word": "chiamata",
+    "start": 784.66,
+    "end": 785.3
+  },
+  {
+    "word": "a",
+    "start": 785.3,
+    "end": 785.74
+  },
+  {
+    "word": "rifare,",
+    "start": 785.74,
+    "end": 786.12
+  },
+  {
+    "word": "di",
+    "start": 786.22,
+    "end": 786.3
+  },
+  {
+    "word": "spare",
+    "start": 786.3,
+    "end": 786.72
+  },
+  {
+    "word": "o",
+    "start": 786.72,
+    "end": 787.34
+  },
+  {
+    "word": "meglio,",
+    "start": 787.34,
+    "end": 787.76
+  },
+  {
+    "word": "undo,",
+    "start": 788.24,
+    "end": 788.76
+  },
+  {
+    "word": "redu.",
+    "start": 789.12,
+    "end": 789.28
+  },
+  {
+    "word": "Per",
+    "start": 791.92,
+    "end": 792.1
+  },
+  {
+    "word": "prima",
+    "start": 792.1,
+    "end": 792.32
+  },
+  {
+    "word": "cosa",
+    "start": 792.32,
+    "end": 792.72
+  },
+  {
+    "word": "trova",
+    "start": 792.72,
+    "end": 794.26
+  },
+  {
+    "word": "nel",
+    "start": 794.26,
+    "end": 794.44
+  },
+  {
+    "word": "log",
+    "start": 794.44,
+    "end": 794.74
+  },
+  {
+    "word": "l",
+    "start": 794.74,
+    "end": 795.08
+  },
+  {
+    "word": "'ultimo",
+    "start": 795.08,
+    "end": 795.36
+  },
+  {
+    "word": "checkpoint,",
+    "start": 795.36,
+    "end": 795.8
+  },
+  {
+    "word": "poi",
+    "start": 797.5,
+    "end": 798.3
+  },
+  {
+    "word": "divide",
+    "start": 798.3,
+    "end": 798.72
+  },
+  {
+    "word": "le",
+    "start": 798.72,
+    "end": 799.02
+  },
+  {
+    "word": "transazioni",
+    "start": 799.02,
+    "end": 799.54
+  },
+  {
+    "word": "in",
+    "start": 799.54,
+    "end": 799.74
+  },
+  {
+    "word": "due",
+    "start": 799.74,
+    "end": 799.84
+  },
+  {
+    "word": "insieme,",
+    "start": 799.84,
+    "end": 800.3
+  },
+  {
+    "word": "in",
+    "start": 800.86,
+    "end": 801.02
+  },
+  {
+    "word": "redu",
+    "start": 801.02,
+    "end": 801.34
+  },
+  {
+    "word": "quelle",
+    "start": 801.34,
+    "end": 802.1
+  },
+  {
+    "word": "con",
+    "start": 802.1,
+    "end": 802.4
+  },
+  {
+    "word": "il",
+    "start": 802.4,
+    "end": 802.54
+  },
+  {
+    "word": "commit",
+    "start": 802.54,
+    "end": 802.92
+  },
+  {
+    "word": "dopo",
+    "start": 802.92,
+    "end": 803.4
+  },
+  {
+    "word": "il",
+    "start": 803.4,
+    "end": 803.54
+  },
+  {
+    "word": "checkpoint",
+    "start": 803.54,
+    "end": 803.98
+  },
+  {
+    "word": "e",
+    "start": 803.98,
+    "end": 805.42
+  },
+  {
+    "word": "in",
+    "start": 805.42,
+    "end": 805.72
+  },
+  {
+    "word": "undo",
+    "start": 805.72,
+    "end": 806.12
+  },
+  {
+    "word": "quelle",
+    "start": 806.12,
+    "end": 806.64
+  },
+  {
+    "word": "senza",
+    "start": 806.64,
+    "end": 806.96
+  },
+  {
+    "word": "commit",
+    "start": 806.96,
+    "end": 807.6
+  },
+  {
+    "word": "ne",
+    "start": 807.6,
+    "end": 808.18
+  },
+  {
+    "word": "abort.",
+    "start": 808.18,
+    "end": 808.48
+  },
+  {
+    "word": "Successivamente",
+    "start": 810.54,
+    "end": 811.34
+  },
+  {
+    "word": "percorre",
+    "start": 811.34,
+    "end": 812.1
+  },
+  {
+    "word": "il",
+    "start": 812.1,
+    "end": 812.22
+  },
+  {
+    "word": "log",
+    "start": 812.22,
+    "end": 812.38
+  },
+  {
+    "word": "all",
+    "start": 812.38,
+    "end": 812.56
+  },
+  {
+    "word": "'indietro,",
+    "start": 812.56,
+    "end": 813.16
+  },
+  {
+    "word": "anche",
+    "start": 813.16,
+    "end": 813.94
+  },
+  {
+    "word": "oltre",
+    "start": 813.94,
+    "end": 814.36
+  },
+  {
+    "word": "il",
+    "start": 814.36,
+    "end": 814.48
+  },
+  {
+    "word": "checkpoint",
+    "start": 814.48,
+    "end": 814.92
+  },
+  {
+    "word": "se",
+    "start": 814.92,
+    "end": 815.32
+  },
+  {
+    "word": "serve,",
+    "start": 815.32,
+    "end": 815.84
+  },
+  {
+    "word": "e",
+    "start": 816.56,
+    "end": 816.78
+  },
+  {
+    "word": "disfa",
+    "start": 816.78,
+    "end": 817.3
+  },
+  {
+    "word": "le",
+    "start": 817.3,
+    "end": 817.4
+  },
+  {
+    "word": "transazioni",
+    "start": 817.4,
+    "end": 818.1
+  },
+  {
+    "word": "in",
+    "start": 818.1,
+    "end": 818.54
+  },
+  {
+    "word": "undo,",
+    "start": 818.54,
+    "end": 818.9
+  },
+  {
+    "word": "rimettendo",
+    "start": 819.5,
+    "end": 820.32
+  },
+  {
+    "word": "i",
+    "start": 820.32,
+    "end": 820.64
+  },
+  {
+    "word": "valori",
+    "start": 820.64,
+    "end": 821.04
+  },
+  {
+    "word": "prima.",
+    "start": 821.04,
+    "end": 821.52
+  },
+  {
+    "word": "Infine",
+    "start": 822.96,
+    "end": 823.52
+  },
+  {
+    "word": "percorre",
+    "start": 823.52,
+    "end": 824.3
+  },
+  {
+    "word": "il",
+    "start": 824.3,
+    "end": 824.42
+  },
+  {
+    "word": "log",
+    "start": 824.42,
+    "end": 824.66
+  },
+  {
+    "word": "in",
+    "start": 824.66,
+    "end": 824.96
+  },
+  {
+    "word": "avanti",
+    "start": 824.96,
+    "end": 825.48
+  },
+  {
+    "word": "dal",
+    "start": 825.48,
+    "end": 825.68
+  },
+  {
+    "word": "checkpoint",
+    "start": 825.68,
+    "end": 826.18
+  },
+  {
+    "word": "e",
+    "start": 826.18,
+    "end": 826.68
+  },
+  {
+    "word": "rifa",
+    "start": 826.68,
+    "end": 826.96
+  },
+  {
+    "word": "quelle",
+    "start": 826.96,
+    "end": 827.32
+  },
+  {
+    "word": "in",
+    "start": 827.32,
+    "end": 827.62
+  },
+  {
+    "word": "redu,",
+    "start": 827.62,
+    "end": 827.86
+  },
+  {
+    "word": "rimettendo",
+    "start": 828.36,
+    "end": 829.12
+  },
+  {
+    "word": "i",
+    "start": 829.12,
+    "end": 829.44
+  },
+  {
+    "word": "valori",
+    "start": 829.44,
+    "end": 829.82
+  },
+  {
+    "word": "dopo.",
+    "start": 829.82,
+    "end": 830.26
+  },
+  {
+    "word": "Il",
+    "start": 831.94,
+    "end": 832.74
+  },
+  {
+    "word": "nostro",
+    "start": 832.74,
+    "end": 832.98
+  },
+  {
+    "word": "bonifico,",
+    "start": 832.98,
+    "end": 833.64
+  },
+  {
+    "word": "se",
+    "start": 834.14,
+    "end": 834.28
+  },
+  {
+    "word": "nel",
+    "start": 834.28,
+    "end": 834.48
+  },
+  {
+    "word": "log",
+    "start": 834.48,
+    "end": 834.86
+  },
+  {
+    "word": "c",
+    "start": 834.86,
+    "end": 835.12
+  },
+  {
+    "word": "'è",
+    "start": 835.12,
+    "end": 835.18
+  },
+  {
+    "word": "il",
+    "start": 835.18,
+    "end": 835.3
+  },
+  {
+    "word": "commit",
+    "start": 835.3,
+    "end": 835.66
+  },
+  {
+    "word": "è",
+    "start": 835.66,
+    "end": 836.14
+  },
+  {
+    "word": "confermato,",
+    "start": 836.14,
+    "end": 836.84
+  },
+  {
+    "word": "al",
+    "start": 837.48,
+    "end": 837.68
+  },
+  {
+    "word": "più",
+    "start": 837.68,
+    "end": 837.92
+  },
+  {
+    "word": "va",
+    "start": 837.92,
+    "end": 838.18
+  },
+  {
+    "word": "rifatto",
+    "start": 838.18,
+    "end": 838.66
+  },
+  {
+    "word": "e",
+    "start": 838.66,
+    "end": 838.98
+  },
+  {
+    "word": "i",
+    "start": 838.98,
+    "end": 839.06
+  },
+  {
+    "word": "100",
+    "start": 839.06,
+    "end": 839.32
+  },
+  {
+    "word": "euro",
+    "start": 839.32,
+    "end": 839.7
+  },
+  {
+    "word": "arrivano",
+    "start": 839.7,
+    "end": 840.3
+  },
+  {
+    "word": "su",
+    "start": 840.3,
+    "end": 840.48
+  },
+  {
+    "word": "B,",
+    "start": 840.48,
+    "end": 840.74
+  },
+  {
+    "word": "se",
+    "start": 841.58,
+    "end": 841.72
+  },
+  {
+    "word": "il",
+    "start": 841.72,
+    "end": 841.84
+  },
+  {
+    "word": "commit",
+    "start": 841.84,
+    "end": 842.14
+  },
+  {
+    "word": "invece",
+    "start": 842.14,
+    "end": 842.48
+  },
+  {
+    "word": "non",
+    "start": 842.48,
+    "end": 842.7
+  },
+  {
+    "word": "c",
+    "start": 842.7,
+    "end": 842.94
+  },
+  {
+    "word": "'è",
+    "start": 842.94,
+    "end": 843.08
+  },
+  {
+    "word": "va",
+    "start": 843.08,
+    "end": 843.44
+  },
+  {
+    "word": "disfatto",
+    "start": 843.44,
+    "end": 844.06
+  },
+  {
+    "word": "e",
+    "start": 844.06,
+    "end": 844.84
+  },
+  {
+    "word": "A",
+    "start": 844.84,
+    "end": 845.16
+  },
+  {
+    "word": "torna",
+    "start": 845.16,
+    "end": 845.6
+  },
+  {
+    "word": "a",
+    "start": 845.6,
+    "end": 845.72
+  },
+  {
+    "word": "500,",
+    "start": 845.72,
+    "end": 846.1
+  },
+  {
+    "word": "quindi",
+    "start": 846.56,
+    "end": 846.68
+  },
+  {
+    "word": "nello",
+    "start": 846.68,
+    "end": 846.92
+  },
+  {
+    "word": "stato",
+    "start": 846.92,
+    "end": 847.08
+  },
+  {
+    "word": "iniziale,",
+    "start": 847.08,
+    "end": 847.62
+  },
+  {
+    "word": "in",
+    "start": 848.46,
+    "end": 848.58
+  },
+  {
+    "word": "nessun",
+    "start": 848.58,
+    "end": 848.84
+  },
+  {
+    "word": "caso",
+    "start": 848.84,
+    "end": 849.24
+  },
+  {
+    "word": "i",
+    "start": 849.24,
+    "end": 849.62
+  },
+  {
+    "word": "soldi",
+    "start": 849.62,
+    "end": 849.9
+  },
+  {
+    "word": "spariscono.",
+    "start": 849.9,
+    "end": 850.52
+  },
+  {
+    "word": "Quindi",
+    "start": 852.78,
+    "end": 853.28
+  },
+  {
+    "word": "con",
+    "start": 853.28,
+    "end": 853.5
+  },
+  {
+    "word": "tante",
+    "start": 853.5,
+    "end": 853.74
+  },
+  {
+    "word": "transazioni",
+    "start": 853.74,
+    "end": 854.4
+  },
+  {
+    "word": "il",
+    "start": 854.4,
+    "end": 854.74
+  },
+  {
+    "word": "ragionamento",
+    "start": 854.74,
+    "end": 855.34
+  },
+  {
+    "word": "è",
+    "start": 855.34,
+    "end": 855.66
+  },
+  {
+    "word": "lo",
+    "start": 855.66,
+    "end": 855.76
+  },
+  {
+    "word": "stesso,",
+    "start": 855.76,
+    "end": 856.22
+  },
+  {
+    "word": "ma",
+    "start": 856.42,
+    "end": 856.54
+  },
+  {
+    "word": "si",
+    "start": 856.54,
+    "end": 856.66
+  },
+  {
+    "word": "fa",
+    "start": 856.66,
+    "end": 856.88
+  },
+  {
+    "word": "una",
+    "start": 856.88,
+    "end": 857.12
+  },
+  {
+    "word": "transazione",
+    "start": 857.12,
+    "end": 857.92
+  },
+  {
+    "word": "per",
+    "start": 857.92,
+    "end": 858.4
+  },
+  {
+    "word": "transazione,",
+    "start": 858.4,
+    "end": 859.28
+  },
+  {
+    "word": "nello",
+    "start": 859.98,
+    "end": 860.24
+  },
+  {
+    "word": "stesso",
+    "start": 860.24,
+    "end": 860.5
+  },
+  {
+    "word": "quasto",
+    "start": 860.5,
+    "end": 861.1
+  },
+  {
+    "word": "il",
+    "start": 861.1,
+    "end": 861.64
+  },
+  {
+    "word": "disco",
+    "start": 861.64,
+    "end": 862.06
+  },
+  {
+    "word": "può",
+    "start": 862.06,
+    "end": 862.36
+  },
+  {
+    "word": "essere",
+    "start": 862.36,
+    "end": 862.62
+  },
+  {
+    "word": "avanti",
+    "start": 862.62,
+    "end": 863.18
+  },
+  {
+    "word": "per",
+    "start": 863.18,
+    "end": 863.96
+  },
+  {
+    "word": "una",
+    "start": 863.96,
+    "end": 864.3
+  },
+  {
+    "word": "e",
+    "start": 864.3,
+    "end": 864.82
+  },
+  {
+    "word": "indietro",
+    "start": 864.82,
+    "end": 865.36
+  },
+  {
+    "word": "per",
+    "start": 865.36,
+    "end": 865.6
+  },
+  {
+    "word": "un",
+    "start": 865.6,
+    "end": 865.74
+  },
+  {
+    "word": "'altra,",
+    "start": 865.74,
+    "end": 866.04
+  },
+  {
+    "word": "solo",
+    "start": 866.62,
+    "end": 867.32
+  },
+  {
+    "word": "alla",
+    "start": 867.32,
+    "end": 867.64
+  },
+  {
+    "word": "fine",
+    "start": 867.64,
+    "end": 867.96
+  },
+  {
+    "word": "la",
+    "start": 867.96,
+    "end": 868.18
+  },
+  {
+    "word": "base",
+    "start": 868.18,
+    "end": 868.42
+  },
+  {
+    "word": "di",
+    "start": 868.42,
+    "end": 868.56
+  },
+  {
+    "word": "dati",
+    "start": 868.56,
+    "end": 868.94
+  },
+  {
+    "word": "viene",
+    "start": 868.94,
+    "end": 869.3
+  },
+  {
+    "word": "riaperta.",
+    "start": 869.3,
+    "end": 869.86
+  },
+  {
+    "word": "Possiamo",
+    "start": 872.0600000000001,
+    "end": 872.84
+  },
+  {
+    "word": "riassumere",
+    "start": 872.84,
+    "end": 873.56
+  },
+  {
+    "word": "tutto",
+    "start": 873.56,
+    "end": 873.78
+  },
+  {
+    "word": "questo",
+    "start": 873.78,
+    "end": 874.16
+  },
+  {
+    "word": "video",
+    "start": 874.16,
+    "end": 874.58
+  },
+  {
+    "word": "in",
+    "start": 874.58,
+    "end": 876.5
+  },
+  {
+    "word": "pochi",
+    "start": 876.5,
+    "end": 876.96
+  },
+  {
+    "word": "concetti,",
+    "start": 876.96,
+    "end": 877.6
+  },
+  {
+    "word": "ovvero",
+    "start": 877.7,
+    "end": 878.12
+  },
+  {
+    "word": "il",
+    "start": 878.12,
+    "end": 879.94
+  },
+  {
+    "word": "commit",
+    "start": 879.94,
+    "end": 880.3
+  },
+  {
+    "word": "fa",
+    "start": 880.3,
+    "end": 881.12
+  },
+  {
+    "word": "avanzare",
+    "start": 881.12,
+    "end": 881.52
+  },
+  {
+    "word": "lo",
+    "start": 881.52,
+    "end": 881.64
+  },
+  {
+    "word": "statologico",
+    "start": 881.64,
+    "end": 882.44
+  },
+  {
+    "word": "mentre",
+    "start": 882.44,
+    "end": 883.02
+  },
+  {
+    "word": "la",
+    "start": 883.02,
+    "end": 883.28
+  },
+  {
+    "word": "scrittura",
+    "start": 883.28,
+    "end": 883.64
+  },
+  {
+    "word": "delle",
+    "start": 883.64,
+    "end": 883.84
+  },
+  {
+    "word": "pagine",
+    "start": 883.84,
+    "end": 884.32
+  },
+  {
+    "word": "e",
+    "start": 884.32,
+    "end": 884.6
+  },
+  {
+    "word": "il",
+    "start": 884.6,
+    "end": 884.72
+  },
+  {
+    "word": "checkpoint",
+    "start": 884.72,
+    "end": 885.1
+  },
+  {
+    "word": "fanno",
+    "start": 885.1,
+    "end": 885.6
+  },
+  {
+    "word": "avanzare",
+    "start": 885.6,
+    "end": 886.08
+  },
+  {
+    "word": "lo",
+    "start": 886.08,
+    "end": 886.22
+  },
+  {
+    "word": "stato",
+    "start": 886.22,
+    "end": 886.44
+  },
+  {
+    "word": "fisico.",
+    "start": 886.44,
+    "end": 887.04
+  },
+  {
+    "word": "A",
+    "start": 887.04,
+    "end": 888.28
+  },
+  {
+    "word": "riavvio",
+    "start": 888.28,
+    "end": 888.86
+  },
+  {
+    "word": "abbiamo",
+    "start": 888.86,
+    "end": 889.32
+  },
+  {
+    "word": "una",
+    "start": 889.32,
+    "end": 889.56
+  },
+  {
+    "word": "procedura",
+    "start": 889.56,
+    "end": 890.2
+  },
+  {
+    "word": "a",
+    "start": 890.2,
+    "end": 890.96
+  },
+  {
+    "word": "2RDU",
+    "start": 890.96,
+    "end": 891.84
+  },
+  {
+    "word": "che",
+    "start": 891.84,
+    "end": 892.54
+  },
+  {
+    "word": "riallinea",
+    "start": 892.54,
+    "end": 893.46
+  },
+  {
+    "word": "il",
+    "start": 893.46,
+    "end": 894.16
+  },
+  {
+    "word": "disco",
+    "start": 894.16,
+    "end": 894.62
+  },
+  {
+    "word": "al",
+    "start": 894.62,
+    "end": 895.22
+  },
+  {
+    "word": "log,",
+    "start": 895.22,
+    "end": 895.46
+  },
+  {
+    "word": "quindi",
+    "start": 895.58,
+    "end": 895.78
+  },
+  {
+    "word": "lo",
+    "start": 895.78,
+    "end": 895.96
+  },
+  {
+    "word": "stato",
+    "start": 895.96,
+    "end": 896.18
+  },
+  {
+    "word": "logico",
+    "start": 896.18,
+    "end": 896.74
+  },
+  {
+    "word": "allo",
+    "start": 896.74,
+    "end": 897.26
+  },
+  {
+    "word": "stato",
+    "start": 897.26,
+    "end": 897.44
+  },
+  {
+    "word": "fisico.",
+    "start": 897.44,
+    "end": 897.98
+  },
+  {
+    "word": "Nel",
+    "start": 898.68,
+    "end": 899.42
+  },
+  {
+    "word": "prossimo",
+    "start": 899.42,
+    "end": 899.82
+  },
+  {
+    "word": "video",
+    "start": 899.82,
+    "end": 900.16
+  },
+  {
+    "word": "faremo",
+    "start": 900.16,
+    "end": 901.1
+  },
+  {
+    "word": "un",
+    "start": 901.1,
+    "end": 901.2
+  },
+  {
+    "word": "esercizio",
+    "start": 901.2,
+    "end": 901.58
+  },
+  {
+    "word": "completo",
+    "start": 901.58,
+    "end": 901.88
+  },
+  {
+    "word": "passo",
+    "start": 901.88,
+    "end": 902.28
+  },
+  {
+    "word": "per",
+    "start": 902.28,
+    "end": 902.44
+  },
+  {
+    "word": "passo,",
+    "start": 902.44,
+    "end": 902.84
+  },
+  {
+    "word": "per",
+    "start": 903.04,
+    "end": 903.12
+  },
+  {
+    "word": "adesso",
+    "start": 903.12,
+    "end": 903.6
+  },
+  {
+    "word": "ci",
+    "start": 903.6,
+    "end": 905.06
+  },
+  {
+    "word": "tenevo",
+    "start": 905.06,
+    "end": 905.36
+  },
+  {
+    "word": "che",
+    "start": 905.36,
+    "end": 905.54
+  },
+  {
+    "word": "fosse",
+    "start": 905.54,
+    "end": 906.28
+  },
+  {
+    "word": "passato",
+    "start": 906.28,
+    "end": 906.68
+  },
+  {
+    "word": "il",
+    "start": 906.68,
+    "end": 906.82
+  },
+  {
+    "word": "concetto.",
+    "start": 906.82,
+    "end": 907.3
+  },
+  {
+    "word": "Quindi",
+    "start": 908.14,
+    "end": 908.88
+  },
+  {
+    "word": "non",
+    "start": 908.88,
+    "end": 909.02
+  },
+  {
+    "word": "mi",
+    "start": 909.02,
+    "end": 909.18
+  },
+  {
+    "word": "resta",
+    "start": 909.18,
+    "end": 909.5
+  },
+  {
+    "word": "altro",
+    "start": 909.5,
+    "end": 909.72
+  },
+  {
+    "word": "che",
+    "start": 909.72,
+    "end": 909.92
+  },
+  {
+    "word": "dirvi",
+    "start": 909.92,
+    "end": 910.34
+  },
+  {
+    "word": "che",
+    "start": 910.34,
+    "end": 910.5
+  },
+  {
+    "word": "se",
+    "start": 910.5,
+    "end": 910.74
+  },
+  {
+    "word": "vuoi",
+    "start": 910.74,
+    "end": 911.02
+  },
+  {
+    "word": "entrare",
+    "start": 911.02,
+    "end": 911.34
+  },
+  {
+    "word": "a",
+    "start": 911.34,
+    "end": 911.46
+  },
+  {
+    "word": "fare",
+    "start": 911.46,
+    "end": 911.54
+  },
+  {
+    "word": "parte",
+    "start": 911.54,
+    "end": 911.88
+  },
+  {
+    "word": "dell",
+    "start": 911.88,
+    "end": 912.1
+  },
+  {
+    "word": "'universo",
+    "start": 912.1,
+    "end": 912.52
+  },
+  {
+    "word": "Astrobit,",
+    "start": 912.52,
+    "end": 913.26
+  },
+  {
+    "word": "iscriviti",
+    "start": 913.26,
+    "end": 914.1
+  },
+  {
+    "word": "al",
+    "start": 914.1,
+    "end": 914.24
+  },
+  {
+    "word": "canale",
+    "start": 914.24,
+    "end": 914.76
+  },
+  {
+    "word": "e",
+    "start": 914.76,
+    "end": 915.2
+  },
+  {
+    "word": "se",
+    "start": 915.2,
+    "end": 915.22
+  },
+  {
+    "word": "il",
+    "start": 915.22,
+    "end": 915.36
+  },
+  {
+    "word": "video",
+    "start": 915.36,
+    "end": 915.5
+  },
+  {
+    "word": "ti",
+    "start": 915.5,
+    "end": 915.64
+  },
+  {
+    "word": "è",
+    "start": 915.64,
+    "end": 915.72
+  },
+  {
+    "word": "stato",
+    "start": 915.72,
+    "end": 915.9
+  },
+  {
+    "word": "usile",
+    "start": 915.9,
+    "end": 916.34
+  },
+  {
+    "word": "lascia",
+    "start": 916.34,
+    "end": 917.32
+  },
+  {
+    "word": "un",
+    "start": 917.32,
+    "end": 917.42
+  },
+  {
+    "word": "like.",
+    "start": 917.42,
+    "end": 917.74
+  },
+  {
+    "word": "Quindi",
+    "start": 918.62,
+    "end": 919.18
+  },
+  {
+    "word": "ti",
+    "start": 919.18,
+    "end": 919.46
+  },
+  {
+    "word": "ringrazio",
+    "start": 919.46,
+    "end": 920.12
+  },
+  {
+    "word": "per",
+    "start": 920.12,
+    "end": 920.34
+  },
+  {
+    "word": "essere",
+    "start": 920.34,
+    "end": 920.58
+  },
+  {
+    "word": "arrivato",
+    "start": 920.58,
+    "end": 921.06
+  },
+  {
+    "word": "fino",
+    "start": 921.06,
+    "end": 921.24
+  },
+  {
+    "word": "alla",
+    "start": 921.24,
+    "end": 921.42
+  },
+  {
+    "word": "fine",
+    "start": 921.42,
+    "end": 921.7
+  },
+  {
+    "word": "e",
+    "start": 921.7,
+    "end": 922.56
+  },
+  {
+    "word": "ci",
+    "start": 922.56,
+    "end": 922.66
+  },
+  {
+    "word": "vediamo",
+    "start": 922.66,
+    "end": 922.96
+  },
+  {
+    "word": "nel",
+    "start": 922.96,
+    "end": 923.1
+  },
+  {
+    "word": "prossimo",
+    "start": 923.1,
+    "end": 923.52
+  },
+  {
+    "word": "video.",
+    "start": 923.52,
+    "end": 923.8
+  }
+]

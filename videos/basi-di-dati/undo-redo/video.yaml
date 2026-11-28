@@ -1,0 +1,19 @@
+title: Affidabilità - UNDO e REDO
+source: raw/source       # file scaricato da Drive (video o audio), non versionato
+drive_video: 1lzmyCNafwzqHiwH6nIYUU5YY3vjoI8u7   # ID del file su Google Drive
+presenter: false         # solo animazioni
+
+# Tempi in secondi sul parlato (transcript.txt). Ogni scena dura fino alla successiva; la sigla
+# ha pause: true, quindi la voce si ferma per tutta la sua durata e il resto si sposta da solo.
+animations:
+  - {scene: Apertura, at: 0.0}              # «Hello, mondo! Oggi vorrei parlare di affidabilità…»
+  - {scene: Sigla, at: 14.0, pause: true}   # dopo il saluto: la voce si ferma per 7,2 s
+  - {scene: Gancio, at: 14.01}              # «Immagina di voler spostare 100 €…» (subito dopo la sigla)
+  - {scene: Transazione, at: 47.6}          # «E da qui ci colleghiamo a cos'è una transazione»
+  - {scene: RamDisco, at: 176.48}           # «Per capire come i dati sono al sicuro…»
+  - {scene: Log, at: 276.0}                 # «Questa informazione è il file di log»
+  - {scene: Aggiornamenti, at: 469.0}       # «Capiamo intanto come…»
+  - {scene: NelTempo, at: 693.0}            # «Ora mettiamo il bonifico su una linea temporale»
+  - {scene: Riavvio, at: 766.1}             # «quindi siamo arrivati al punto del riavvio»
+  - {scene: Chiusura, at: 871.0}            # «Possiamo riassumere tutto questo video…»
+segments: []

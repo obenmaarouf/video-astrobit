@@ -1,0 +1,1297 @@
+[
+  {
+    "word": "Allora",
+    "start": 0.0,
+    "end": 0.8
+  },
+  {
+    "word": "ragazzi,",
+    "start": 0.8,
+    "end": 1.32
+  },
+  {
+    "word": "oggi",
+    "start": 1.44,
+    "end": 1.56
+  },
+  {
+    "word": "parliamo",
+    "start": 1.56,
+    "end": 2.02
+  },
+  {
+    "word": "di",
+    "start": 2.02,
+    "end": 2.26
+  },
+  {
+    "word": "insieme",
+    "start": 2.26,
+    "end": 2.84
+  },
+  {
+    "word": "e",
+    "start": 2.84,
+    "end": 3.3
+  },
+  {
+    "word": "diamo",
+    "start": 3.3,
+    "end": 3.68
+  },
+  {
+    "word": "subito",
+    "start": 3.68,
+    "end": 3.94
+  },
+  {
+    "word": "una",
+    "start": 3.94,
+    "end": 4.08
+  },
+  {
+    "word": "definizione,",
+    "start": 4.08,
+    "end": 4.62
+  },
+  {
+    "word": "cos",
+    "start": 4.86,
+    "end": 4.96
+  },
+  {
+    "word": "'è",
+    "start": 4.96,
+    "end": 5.08
+  },
+  {
+    "word": "un",
+    "start": 5.08,
+    "end": 5.18
+  },
+  {
+    "word": "insieme?",
+    "start": 5.18,
+    "end": 5.66
+  },
+  {
+    "word": "È",
+    "start": 6.12,
+    "end": 6.2
+  },
+  {
+    "word": "una",
+    "start": 6.2,
+    "end": 6.32
+  },
+  {
+    "word": "collezione",
+    "start": 6.32,
+    "end": 6.7
+  },
+  {
+    "word": "di",
+    "start": 6.7,
+    "end": 6.84
+  },
+  {
+    "word": "elementi,",
+    "start": 6.84,
+    "end": 7.46
+  },
+  {
+    "word": "semplicemente,",
+    "start": 7.68,
+    "end": 8.32
+  },
+  {
+    "word": "che",
+    "start": 8.94,
+    "end": 10.36
+  },
+  {
+    "word": "può",
+    "start": 10.36,
+    "end": 10.86
+  },
+  {
+    "word": "essere,",
+    "start": 10.86,
+    "end": 11.14
+  },
+  {
+    "word": "appunto,",
+    "start": 11.14,
+    "end": 11.36
+  },
+  {
+    "word": "elementi",
+    "start": 11.48,
+    "end": 11.78
+  },
+  {
+    "word": "di",
+    "start": 11.78,
+    "end": 11.88
+  },
+  {
+    "word": "qualunque",
+    "start": 11.88,
+    "end": 12.2
+  },
+  {
+    "word": "tipo,",
+    "start": 12.2,
+    "end": 12.52
+  },
+  {
+    "word": "quindi",
+    "start": 14.68,
+    "end": 15.38
+  },
+  {
+    "word": "numeri,",
+    "start": 15.38,
+    "end": 15.8
+  },
+  {
+    "word": "oggetti,",
+    "start": 15.88,
+    "end": 16.44
+  },
+  {
+    "word": "boh,",
+    "start": 18.3,
+    "end": 18.7
+  },
+  {
+    "word": "stringe,",
+    "start": 18.82,
+    "end": 19.36
+  },
+  {
+    "word": "colori,",
+    "start": 19.42,
+    "end": 19.88
+  },
+  {
+    "word": "tutto",
+    "start": 20.3,
+    "end": 20.38
+  },
+  {
+    "word": "quello",
+    "start": 20.38,
+    "end": 20.54
+  },
+  {
+    "word": "che",
+    "start": 20.54,
+    "end": 20.64
+  },
+  {
+    "word": "vogliamo.",
+    "start": 20.64,
+    "end": 21.06
+  },
+  {
+    "word": "Quando",
+    "start": 23.08,
+    "end": 23.64
+  },
+  {
+    "word": "è",
+    "start": 23.64,
+    "end": 23.76
+  },
+  {
+    "word": "che",
+    "start": 23.76,
+    "end": 23.84
+  },
+  {
+    "word": "si",
+    "start": 23.84,
+    "end": 23.94
+  },
+  {
+    "word": "dice",
+    "start": 23.94,
+    "end": 24.12
+  },
+  {
+    "word": "che",
+    "start": 24.12,
+    "end": 24.42
+  },
+  {
+    "word": "due",
+    "start": 24.42,
+    "end": 25.5
+  },
+  {
+    "word": "insieme",
+    "start": 25.5,
+    "end": 25.74
+  },
+  {
+    "word": "sono",
+    "start": 25.74,
+    "end": 25.98
+  },
+  {
+    "word": "uguali?",
+    "start": 25.98,
+    "end": 26.36
+  },
+  {
+    "word": "Si",
+    "start": 26.76,
+    "end": 26.82
+  },
+  {
+    "word": "hanno",
+    "start": 26.82,
+    "end": 26.94
+  },
+  {
+    "word": "gli",
+    "start": 26.94,
+    "end": 27.08
+  },
+  {
+    "word": "stessi",
+    "start": 27.08,
+    "end": 27.36
+  },
+  {
+    "word": "elementi,",
+    "start": 27.36,
+    "end": 27.96
+  },
+  {
+    "word": "anche",
+    "start": 28.16,
+    "end": 28.32
+  },
+  {
+    "word": "se",
+    "start": 28.32,
+    "end": 28.48
+  },
+  {
+    "word": "compaiono",
+    "start": 28.48,
+    "end": 29.04
+  },
+  {
+    "word": "in",
+    "start": 29.04,
+    "end": 29.26
+  },
+  {
+    "word": "ordine",
+    "start": 29.26,
+    "end": 29.52
+  },
+  {
+    "word": "diverse,",
+    "start": 29.52,
+    "end": 29.98
+  },
+  {
+    "word": "ovviamente,",
+    "start": 30.1,
+    "end": 30.38
+  },
+  {
+    "word": "quindi",
+    "start": 30.6,
+    "end": 30.74
+  },
+  {
+    "word": "non",
+    "start": 30.74,
+    "end": 30.98
+  },
+  {
+    "word": "contano",
+    "start": 30.98,
+    "end": 31.46
+  },
+  {
+    "word": "le",
+    "start": 31.46,
+    "end": 33.08
+  },
+  {
+    "word": "ripedizioni.",
+    "start": 33.08,
+    "end": 33.72
+  },
+  {
+    "word": "Si",
+    "start": 34.84,
+    "end": 35.4
+  },
+  {
+    "word": "può",
+    "start": 35.4,
+    "end": 35.56
+  },
+  {
+    "word": "definire",
+    "start": 35.56,
+    "end": 35.88
+  },
+  {
+    "word": "in",
+    "start": 35.88,
+    "end": 35.96
+  },
+  {
+    "word": "due",
+    "start": 35.96,
+    "end": 36.06
+  },
+  {
+    "word": "modi",
+    "start": 36.06,
+    "end": 36.3
+  },
+  {
+    "word": "un",
+    "start": 36.3,
+    "end": 36.4
+  },
+  {
+    "word": "insieme",
+    "start": 36.4,
+    "end": 36.82
+  },
+  {
+    "word": "in",
+    "start": 36.82,
+    "end": 37.06
+  },
+  {
+    "word": "maniera",
+    "start": 37.06,
+    "end": 37.3
+  },
+  {
+    "word": "estenzionale",
+    "start": 37.3,
+    "end": 38.14
+  },
+  {
+    "word": "oppure",
+    "start": 38.14,
+    "end": 38.94
+  },
+  {
+    "word": "intenzionale.",
+    "start": 38.94,
+    "end": 39.22
+  },
+  {
+    "word": "Estenzionale",
+    "start": 39.88,
+    "end": 40.42
+  },
+  {
+    "word": "significa",
+    "start": 40.42,
+    "end": 40.62
+  },
+  {
+    "word": "che",
+    "start": 40.62,
+    "end": 40.9
+  },
+  {
+    "word": "andiamo",
+    "start": 40.9,
+    "end": 41.26
+  },
+  {
+    "word": "a",
+    "start": 41.26,
+    "end": 41.64
+  },
+  {
+    "word": "eumerare",
+    "start": 41.64,
+    "end": 42.34
+  },
+  {
+    "word": "tutti",
+    "start": 42.34,
+    "end": 43.3
+  },
+  {
+    "word": "gli",
+    "start": 43.3,
+    "end": 43.46
+  },
+  {
+    "word": "elementi",
+    "start": 43.46,
+    "end": 43.98
+  },
+  {
+    "word": "che",
+    "start": 43.98,
+    "end": 44.34
+  },
+  {
+    "word": "appartengono",
+    "start": 44.34,
+    "end": 44.8
+  },
+  {
+    "word": "all",
+    "start": 44.8,
+    "end": 44.96
+  },
+  {
+    "word": "'insieme,",
+    "start": 44.96,
+    "end": 45.42
+  },
+  {
+    "word": "ad",
+    "start": 45.42,
+    "end": 46.2
+  },
+  {
+    "word": "esempio,",
+    "start": 46.2,
+    "end": 46.52
+  },
+  {
+    "word": "x",
+    "start": 46.76,
+    "end": 46.76
+  },
+  {
+    "word": "uguale",
+    "start": 46.76,
+    "end": 47.12
+  },
+  {
+    "word": "a",
+    "start": 47.12,
+    "end": 47.24
+  },
+  {
+    "word": "bc",
+    "start": 47.24,
+    "end": 47.68
+  },
+  {
+    "word": "è",
+    "start": 47.68,
+    "end": 48.34
+  },
+  {
+    "word": "un",
+    "start": 48.34,
+    "end": 48.58
+  },
+  {
+    "word": "'ennumberazione",
+    "start": 48.58,
+    "end": 49.18
+  },
+  {
+    "word": "oppure",
+    "start": 49.18,
+    "end": 50.26
+  },
+  {
+    "word": "intenzionale,",
+    "start": 50.26,
+    "end": 50.98
+  },
+  {
+    "word": "ovvero",
+    "start": 51.52,
+    "end": 51.72
+  },
+  {
+    "word": "diciamo",
+    "start": 51.72,
+    "end": 52.06
+  },
+  {
+    "word": "che",
+    "start": 52.06,
+    "end": 52.24
+  },
+  {
+    "word": "l",
+    "start": 52.24,
+    "end": 52.38
+  },
+  {
+    "word": "'insieme",
+    "start": 52.38,
+    "end": 52.64
+  },
+  {
+    "word": "x",
+    "start": 52.64,
+    "end": 53.02
+  },
+  {
+    "word": "grande",
+    "start": 53.02,
+    "end": 53.4
+  },
+  {
+    "word": "è",
+    "start": 53.4,
+    "end": 53.68
+  },
+  {
+    "word": "uguale",
+    "start": 53.68,
+    "end": 53.92
+  },
+  {
+    "word": "all",
+    "start": 53.92,
+    "end": 54.06
+  },
+  {
+    "word": "'insieme",
+    "start": 54.06,
+    "end": 54.44
+  },
+  {
+    "word": "degli",
+    "start": 54.44,
+    "end": 56.04
+  },
+  {
+    "word": "x",
+    "start": 56.04,
+    "end": 56.44
+  },
+  {
+    "word": "tali",
+    "start": 56.44,
+    "end": 56.74
+  },
+  {
+    "word": "che",
+    "start": 56.74,
+    "end": 56.9
+  },
+  {
+    "word": "rispettano",
+    "start": 56.9,
+    "end": 57.8
+  },
+  {
+    "word": "una",
+    "start": 57.8,
+    "end": 57.94
+  },
+  {
+    "word": "certa",
+    "start": 57.94,
+    "end": 58.08
+  },
+  {
+    "word": "proprietà",
+    "start": 58.08,
+    "end": 58.56
+  },
+  {
+    "word": "pdx,",
+    "start": 58.56,
+    "end": 59.22
+  },
+  {
+    "word": "che",
+    "start": 59.38,
+    "end": 59.54
+  },
+  {
+    "word": "potrebbe",
+    "start": 59.54,
+    "end": 59.84
+  },
+  {
+    "word": "essere,",
+    "start": 59.84,
+    "end": 60.22
+  },
+  {
+    "word": "per",
+    "start": 60.28,
+    "end": 60.38
+  },
+  {
+    "word": "esempio,",
+    "start": 60.38,
+    "end": 60.76
+  },
+  {
+    "word": "pdx",
+    "start": 61.54,
+    "end": 62.04
+  },
+  {
+    "word": "potrebbe",
+    "start": 62.04,
+    "end": 62.36
+  },
+  {
+    "word": "essere",
+    "start": 62.36,
+    "end": 62.78
+  },
+  {
+    "word": "x",
+    "start": 62.78,
+    "end": 63.56
+  },
+  {
+    "word": "e",
+    "start": 63.56,
+    "end": 63.7
+  },
+  {
+    "word": "pari.",
+    "start": 63.7,
+    "end": 64.42
+  },
+  {
+    "word": "Poi,",
+    "start": 65.56,
+    "end": 66.16
+  },
+  {
+    "word": "cardinalità,",
+    "start": 66.16,
+    "end": 66.76
+  },
+  {
+    "word": "si",
+    "start": 67.04,
+    "end": 69.52
+  },
+  {
+    "word": "riferisceivasce",
+    "start": 69.52,
+    "end": 70.08
+  },
+  {
+    "word": "al",
+    "start": 70.08,
+    "end": 70.68
+  },
+  {
+    "word": "numero",
+    "start": 70.68,
+    "end": 71.4
+  },
+  {
+    "word": "di",
+    "start": 71.4,
+    "end": 71.62
+  },
+  {
+    "word": "elementi",
+    "start": 71.62,
+    "end": 72.0
+  },
+  {
+    "word": "che",
+    "start": 72.0,
+    "end": 72.08
+  },
+  {
+    "word": "appartengono",
+    "start": 72.08,
+    "end": 72.7
+  },
+  {
+    "word": "all",
+    "start": 72.7,
+    "end": 73.84
+  },
+  {
+    "word": "'insieme,",
+    "start": 73.84,
+    "end": 74.22
+  },
+  {
+    "word": "ovviamente,",
+    "start": 74.36,
+    "end": 74.72
+  },
+  {
+    "word": "elementi",
+    "start": 74.74,
+    "end": 75.72
+  },
+  {
+    "word": "distinti,",
+    "start": 75.72,
+    "end": 76.24
+  },
+  {
+    "word": "per",
+    "start": 76.3,
+    "end": 76.36
+  },
+  {
+    "word": "quello",
+    "start": 76.36,
+    "end": 76.48
+  },
+  {
+    "word": "che",
+    "start": 76.48,
+    "end": 76.6
+  },
+  {
+    "word": "abbiamo",
+    "start": 76.6,
+    "end": 76.78
+  },
+  {
+    "word": "detto",
+    "start": 76.78,
+    "end": 76.96
+  },
+  {
+    "word": "prima.",
+    "start": 76.96,
+    "end": 77.32
+  },
+  {
+    "word": "Sotto",
+    "start": 78.80000000000001,
+    "end": 79.4
+  },
+  {
+    "word": "insieme,",
+    "start": 79.4,
+    "end": 79.94
+  },
+  {
+    "word": "che",
+    "start": 81.1,
+    "end": 81.72
+  },
+  {
+    "word": "significa?",
+    "start": 81.72,
+    "end": 82.12
+  },
+  {
+    "word": "Vuol",
+    "start": 82.66,
+    "end": 83.1
+  },
+  {
+    "word": "dire",
+    "start": 83.1,
+    "end": 83.22
+  },
+  {
+    "word": "che",
+    "start": 83.22,
+    "end": 83.48
+  },
+  {
+    "word": "se",
+    "start": 83.48,
+    "end": 84.06
+  },
+  {
+    "word": "a",
+    "start": 84.06,
+    "end": 84.24
+  },
+  {
+    "word": "è",
+    "start": 84.24,
+    "end": 84.38
+  },
+  {
+    "word": "sotto",
+    "start": 84.38,
+    "end": 84.54
+  },
+  {
+    "word": "insieme",
+    "start": 84.54,
+    "end": 84.86
+  },
+  {
+    "word": "di",
+    "start": 84.86,
+    "end": 85.02
+  },
+  {
+    "word": "b,",
+    "start": 85.02,
+    "end": 85.2
+  },
+  {
+    "word": "allora,",
+    "start": 85.38,
+    "end": 85.68
+  },
+  {
+    "word": "significa",
+    "start": 86.08,
+    "end": 86.66
+  },
+  {
+    "word": "che",
+    "start": 86.66,
+    "end": 86.94
+  },
+  {
+    "word": "ogni",
+    "start": 86.94,
+    "end": 87.08
+  },
+  {
+    "word": "elemento",
+    "start": 87.08,
+    "end": 87.38
+  },
+  {
+    "word": "di",
+    "start": 87.38,
+    "end": 87.66
+  },
+  {
+    "word": "a",
+    "start": 87.66,
+    "end": 87.82
+  },
+  {
+    "word": "sta",
+    "start": 87.82,
+    "end": 88.0
+  },
+  {
+    "word": "anche",
+    "start": 88.0,
+    "end": 88.26
+  },
+  {
+    "word": "in",
+    "start": 88.26,
+    "end": 88.34
+  },
+  {
+    "word": "b",
+    "start": 88.34,
+    "end": 88.48
+  },
+  {
+    "word": "e",
+    "start": 89.44,
+    "end": 90.04
+  },
+  {
+    "word": "sotto",
+    "start": 90.04,
+    "end": 90.32
+  },
+  {
+    "word": "insieme",
+    "start": 90.32,
+    "end": 90.68
+  },
+  {
+    "word": "proprio",
+    "start": 90.68,
+    "end": 91.0
+  },
+  {
+    "word": "significa",
+    "start": 91.0,
+    "end": 91.34
+  },
+  {
+    "word": "che",
+    "start": 91.34,
+    "end": 91.76
+  },
+  {
+    "word": "vale",
+    "start": 91.76,
+    "end": 92.06
+  },
+  {
+    "word": "anche",
+    "start": 92.06,
+    "end": 92.4
+  },
+  {
+    "word": "che",
+    "start": 92.4,
+    "end": 92.66
+  },
+  {
+    "word": "a",
+    "start": 92.66,
+    "end": 92.92
+  },
+  {
+    "word": "è",
+    "start": 92.92,
+    "end": 93.08
+  },
+  {
+    "word": "diverso",
+    "start": 93.08,
+    "end": 93.44
+  },
+  {
+    "word": "da",
+    "start": 93.44,
+    "end": 93.58
+  },
+  {
+    "word": "b.",
+    "start": 93.58,
+    "end": 93.76
+  },
+  {
+    "word": "perché",
+    "start": 95.02000000000001,
+    "end": 95.54
+  },
+  {
+    "word": "banalmente",
+    "start": 95.54,
+    "end": 96.04
+  },
+  {
+    "word": "potrebbero",
+    "start": 96.04,
+    "end": 96.5
+  },
+  {
+    "word": "essere",
+    "start": 96.5,
+    "end": 96.76
+  },
+  {
+    "word": "due",
+    "start": 96.76,
+    "end": 97.0
+  },
+  {
+    "word": "uguali,",
+    "start": 97.0,
+    "end": 97.8
+  },
+  {
+    "word": "due",
+    "start": 97.82,
+    "end": 98.48
+  },
+  {
+    "word": "insieme",
+    "start": 98.48,
+    "end": 99.58
+  },
+  {
+    "word": "potrebbero",
+    "start": 99.58,
+    "end": 99.98
+  },
+  {
+    "word": "essere",
+    "start": 99.98,
+    "end": 100.22
+  },
+  {
+    "word": "uguali,",
+    "start": 100.22,
+    "end": 100.7
+  },
+  {
+    "word": "anche",
+    "start": 100.9,
+    "end": 101.6
+  },
+  {
+    "word": "se",
+    "start": 101.6,
+    "end": 101.74
+  },
+  {
+    "word": "sono",
+    "start": 101.74,
+    "end": 101.96
+  },
+  {
+    "word": "sotto",
+    "start": 101.96,
+    "end": 102.16
+  },
+  {
+    "word": "insieme.",
+    "start": 102.16,
+    "end": 102.6
+  },
+  {
+    "word": "Quindi",
+    "start": 105.68,
+    "end": 106.2
+  },
+  {
+    "word": "per",
+    "start": 106.2,
+    "end": 106.42
+  },
+  {
+    "word": "il",
+    "start": 106.42,
+    "end": 106.54
+  },
+  {
+    "word": "ripilogando",
+    "start": 106.54,
+    "end": 107.58
+  },
+  {
+    "word": "abbiamo",
+    "start": 107.58,
+    "end": 107.8
+  },
+  {
+    "word": "detto",
+    "start": 107.8,
+    "end": 108.08
+  },
+  {
+    "word": "che",
+    "start": 108.08,
+    "end": 108.34
+  },
+  {
+    "word": "un",
+    "start": 108.34,
+    "end": 108.66
+  },
+  {
+    "word": "insieme",
+    "start": 108.66,
+    "end": 108.86
+  },
+  {
+    "word": "è",
+    "start": 108.86,
+    "end": 108.96
+  },
+  {
+    "word": "una",
+    "start": 108.96,
+    "end": 109.04
+  },
+  {
+    "word": "collezione",
+    "start": 109.04,
+    "end": 109.34
+  },
+  {
+    "word": "di",
+    "start": 109.34,
+    "end": 109.48
+  },
+  {
+    "word": "elementi,",
+    "start": 109.48,
+    "end": 109.98
+  },
+  {
+    "word": "abbiamo",
+    "start": 110.0,
+    "end": 110.22
+  },
+  {
+    "word": "due",
+    "start": 110.22,
+    "end": 110.42
+  },
+  {
+    "word": "modi",
+    "start": 110.42,
+    "end": 110.7
+  },
+  {
+    "word": "per",
+    "start": 110.7,
+    "end": 110.8
+  },
+  {
+    "word": "descriverla,",
+    "start": 110.8,
+    "end": 111.5
+  },
+  {
+    "word": "abbiamo",
+    "start": 111.94,
+    "end": 112.2
+  },
+  {
+    "word": "parlato",
+    "start": 112.2,
+    "end": 112.56
+  },
+  {
+    "word": "della",
+    "start": 112.56,
+    "end": 112.72
+  },
+  {
+    "word": "cardinalità",
+    "start": 112.72,
+    "end": 113.32
+  },
+  {
+    "word": "che",
+    "start": 113.32,
+    "end": 113.52
+  },
+  {
+    "word": "è",
+    "start": 113.52,
+    "end": 113.58
+  },
+  {
+    "word": "il",
+    "start": 113.58,
+    "end": 113.66
+  },
+  {
+    "word": "numero",
+    "start": 113.66,
+    "end": 113.9
+  },
+  {
+    "word": "di",
+    "start": 113.9,
+    "end": 114.82
+  },
+  {
+    "word": "elementi",
+    "start": 114.82,
+    "end": 115.2
+  },
+  {
+    "word": "che",
+    "start": 115.2,
+    "end": 115.28
+  },
+  {
+    "word": "compongono",
+    "start": 115.28,
+    "end": 115.76
+  },
+  {
+    "word": "un",
+    "start": 115.76,
+    "end": 115.88
+  },
+  {
+    "word": "insieme",
+    "start": 115.88,
+    "end": 116.34
+  },
+  {
+    "word": "e",
+    "start": 116.34,
+    "end": 119.88
+  },
+  {
+    "word": "del",
+    "start": 119.88,
+    "end": 120.12
+  },
+  {
+    "word": "sotto",
+    "start": 120.12,
+    "end": 120.34
+  },
+  {
+    "word": "insieme",
+    "start": 120.34,
+    "end": 121.08
+  },
+  {
+    "word": "come",
+    "start": 122.0,
+    "end": 122.68
+  },
+  {
+    "word": "appunto",
+    "start": 122.68,
+    "end": 123.36
+  },
+  {
+    "word": "un",
+    "start": 123.36,
+    "end": 123.74
+  },
+  {
+    "word": "insieme",
+    "start": 123.74,
+    "end": 124.68
+  },
+  {
+    "word": "che",
+    "start": 124.68,
+    "end": 124.88
+  },
+  {
+    "word": "è",
+    "start": 124.88,
+    "end": 125.22
+  },
+  {
+    "word": "contenuto",
+    "start": 125.22,
+    "end": 125.56
+  },
+  {
+    "word": "all",
+    "start": 125.56,
+    "end": 125.8
+  },
+  {
+    "word": "'interno",
+    "start": 125.8,
+    "end": 126.1
+  },
+  {
+    "word": "di",
+    "start": 126.1,
+    "end": 126.14
+  },
+  {
+    "word": "un",
+    "start": 126.14,
+    "end": 126.24
+  },
+  {
+    "word": "altro.",
+    "start": 126.24,
+    "end": 126.52
+  }
+]

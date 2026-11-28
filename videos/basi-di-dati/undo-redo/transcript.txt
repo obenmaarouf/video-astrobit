@@ -1,0 +1,171 @@
+[00:00.0] Hello Mundo! Oggi vorrei parlare di affidabilità nei database,
+[00:06.6] in particolare cosa succede ai dati quando c 'è un guasto, ad esempio se
+[00:12.7] salta la corrente?
+[00:15.9] Immagina di voler spostare 100€ dal conto corrente A al conto corrente B. Premi
+[00:23.6] il tasto conferma e in quell 'istante, nel datacenter della banca, salta la corrente.
+[00:30.8] Quindi al riavvio questi 100€ dove sono finiti, sono sul conto corrente A, sono
+[00:35.9] andati su B, oppure sono spariti?
+[00:39.1] La risposta ovviamente è una sola, il bonifico o è avvenuto tutto oppure non
+[00:45.5] è avvenuto per niente?
+[00:47.6] E da qui ci colleghiamo anche a cos 'è una transazione,
+[00:51.5] ovvero una transazione è una sequenza di operazioni indivisibili, ovvero che devono essere eseguite
+[01:00.9] in modo atomico, dove vale la proprietà o tutto o niente.
+[01:08.7] In particolare una transazione è proprio questo, ovvero una sequenza di operazioni di lettura
+[01:14.8] e scrittura che il DBMS, database management system,
+[01:20.6] tratta come un 'unica unità di lavoro.
+[01:24.0] Quindi ovvanno tutte a buon fine oppure è come se nessuna fosse mai stata
+[01:27.8] fatta.
+[01:29.4] Quindi una transazione può finire in due modi. Ovviene confermata grazie a un 'operazione
+[01:35.6] commit che vedremo dopo e i suoi effetti diventano definitivi, oppure questa operazione può
+[01:43.1] essere annullata con la BORT,
+[01:45.6] ovvero come se non fosse mai iniziata.
+[01:49.2] Chiaramente l 'operazione di abort non si decide prima altrimenti non avrebbe neanche senso
+[01:54.4] che partisse una transazione.
+[01:57.6] La BORT si decide quindi a runtime. Durante l 'esecuzione, ad esempio, se viene
+[02:03.7] violato un vincolo, per esempio nel caso del bonifico, se dobbiamo spostare 100 euro
+[02:10.6] dal conto A al conto B, se il conto A fosse inferiore al 100
+[02:15.8] euro, ad esempio ci sono 80 euro sopra,
+[02:19.1] questa transazione non si può fare, ovviamente, perché si sposterebbe una quantità superiore di
+[02:25.1] quello che c 'è.
+[02:26.7] Quindi le proprietà di una transazione si riassumono nell 'acronimo ACID che sta per
+[02:33.9] atomicità, consistenza,
+[02:37.2] isolamento e durabiliti, ovvero persistenza.
+[02:42.2] In questo video stiamo considerando soltanto le lettere A e D, quindi atomicità e
+[02:51.2] persistenza, ovvero quello di cui si occupa il gestore della fidabilità.
+[02:56.5] Per capire come i dati sono al sicuro anche a seguito di un guasto,
+[03:01.3] dobbiamo partire parlando della memoria.
+[03:06.6] In particolare il DBMS è lavoro con due memorie. Abbiamo la memoria RAM, che
+[03:12.7] è la memoria volatile,
+[03:14.7] e la memoria permanente che chiamiamo disco, quale è la differenza? La differenza è
+[03:22.3] che nella RAM se c 'è un guasto i dati che sono al suo
+[03:27.8] interno vengono persi, mentre nel disco i dati sono permanenti, quindi sopravvivono anche dopo
+[03:36.6] un guasto.
+[03:38.3] Quindi se dovesse saltare la corrente, la RAM sparisce e resta solamente il disco.
+[03:45.7] In questo caso qua il disco non è in uno stato che noi vorremmo
+[03:49.8] e può essere in due modi che sono opposti, che dopo vedremo in modo
+[03:54.8] più specifico.
+[03:56.6] Può essere avanti,
+[04:00.4] ovvero contiene già metà di un bonifico che nessuno ha confermato, ovvero nel disco
+[04:08.1] sono state effettivamente riportate le operazioni parziali non confermate,
+[04:16.3] oppure il disco, quindi la memoria permanente, può essere indietro,
+[04:23.7] ovvero manca un bonifico, quindi tutta la transazione, che in realtà però è stata
+[04:30.2] confermata, perché questa è rimasta dentro la RAM.
+[04:38.8] Questa informazione è il file di log, che è un diario in cui il
+[04:45.8] DBMS annota ogni evento in coda esattamente nell 'ordine in cui accade.
+[04:53.8] Ogni evento ha la sua notazione,
+[04:57.5] in particolare questa notazione si chiama record, che può essere l 'inizio di una
+[05:02.4] transazione chiamata Begin, oppure delle modifiche che possono essere insert, update e poi abbiamo
+[05:11.5] anche il commit o la board.
+[05:14.7] Nel caso del nostro bonifico iniziale ad esempio lasciava 4 record, inizio Begin,
+[05:24.4] la modifica del conto corrente A, la modifica del conto corrente B e il
+[05:29.7] commit, 4 record.
+[05:33.2] Per ogni record di modifica si annota il valore prima della modifica e il
+[05:40.5] valore dopo la modifica, questi qua si chiamano before state e after state.
+[05:48.2] Per tornare all 'esempio del bonifico,
+[05:51.8] se in A ci fossero stati 100 euro,
+[05:55.3] ci dovremmo notare 100 euro, che è il valore iniziale prima della modifica, poi
+[06:02.2] 0, che è l 'after state, quindi come cambia il conto corrente A
+[06:11.4] e anche per l 'operazione B, quindi l 'aggiornamento del conto corrente B dovremmo
+[06:16.7] segnare il before state,
+[06:19.6] che ne so, diciamo che il conto corrente B partiva da 200 euro, quindi
+[06:25.2] 200 euro come before state
+[06:27.9] e 300 euro come after state.
+[06:31.2] Tra poco vedremo a cosa servono questi due stati. Per adesso dobbiamo solo ricordarci
+[06:39.8] che sul disco ci sono due cose,
+[06:42.2] la base di dati database,
+[06:44.8] che chiamiamo stato fisico e il file di log,
+[06:49.5] che è quello da cui si ricava il cosiddetto statologico, quello che dovrebbe esserci
+[06:55.5] sul database, quindi nello stato fisico.
+[06:59.6] Ovviamente se c 'è stato un guasto, questi due stati possono divergere.
+[07:05.2] La cosa importante da capire per adesso è che tutti e due, quindi sia
+[07:10.0] il file di log che lo stato del database, quindi il database stesso, stanno
+[07:15.6] entrambi sul disco fisico, quindi in memoria permanente.
+[07:19.9] Per questo dopo un guasto il DBMS gli ha ancora disponibili entrambi e può
+[07:25.8] confrontarli e ripristinare uno stato coerente.
+[07:31.9] Ripristinabile chiaramente da situazioni anomale che hanno un nome preciso, ovvero lo stato fisico
+[07:40.1] è avanti rispetto allo stato logico oppure lo stato fisico è indietro rispetto allo
+[07:46.9] stato logico.
+[07:50.6] Capiamo intanto come si aggiungono allo stato logico. Lo stato logico avvanza con dei
+[07:59.8] commit,
+[08:01.1] cioè noi potremmo anche non avere quelli operazioni fatte all 'interno del database, potrebbero
+[08:09.9] non essere riportate nel database,
+[08:13.2] ma logicamente sono state validate con un commit, perché appunto abbiamo visto che gli
+[08:20.6] operazioni possono eseguire quei dati, non ci sono problemi, il conto corrente ha più
+[08:27.7] di 100 euro e possiamo far andare tutto a buon fine. Quindi queste operazioni
+[08:31.7] vengono validate e scritte in un file di log. Il file di log quindi
+[08:37.5] viene scritto dentro il disco fisico quando facciamo un commit.
+[08:43.4] In quel momento la transazione è confermata e lo stato logico è al sicuro
+[08:48.9] nella memoria permanente e le pagine potrebbero anche non essere state modificate, come dicevo
+[08:55.3] prima, e sono ancora i RAM.
+[08:57.5] Quando è che invece le pagine vengono scritte dalla RAM al disco, quando è
+[09:02.9] che si fa questo flush, flash?
+[09:06.0] Lo stato fisico avanza quando il DBMS scrive le pagine sul disco,
+[09:14.8] quando magari li serve spazio, ma sicuramente quando si fa un checkpoint, quindi il
+[09:21.0] checkpoint è un 'operazione periodica, cioè eseguita intervalli regolari,
+[09:26.0] che copia sul disco tutte le pagine modificate, anche quelle di transazioni che non
+[09:34.8] hanno ancora fatto il commit.
+[09:36.7] Quindi, diciamo così,
+[09:39.4] la scrittura dello stato fisico, quindi della base di dati, è indipendente dalla scrittura
+[09:49.0] dello stato logico, quindi del file di log.
+[09:52.3] Lo ripeto, quando dico scrittura, intendo scrittura sul disco fisso.
+[09:58.4] Nel file di log, oltre ai record delle operazioni che vengono scritte, ci viene
+[10:08.6] scritto anche l 'operazione di checkpoint,
+[10:13.5] quindi quando vengono trasferite le pagine dalla RAM al disco fisso, quindi vengono presi
+[10:21.2] le operazioni che hanno, cioè le pagine modificate dalle operazioni
+[10:28.2] e vengono riportate sulla base di dati fisica dentro il disco, e viene anche
+[10:34.9] segnato nel file di log con un record ck checkpoint.
+[10:42.2] C 'è da parlare anche di una regola che tiene in piedi tutto, ovvero
+[10:47.3] prima di scrivere una pagina sul disco,
+[10:50.6] il dbms scrive nel log il valore vecchio,
+[10:57.7] questa si chiama write -head -log, così se sul disco finisce rounds, c 'è
+[11:06.8] qualcosa di non confermato,
+[11:08.7] il modo per disfare, quindi per annullare quei operazioni è già nel log,
+[11:17.8] quindi lo stato logico avanza con il commit e si legge nel log, lo
+[11:23.9] stato fisico avanza quando le pagine scendono sul disco e si leggono nella base
+[11:31.5] di dati.
+[11:34.0] Ora mettiamo il bonifico su una linea temporale, in alto il log, in mezzo
+[11:40.6] la RAM, in basso il disco,
+[11:44.3] t porta a a 400,
+[11:47.8] poi arriva un checkpoint,
+[11:50.1] a che vale 400 viene scritto sul disco, anche se il commit non c
+[11:55.6] 'è ancora,
+[11:57.1] poi t porta b a 300 ed ecco il commit,
+[12:03.1] lo stato logico avanza,
+[12:05.9] ma b uguale a 300 e ancora solamente in RAM,
+[12:10.4] quindi al checkpoint successivo anche b viene scritto dentro il disco fisso e a
+[12:16.5] quel punto i due stati coincidono.
+[12:20.0] Ora spostiamo il guasto, prima del commit ti non è confermata e va disfatta,
+[12:26.3] se un checkpoint ha già portato a uguale a 400 sul disco,
+[12:31.4] il disco è avanti rispetto al log,
+[12:34.7] tra il commit e il checkpoint il disco è indietro, li manca una modifica
+[12:40.1] confermata che va rifatta,
+[12:43.0] dopo il checkpoint è tutto alineato, quindi siamo arrivati al punto del riavvio, torna
+[12:50.8] alla corrente, il DBMS riparte, ma la base di dati resta chiusa agli utenti,
+[12:57.7] finché non è stata rimesso apposto e lo fa con la procedura di ripresa
+[13:04.7] chiamata a rifare, di spare o meglio, undo, redu.
+[13:11.9] Per prima cosa trova nel log l 'ultimo checkpoint,
+[13:17.5] poi divide le transazioni in due insieme, in redu quelle con il commit dopo
+[13:23.4] il checkpoint e in undo quelle senza commit ne abort.
+[13:30.5] Successivamente percorre il log all 'indietro, anche oltre il checkpoint se serve,
+[13:36.6] e disfa le transazioni in undo, rimettendo i valori prima.
+[13:43.0] Infine percorre il log in avanti dal checkpoint e rifa quelle in redu, rimettendo
+[13:49.1] i valori dopo.
+[13:51.9] Il nostro bonifico, se nel log c 'è il commit è confermato, al più
+[13:57.9] va rifatto e i 100 euro arrivano su B,
+[14:01.6] se il commit invece non c 'è va disfatto e A torna a 500,
+[14:06.6] quindi nello stato iniziale,
+[14:08.5] in nessun caso i soldi spariscono.
+[14:12.8] Quindi con tante transazioni il ragionamento è lo stesso, ma si fa una transazione
+[14:17.9] per transazione,
+[14:20.0] nello stesso quasto il disco può essere avanti per una e indietro per un
+[14:25.7] 'altra, solo alla fine la base di dati viene riaperta.
+[14:32.1] Possiamo riassumere tutto questo video in pochi concetti, ovvero il commit fa avanzare lo
+[14:41.6] statologico mentre la scrittura delle pagine e il checkpoint fanno avanzare lo stato fisico.
+[14:47.0] A riavvio abbiamo una procedura a 2RDU che riallinea il disco al log, quindi
+[14:55.8] lo stato logico allo stato fisico. Nel prossimo video faremo un esercizio completo passo
+[15:02.3] per passo, per adesso ci tenevo che fosse passato il concetto.
+[15:08.1] Quindi non mi resta altro che dirvi che se vuoi entrare a fare parte
+[15:11.9] dell 'universo Astrobit, iscriviti al canale e se il video ti è stato usile
+[15:16.3] lascia un like.
+[15:18.6] Quindi ti ringrazio per essere arrivato fino alla fine e ci vediamo nel prossimo
+[15:23.5] video.

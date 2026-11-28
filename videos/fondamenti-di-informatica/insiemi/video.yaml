@@ -1,0 +1,17 @@
+title: Insiemi
+source: raw/source       # file scaricato da Drive (video o audio), non versionato
+drive_video: 1mQaNWBkS8Bd8BaE1AQhZtKDZSVRmmya_   # ID del file su Google Drive
+presenter: false         # true = compari tu (file con video); false = solo animazioni. Rilevato dal file, modificabile
+
+# Le animazioni partono sul parlato (secondi dalla trascrizione). Con presenter: true, senza
+# 'segments': tu a tutto schermo e, durante ogni animazione, l'animazione con il tuo viso in un
+# riquadro in basso a destra.
+animations:
+  - {scene: Titolo, at: 0}               # apertura (senza viso lo schermo non resta vuoto)
+  - {scene: Definizione, at: 5.2}        # "È una collezione di elementi"
+  - {scene: Uguaglianza, at: 23.1}       # "Quando è che si dice che due insiemi sono uguali"
+  - {scene: DueModi, at: 34.8}           # "Si può definire in due modi"
+  - {scene: Cardinalita, at: 65.6}       # "Poi, cardinalità"
+  - {scene: Sottoinsieme, at: 78.8}      # "Sotto insieme"
+  - {scene: Riepilogo, at: 103.0}        # "Quindi, per riepilogare..."
+segments: []
