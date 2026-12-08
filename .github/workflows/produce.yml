@@ -1,0 +1,51 @@
+name: Produci video
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Nome del video (corso/video)
+        required: true
+      quality:
+        description: Qualità delle animazioni
+        type: choice
+        options: [l, h]
+        default: h
+permissions:
+  contents: read
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verifica il nome del video
+        env:
+          VIDEO_SLUG: ${{ inputs.slug }}
+        run: |
+          [[ "$VIDEO_SLUG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*/[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]
+          test -f "videos/$VIDEO_SLUG/video.yaml"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa le dipendenze
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-lmodern texlive-latex-extra dvisvgm
+          python -m pip install -e '.[transcribe]' gdown
+      - name: Scarica, controlla e monta
+        env:
+          VIDEO_SLUG: ${{ inputs.slug }}
+          QUALITY: ${{ inputs.quality }}
+        run: |
+          folder="videos/$VIDEO_SLUG"
+          ruttobit fetch "$folder"
+          ruttobit prepare "$folder"
+          ruttobit plan "$folder"
+          ruttobit build "$folder" --quality "$QUALITY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: build/*/*.mp4
+          if-no-files-found: error
+          retention-days: 30

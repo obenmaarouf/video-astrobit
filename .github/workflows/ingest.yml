@@ -1,0 +1,45 @@
+name: Ingest video da Drive
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Nome del video (corso/video)
+        required: true
+      links:
+        description: Link o ID dei file Drive in ordine (vuoto per usare video.yaml)
+        required: false
+permissions:
+  contents: write
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa le dipendenze
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libcairo2-dev libpango1.0-dev pkg-config
+          python -m pip install -e '.[transcribe]' gdown
+      - name: Scarica e trascrivi
+        env:
+          VIDEO_SLUG: ${{ inputs.slug }}
+          DRIVE_LINKS: ${{ inputs.links }}
+        run: |
+          [[ "$VIDEO_SLUG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*/[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]
+          if [[ -z "$DRIVE_LINKS" ]]; then
+            DRIVE_LINKS=$(python -c 'from pathlib import Path; import sys; from ruttobit.project import VideoConfig; print(" ".join(VideoConfig.load(Path(sys.argv[1])).drive_ids))' "videos/$VIDEO_SLUG")
+          fi
+          ruttobit ingest "$VIDEO_SLUG" "$DRIVE_LINKS"
+      - name: Salva trascrizione e configurazione
+        env:
+          VIDEO_SLUG: ${{ inputs.slug }}
+        run: |
+          folder="videos/$VIDEO_SLUG"
+          git add -- "$folder/video.yaml" "$folder/scenes.py" "$folder/transcript.txt" "$folder/words.json" "$folder/cuts.yaml"
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Ingest video: $VIDEO_SLUG"
+            git push origin "HEAD:$GITHUB_REF"
+          fi
