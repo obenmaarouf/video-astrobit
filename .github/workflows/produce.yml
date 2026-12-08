@@ -1,5 +1,8 @@
 name: Produci video
 on:
+  push:
+    branches: [video/minimum-spanning-forest-render]
+    paths: [.github/workflows/produce.yml]
   workflow_dispatch:
     inputs:
       slug:
@@ -15,13 +18,12 @@ permissions:
 jobs:
   produce:
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - name: Verifica il nome del video
         env:
-          VIDEO_SLUG: ${{ inputs.slug }}
+          VIDEO_SLUG: ${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}
         run: |
           [[ "$VIDEO_SLUG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*/[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]
           test -f "videos/$VIDEO_SLUG/video.yaml"
@@ -35,14 +37,36 @@ jobs:
           python -m pip install -e '.[transcribe]' gdown
       - name: Scarica, controlla e monta
         env:
-          VIDEO_SLUG: ${{ inputs.slug }}
-          QUALITY: ${{ inputs.quality }}
+          VIDEO_SLUG: ${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}
+          QUALITY: ${{ inputs.quality || 'h' }}
         run: |
           folder="videos/$VIDEO_SLUG"
           ruttobit fetch "$folder"
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            echo "Attesa della trascrizione sul branch di ingest."
+            for attempt in {1..120}; do
+              git fetch --quiet --depth=1 origin refs/heads/video/minimum-spanning-forest
+              if git cat-file -e "FETCH_HEAD:$folder/words.json" 2>/dev/null; then
+                for file in words.json cuts.yaml; do
+                  git show "FETCH_HEAD:$folder/$file" > "$folder/$file"
+                done
+                break
+              fi
+              sleep 15
+            done
+            test -s "$folder/words.json"
+          fi
           ruttobit prepare "$folder"
+          if [[ -f "$folder/sync_timeline.py" ]]; then
+            python "$folder/sync_timeline.py" "$folder"
+          fi
           ruttobit plan "$folder"
           ruttobit build "$folder" --quality "$QUALITY"
+          slug="${VIDEO_SLUG##*/}"
+          master="build/$slug/$slug.mp4"
+          ffprobe -v error -show_entries stream=codec_type,codec_name,width,height:format=duration -of json "$master"
+          test "$(ffprobe -v error -select_streams v:0 -show_entries stream=width -of csv=p=0 "$master")" = 1920
+          test -n "$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$master")"
       - uses: actions/upload-artifact@v4
         with:
           name: video

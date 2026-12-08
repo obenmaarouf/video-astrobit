@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from manim import DOWN, LEFT, RIGHT, UP, Arrow, Circle, FadeIn, Line, Scene, Text, VGroup, config
+from manim import DOWN, LEFT, RIGHT, UP, Arrow, Circle, FadeIn, Line, RoundedRectangle, Scene, Text, VGroup, config
 
 from ruttobit.kit.sigla import Sigla as SiglaAstrobit
 from ruttobit.kit.theme import ACCENT, BLUE, GREEN, MUTED, ORANGE, SURFACE, TEXT
@@ -117,7 +117,8 @@ def graph_panel(kind, considered=None):
         "mst": "5 archi selezionati  ·  peso totale 16",
         "forest": "Ogni componente ha il proprio albero ricoprente",
         "cut": "Tra gli archi che attraversano il taglio, il minimo pesa 1",
-        "kruskal": f"Archi esaminati fino al peso {considered}",
+        "kruskal": (f"Peso {considered} · arco aggiunto" if considered in FOREST
+                    else f"Peso {considered} · arco scartato: formerebbe un ciclo"),
     }[kind]
     graph = VGroup(edges, weights, nodes)
     return VGroup(graph, label(caption, 28, MUTED)).arrange(DOWN, buff=0.45)
@@ -171,6 +172,37 @@ PANELS = {
 }
 
 
+def linked_list(values, color):
+    boxes = []
+    for value in values:
+        bounds = RoundedRectangle(width=0.9, height=0.66, corner_radius=0.1,
+                                  stroke_color=color, fill_color=SURFACE, fill_opacity=1)
+        boxes.append(VGroup(bounds, label(str(value), 29).move_to(bounds)))
+    nodes = VGroup(*boxes).arrange(RIGHT, buff=0.46)
+    links = VGroup(*(Arrow(a.get_right(), b.get_left(), buff=0.04, color=color,
+                           stroke_width=3, max_tip_length_to_length_ratio=0.34)
+                     for a, b in zip(boxes, boxes[1:])))
+    return VGroup(nodes, links)
+
+
+def merge_panel():
+    inputs = VGroup(linked_list((2, 6), BLUE), linked_list((1, 4), ACCENT)).arrange(RIGHT, buff=1.6)
+    assembly = linked_list((1, 2, 4, 6), GREEN)
+    return VGroup(label("Due sottoliste ordinate", 30, MUTED), inputs,
+                  Arrow(UP * 0.4, DOWN * 0.4, color=MUTED, buff=0),
+                  assembly, label("L’uscita riusa i nodi delle liste", 27, MUTED)).arrange(DOWN, buff=0.3)
+
+
+def content_panel(key):
+    if key in EXCERPTS:
+        return code_panel(key)
+    if key in PANELS:
+        return panel_text(PANELS[key])
+    if key == "merge_diagram":
+        return merge_panel()
+    return graph_panel(key)
+
+
 def frame(title, body):
     heading = label(title, 44)
     group = VGroup(heading, body).arrange(DOWN, aligned_edge=LEFT, buff=0.48)
@@ -186,7 +218,7 @@ class Apertura(Scene):
         intro_end = chapter_boundaries()[1]
         title, key = CHAPTERS[0]
         self.add(frame(title, panel_text(PANELS[key])))
-        self.wait(max(0.1, intro_end), frozen_frame=True)
+        self.wait(max(0.1, intro_end + 0.1), frozen_frame=True)
 
 
 class Sigla(SiglaAstrobit):
@@ -212,11 +244,20 @@ class ProgettoMSF(Scene):
             raise ValueError(f"{len(boundaries) - 1} registrazioni per {len(CHAPTERS)} capitoli")
         # Arrotonda gli estremi ai frame, così il montaggio non accumula errori fra i capitoli.
         fps = float(self.camera.frame_rate)
+        cues = json.loads(FOLDER.joinpath("cues.json").read_text(encoding="utf-8"))
         for index, (title, key) in enumerate(CHAPTERS[1:], 1):
             start = round((boundaries[index] - boundaries[1]) * fps)
             end = round((boundaries[index + 1] - boundaries[1]) * fps)
             duration = (end - start) / fps
-            if key == "kruskal":
+            chapter_cues = cues.get(str(index + 1), [])
+            internal = [(round((time - boundaries[1]) * fps), card) for time, card in chapter_cues
+                        if boundaries[index] < time < boundaries[index + 1]]
+            if internal:
+                starts = [(start, key), *internal, (end, None)]
+                for (first, card), (last, _) in zip(starts, starts[1:]):
+                    card_title = EXCERPTS[card]["title"] if card in EXCERPTS else title
+                    self.show(card_title, content_panel(card), (last - first) / fps)
+            elif key == "kruskal":
                 ordered = sorted(weight for _, _, weight in EDGES)
                 for weight in ordered:
                     self.show(title, graph_panel(key, weight), duration / len(ordered))
@@ -224,11 +265,7 @@ class ProgettoMSF(Scene):
                 self.show(title, code_panel(key), duration * 0.57)
                 self.show(title, parent_panel(False), duration * 0.18)
                 self.show(title, parent_panel(True), duration * 0.25)
-            elif key in EXCERPTS:
-                self.show(title, code_panel(key), duration)
-            elif key in PANELS:
-                self.show(title, panel_text(PANELS[key]), duration)
             else:
-                self.show(title, graph_panel(key), duration)
+                self.show(title, content_panel(key), duration)
         # Una breve coda assorbe la quantizzazione dei frame. ffmpeg taglia al termine della voce.
         self.wait(0.5, frozen_frame=True)

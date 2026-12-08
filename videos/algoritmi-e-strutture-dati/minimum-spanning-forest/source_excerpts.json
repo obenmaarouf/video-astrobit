@@ -165,5 +165,46 @@
     ],
     "title": "Il ciclo di Kruskal",
     "text": "    elemento_insieme **nodi = crea_nodi(g->nNodi);\r\n    arco **archi_ordinati = ordina_archi_hash(g);\r\n    assert(nodi != NULL);\r\n    for (int i = 0; i < g->nArchi; i++)\r\n    {\r\n        arco *arco_corrente = archi_ordinati[i];\r\n        elemento_insieme *u = nodi[arco_corrente->u], *v = nodi[arco_corrente->v];\r\n        int is_nodo_aggiunto = union_set(u, v);\r\n\r\n        if (is_nodo_aggiunto == 1)\r\n        {\r\n            arco_corrente->msf = true;\r\n            g->costoMSF += arco_corrente->weight;\r\n            g->numCoCo--;\r\n        }\r\n    }\r\n    aggiorna_cCon(g, nodi);\r\n"
+  },
+  "TrovaCentro": {
+    "file": "02mergesort_linked_list.c",
+    "first": 6,
+    "last": 20,
+    "focus": [
+      12,
+      13,
+      16,
+      17,
+      19
+    ],
+    "title": "Trovare il centro con due puntatori",
+    "text": "static elemento *find_mid(elemento *primo)\r\n{\r\n    if (primo == NULL)\r\n    {\r\n        fprintf(stderr, \"lista vuota\");\r\n    }\r\n    elemento *slow_ptr = primo;\r\n    elemento *fast_ptr = primo->next;\r\n    while (fast_ptr != NULL && fast_ptr->next != NULL)\r\n    {\r\n        slow_ptr = slow_ptr->next;\r\n        fast_ptr = fast_ptr->next->next;\r\n    }\r\n    return slow_ptr;\r\n}\r\n"
+  },
+  "FondiListe": {
+    "file": "02mergesort_linked_list.c",
+    "first": 26,
+    "last": 44,
+    "focus": [
+      29,
+      30,
+      33,
+      35,
+      40,
+      43
+    ],
+    "title": "Fondere le due liste in ordine",
+    "text": "    elemento dummy;\r\n    elemento *i = a;\r\n    elemento *j = b;\r\n    elemento *ptr_dummy = &dummy;\r\n    dummy.next = NULL;\r\n    while (i != NULL && j != NULL)\r\n    {\r\n        if (i->id < j->id)\r\n        {\r\n            ptr_dummy->next = i;\r\n            i = i->next;\r\n        }\r\n        else\r\n        {\r\n            ptr_dummy->next = j;\r\n            j = j->next;\r\n        }\r\n        ptr_dummy = ptr_dummy->next;\r\n    }\r\n"
+  },
+  "CodaMerge": {
+    "file": "02mergesort_linked_list.c",
+    "first": 45,
+    "last": 58,
+    "focus": [
+      47,
+      53,
+      57
+    ],
+    "title": "Collegare la coda rimasta",
+    "text": "    while (i != NULL)\r\n    {\r\n        ptr_dummy->next = i;\r\n        i = i->next;\r\n        ptr_dummy = ptr_dummy->next;\r\n    }\r\n    while (j != NULL)\r\n    {\r\n        ptr_dummy->next = j;\r\n        j = j->next;\r\n        ptr_dummy = ptr_dummy->next;\r\n    }\r\n    return dummy.next;\r\n}\r\n"
   }
 }
