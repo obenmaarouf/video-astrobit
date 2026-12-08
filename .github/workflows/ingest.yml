@@ -1,5 +1,8 @@
 name: Ingest video da Drive
 on:
+  push:
+    branches: [video/minimum-spanning-forest]
+    paths: [.github/workflows/ingest.yml]
   workflow_dispatch:
     inputs:
       slug:
@@ -25,7 +28,7 @@ jobs:
           python -m pip install -e '.[transcribe]' gdown
       - name: Scarica e trascrivi
         env:
-          VIDEO_SLUG: ${{ inputs.slug }}
+          VIDEO_SLUG: ${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}
           DRIVE_LINKS: ${{ inputs.links }}
         run: |
           [[ "$VIDEO_SLUG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*/[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]
