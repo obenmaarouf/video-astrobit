@@ -2,7 +2,7 @@ name: Ingest video da Drive
 on:
   push:
     branches: [video/minimum-spanning-forest]
-    paths: [.github/workflows/ingest.yml]
+    paths: [.github/workflows/ingest.yml, videos/algoritmi-e-strutture-dati/minimum-spanning-forest/video.yaml]
   workflow_dispatch:
     inputs:
       slug:
