@@ -17,7 +17,7 @@ jobs:
       - name: Installa le dipendenze
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-lmodern texlive-latex-extra dvisvgm
+          sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-lmodern lmodern texlive-latex-extra dvisvgm
           python -m pip install -e .
       - name: Verifica Manim e FFmpeg
         env:
