@@ -268,7 +268,7 @@ def encode(master, out):
                 f"[0:v]trim=end_frame={first},setpts=PTS-STARTPTS[opening];"
                 "[1:v]format=yuv420p,setpts=PTS-STARTPTS[lesson];[opening][lesson]concat=n=2:v=1:a=0[v]",
                 "-map","[v]","-map","0:a:0","-c:a","copy","-c:v","libx264","-preset","veryfast",
-                "-crf","17","-pix_fmt","yuv420p","-fps_mode","vfr","-enc_time_base","1:30000",
+                "-crf","17","-pix_fmt","yuv420p","-bf","0","-fps_mode","vfr","-enc_time_base","1:30",
                 "-movflags","+faststart","-threads","5",str(out))
 
 
