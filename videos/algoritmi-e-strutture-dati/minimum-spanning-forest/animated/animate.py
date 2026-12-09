@@ -248,9 +248,9 @@ def encode(master, out):
             end=source_rows[i+1][0] if i+1<len(source_rows) else total
             assert last_frame==start
             transition=min(16,end-start-1) if previous and previous.title==b.title else 0
-            for n in range(0,transition,2):
-                stage=interpolate(previous.elements,b.elements,(n+2)/transition)
-                add(frame(b,stage),min(2,transition-n))
+            for n in range(transition):
+                stage=interpolate(previous.elements,b.elements,(n+1)/transition)
+                add(frame(b,stage),1)
             hold=end-start-transition
             still=frame(b,b.elements)
             if i+1==len(source_rows):
@@ -266,9 +266,12 @@ def encode(master, out):
                 "-f","concat","-safe","0","-i",str(playlist),"-filter_complex_threads","2",
                 "-filter_complex",
                 f"[0:v]trim=end_frame={first},setpts=PTS-STARTPTS[opening];"
-                "[1:v]format=yuv420p,setpts=PTS-STARTPTS[lesson];[opening][lesson]concat=n=2:v=1:a=0[v]",
-                "-map","[v]","-map","0:a:0","-c:a","copy","-c:v","libx264","-preset","veryfast",
-                "-crf","17","-pix_fmt","yuv420p","-bf","0","-fps_mode","vfr","-enc_time_base","1:30",
+                "[1:v]format=yuv420p,setpts=PTS-STARTPTS[lesson];"
+                f"[opening][lesson]concat=n=2:v=1:a=0,fps={FPS},"
+                f"tpad=stop_mode=clone:stop_duration=0.1,trim=end_frame={total}[v]",
+                "-map","[v]","-map","0:a:0","-c:a","copy","-c:v","libx264","-preset","superfast",
+                "-crf","17","-pix_fmt","yuv420p","-bf","0","-fps_mode","cfr","-enc_time_base","1:30",
+                "-g",str(2*FPS),"-keyint_min",str(2*FPS),"-sc_threshold","0",
                 "-movflags","+faststart","-threads","5",str(out))
 
 
