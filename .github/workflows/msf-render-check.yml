@@ -1,0 +1,40 @@
+name: Verifica render MSF
+on:
+  push:
+    branches: [video/msf-render-check]
+    paths: [.github/workflows/msf-render-check.yml]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa le dipendenze
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-lmodern texlive-latex-extra dvisvgm
+          python -m pip install -e .
+      - name: Verifica Manim e FFmpeg
+        env:
+          VIDEO_FOLDER: videos/algoritmi-e-strutture-dati/minimum-spanning-forest
+        run: |
+          mkdir -p "$VIDEO_FOLDER/raw"
+          ffmpeg -hide_banner -loglevel error -f lavfi -i "sine=frequency=440:duration=66" -c:a flac -f matroska "$VIDEO_FOLDER/raw/source"
+          python - <<'PY'
+          import json, os, pathlib, yaml
+          folder = pathlib.Path(os.environ["VIDEO_FOLDER"])
+          (folder / "words.json").write_text("[]")
+          (folder / "chapter_boundaries.json").write_text(json.dumps(list(range(0, 68, 2))))
+          (folder / "cues.json").write_text(json.dumps({"19": [[36.75, "merge_diagram"]]}))
+          config_path = folder / "video.yaml"
+          data = yaml.safe_load(config_path.read_text())
+          data["animations"] = [{"scene": "Apertura", "at": 0.0}, {"scene": "Sigla", "at": 2.0, "pause": True}, {"scene": "ProgettoMSF", "at": 2.001}]
+          config_path.write_text(yaml.safe_dump(data))
+          PY
+          ruttobit build "$VIDEO_FOLDER" --quality l
+          ffprobe -v error -show_entries stream=codec_type,codec_name,width,height:format=duration -of json build/*/*.mp4
