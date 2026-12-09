@@ -1,0 +1,287 @@
+{
+  "StrutturaGrafo": {
+    "file": "00grafo.h",
+    "first": 49,
+    "last": 59,
+    "focus": [
+      52,
+      54,
+      55,
+      56,
+      57
+    ],
+    "title": "La struttura del grafo",
+    "text": "typedef struct\r\n{\r\n    int nArchi, nNodi;\r\n    arco **archiHash;  // tabella hash (array di liste di archi)\r\n    int dimHash;       // la dimensione della tabella hash è utile per funzioni come get_all_archi\r\n    elemento **vicini; // array di liste di adiacenza\r\n    int *cCon;         // array delle componenti connesse\r\n    int numCoCo;       // numero di componente connesse\r\n    long costoMSF;     // costo della MSF\r\n    syncgrafo *sync;\r\n} grafo;\r\n"
+  },
+  "OpzioniCLI": {
+    "file": "main.c",
+    "first": 145,
+    "last": 158,
+    "focus": [
+      145,
+      149,
+      153,
+      157
+    ],
+    "title": "Opzioni della riga di comando",
+    "text": "    while ((opt = getopt(argc, argv, \"t:H:M:\")) != -1)\r\n    {\r\n        if (opt == 't')\r\n        {\r\n            nthreads = atoi(optarg);\r\n        }\r\n        else if (opt == 'H')\r\n        {\r\n            dimHash = trova_ultimo_primo(atoi(optarg));\r\n        }\r\n        else\r\n        {\r\n            nmutex = atoi(optarg);\r\n        }\r\n"
+  },
+  "LetturaGrafo": {
+    "file": "main.c",
+    "first": 171,
+    "last": 181,
+    "focus": [
+      171,
+      174,
+      181
+    ],
+    "title": "Lettura del file del grafo",
+    "text": "    while ((len = getline(&line, &n, file_grafo)) != -1)\r\n    {\r\n        int nodi, archi, u, v, w;\r\n        if (sscanf(line, \"p sp %d %d\", &nodi, &archi) == 2)\r\n        {\r\n            if(nodi < 0 || archi < 0) \r\n                xtermina(\"operazione illegale: nodi o archi negativi\", __LINE__, __FILE__);\r\n\r\n            g = crea_grafo(nodi + 1, archi, dimHash, nmutex);\r\n        }\r\n        else if (sscanf(line, \"a %d %d %d\", &u, &v, &w) == 3)\r\n"
+  },
+  "InserimentoHash": {
+    "file": "01hash.c",
+    "first": 16,
+    "last": 30,
+    "focus": [
+      21,
+      28
+    ],
+    "title": "Inserimento nella tabella hash",
+    "text": "void inserisci_arco_hash(grafo *g, arco *a)\r\n{\r\n  assert(g != NULL && g->dimHash > 0);\r\n  assert(a != NULL);\r\n\r\n  int index = funzione_hash_arco(a->u, a->v, g->dimHash);\r\n  if (g->archiHash[index] == NULL)\r\n  {\r\n    g->archiHash[index] = a;\r\n  }\r\n  else\r\n  {\r\n    use_chaining_arco(g->archiHash[index], a);\r\n  }\r\n}\r\n"
+  },
+  "ListeAdiacenza": {
+    "file": "02vicini.c",
+    "first": 49,
+    "last": 57,
+    "focus": [
+      55,
+      56
+    ],
+    "title": "Aggiornamento delle liste di adiacenza",
+    "text": "void aggiorna_vicini(grafo *g, arco *a)\r\n{\r\n  assert(g != NULL && g->vicini != NULL);\r\n  assert(a != NULL && a->u < g->nNodi && a->v < g->nNodi);\r\n\r\n  elemento *tmp_u = g->vicini[a->u], *tmp_v = g->vicini[a->v];\r\n  g->vicini[a->u] = crea_elemento(a, a->v);\r\n  g->vicini[a->v] = crea_elemento(a, a->u);\r\n  g->vicini[a->u]->next = tmp_u;\r\n"
+  },
+  "OrdinaVicini": {
+    "file": "02vicini.c",
+    "first": 97,
+    "last": 111,
+    "focus": [
+      107
+    ],
+    "title": "Ordinamento delle liste di adiacenza",
+    "text": "void ordina_vicini(grafo *g)\r\n{\r\n  assert(g != NULL && g->vicini != NULL);\r\n  for (int i = 0; i < g->nNodi; i++)\r\n  {\r\n    if (g->vicini[i] == NULL)\r\n    {\r\n      continue;\r\n    }\r\n    elemento *current = g->vicini[i];\r\n    elemento *vicini_ordinati = mergesort(current);\r\n    g->vicini[i] = vicini_ordinati;\r\n  }\r\n}\r\n\r\n"
+  },
+  "MergeSort": {
+    "file": "02mergesort_linked_list.c",
+    "first": 59,
+    "last": 72,
+    "focus": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      71
+    ],
+    "title": "Merge sort su lista concatenata",
+    "text": "elemento *mergesort(elemento *a)\r\n{\r\n    if (a == NULL || a->next == NULL)\r\n    {\r\n        return a;\r\n    }\r\n    elemento *mid = find_mid(a);\r\n    elemento *b = mid->next;\r\n    mid->next = NULL;\r\n    elemento *sx = mergesort(a);\r\n    elemento *dx = mergesort(b);\r\n\r\n    return merge(sx, dx);\r\n}\r\n"
+  },
+  "MakeSet": {
+    "file": "04unionFind.c",
+    "first": 23,
+    "last": 34,
+    "focus": [
+      30,
+      31,
+      32
+    ],
+    "title": "Un insieme per ogni nodo",
+    "text": "elemento_insieme *make_set(int val)\r\n{\r\n    assert(val >= 0);\r\n    elemento_insieme *nuovo_elemento_insieme;\r\n    nuovo_elemento_insieme = malloc(sizeof(elemento_insieme));\r\n    if (nuovo_elemento_insieme == NULL)\r\n        xtermina(\"malloc fallita\", __LINE__, __FILE__);\r\n    nuovo_elemento_insieme->min = val;\r\n    nuovo_elemento_insieme->rango = 0;\r\n    nuovo_elemento_insieme->padre = nuovo_elemento_insieme;\r\n    return nuovo_elemento_insieme;\r\n};\r\n"
+  },
+  "PathCompression": {
+    "file": "04unionFind.c",
+    "first": 41,
+    "last": 53,
+    "focus": [
+      44,
+      46,
+      47,
+      51
+    ],
+    "title": "Path compression",
+    "text": "elemento_insieme *find_set(elemento_insieme *x)\r\n{\r\n    assert(x != NULL);\r\n    if (x->padre != x)\r\n    {\r\n        x->padre = find_set(x->padre);\r\n        return x->padre;\r\n    }\r\n    else\r\n    {\r\n        return x;\r\n    }\r\n};\r\n"
+  },
+  "RadiciUguali": {
+    "file": "04unionFind.c",
+    "first": 69,
+    "last": 78,
+    "focus": [
+      72,
+      73,
+      75,
+      77
+    ],
+    "title": "Controllo delle radici",
+    "text": "int union_set(elemento_insieme *x, elemento_insieme *y)\r\n{\r\n    assert(x != NULL && y != NULL);\r\n    elemento_insieme *rx = find_set(x);\r\n    elemento_insieme *ry = find_set(y);\r\n\r\n    if (rx == ry)\r\n    {\r\n        return 0;\r\n    }\r\n"
+  },
+  "UnionByRank": {
+    "file": "04unionFind.c",
+    "first": 81,
+    "last": 97,
+    "focus": [
+      81,
+      83,
+      86,
+      90,
+      92,
+      95,
+      97
+    ],
+    "title": "Union by rank e minimo della componente",
+    "text": "        if (rx->rango > ry->rango)\r\n        {\r\n            ry->padre = rx;\r\n            if (ry->min < rx->min)\r\n                rx->min = ry->min;\r\n            ry->min = -1;\r\n        }\r\n        else\r\n        {\r\n            rx->padre = ry;\r\n            if (rx->rango == ry->rango)\r\n                ry->rango++;\r\n            if (rx->min < ry->min)\r\n                ry->min = rx->min;\r\n            rx->min = -1;\r\n        }\r\n        return 1;\r\n"
+  },
+  "OrdinaArchi": {
+    "file": "01hash.c",
+    "first": 70,
+    "last": 79,
+    "focus": [
+      75,
+      77
+    ],
+    "title": "Ordinamento degli archi per peso",
+    "text": "arco **ordina_archi_hash(grafo *g)\r\n{\r\n  assert(g != NULL);\r\n  assert(g->nArchi >= 0);\r\n\r\n  arco **archi = get_all_archi(g);\r\n  if(archi == NULL) return NULL;\r\n  qsort(archi, g->nArchi, sizeof(arco *), confronta_archi);\r\n  return archi;\r\n}\r\n"
+  },
+  "Kruskal": {
+    "file": "05kruskal.c",
+    "first": 21,
+    "last": 37,
+    "focus": [
+      22,
+      28,
+      30,
+      32,
+      33,
+      34,
+      37
+    ],
+    "title": "Il ciclo di Kruskal",
+    "text": "    elemento_insieme **nodi = crea_nodi(g->nNodi);\r\n    arco **archi_ordinati = ordina_archi_hash(g);\r\n    assert(nodi != NULL);\r\n    for (int i = 0; i < g->nArchi; i++)\r\n    {\r\n        arco *arco_corrente = archi_ordinati[i];\r\n        elemento_insieme *u = nodi[arco_corrente->u], *v = nodi[arco_corrente->v];\r\n        int is_nodo_aggiunto = union_set(u, v);\r\n\r\n        if (is_nodo_aggiunto == 1)\r\n        {\r\n            arco_corrente->msf = true;\r\n            g->costoMSF += arco_corrente->weight;\r\n            g->numCoCo--;\r\n        }\r\n    }\r\n    aggiorna_cCon(g, nodi);\r\n"
+  },
+  "TrovaCentro": {
+    "file": "02mergesort_linked_list.c",
+    "first": 6,
+    "last": 20,
+    "focus": [
+      12,
+      13,
+      16,
+      17,
+      19
+    ],
+    "title": "Trovare il centro con due puntatori",
+    "text": "static elemento *find_mid(elemento *primo)\r\n{\r\n    if (primo == NULL)\r\n    {\r\n        fprintf(stderr, \"lista vuota\");\r\n    }\r\n    elemento *slow_ptr = primo;\r\n    elemento *fast_ptr = primo->next;\r\n    while (fast_ptr != NULL && fast_ptr->next != NULL)\r\n    {\r\n        slow_ptr = slow_ptr->next;\r\n        fast_ptr = fast_ptr->next->next;\r\n    }\r\n    return slow_ptr;\r\n}\r\n"
+  },
+  "FondiListe": {
+    "file": "02mergesort_linked_list.c",
+    "first": 26,
+    "last": 44,
+    "focus": [
+      29,
+      30,
+      33,
+      35,
+      40,
+      43
+    ],
+    "title": "Fondere le due liste in ordine",
+    "text": "    elemento dummy;\r\n    elemento *i = a;\r\n    elemento *j = b;\r\n    elemento *ptr_dummy = &dummy;\r\n    dummy.next = NULL;\r\n    while (i != NULL && j != NULL)\r\n    {\r\n        if (i->id < j->id)\r\n        {\r\n            ptr_dummy->next = i;\r\n            i = i->next;\r\n        }\r\n        else\r\n        {\r\n            ptr_dummy->next = j;\r\n            j = j->next;\r\n        }\r\n        ptr_dummy = ptr_dummy->next;\r\n    }\r\n"
+  },
+  "CodaMerge": {
+    "file": "02mergesort_linked_list.c",
+    "first": 45,
+    "last": 58,
+    "focus": [
+      47,
+      53,
+      57
+    ],
+    "title": "Collegare la coda rimasta",
+    "text": "    while (i != NULL)\r\n    {\r\n        ptr_dummy->next = i;\r\n        i = i->next;\r\n        ptr_dummy = ptr_dummy->next;\r\n    }\r\n    while (j != NULL)\r\n    {\r\n        ptr_dummy->next = j;\r\n        j = j->next;\r\n        ptr_dummy = ptr_dummy->next;\r\n    }\r\n    return dummy.next;\r\n}\r\n"
+  },
+  "Getline": {
+    "file": "main.c",
+    "first": 165,
+    "last": 173,
+    "text": "    FILE *file_grafo =  xfopen(argv[optind], \"r\", __LINE__, __FILE__);\r\n    char *line = NULL;\r\n    size_t n = 0;\r\n    ssize_t len;\r\n    grafo *g = NULL;\r\n\r\n    while ((len = getline(&line, &n, file_grafo)) != -1)\r\n    {\r\n        int nodi, archi, u, v, w;\r\n",
+    "focus": []
+  },
+  "ScanHeader": {
+    "file": "main.c",
+    "first": 171,
+    "last": 181,
+    "text": "    while ((len = getline(&line, &n, file_grafo)) != -1)\r\n    {\r\n        int nodi, archi, u, v, w;\r\n        if (sscanf(line, \"p sp %d %d\", &nodi, &archi) == 2)\r\n        {\r\n            if(nodi < 0 || archi < 0) \r\n                xtermina(\"operazione illegale: nodi o archi negativi\", __LINE__, __FILE__);\r\n\r\n            g = crea_grafo(nodi + 1, archi, dimHash, nmutex);\r\n        }\r\n        else if (sscanf(line, \"a %d %d %d\", &u, &v, &w) == 3)\r\n",
+    "focus": []
+  },
+  "ScanEdge": {
+    "file": "main.c",
+    "first": 181,
+    "last": 192,
+    "text": "        else if (sscanf(line, \"a %d %d %d\", &u, &v, &w) == 3)\r\n        {\r\n            if(g == NULL) \r\n                xtermina(\"arco incontrato prima di p sp\", __LINE__, __FILE__);\r\n            if(!nodi_validi(g, u, v)) \r\n                xtermina(\"operazione illegale: nodi fuori dai limiti\", __LINE__, __FILE__);\r\n\r\n            arco *a = crea_arco(u, v, w);\r\n            inserisci_arco_hash(g, a);\r\n\r\n            aggiorna_vicini(g, a);\r\n        }\r\n",
+    "focus": []
+  },
+  "CLIControl": {
+    "file": "main.c",
+    "first": 159,
+    "last": 165,
+    "text": "    }\r\n    if (argc - optind != 2 || nthreads <= 0 || nmutex <= 0)\r\n    {\r\n        fprintf(stderr, \"Uso: %s [-t n] [-H n] [-M n] file_grafo file_archi\\n\", argv[0]);\r\n        return 1;\r\n    }\r\n    FILE *file_grafo =  xfopen(argv[optind], \"r\", __LINE__, __FILE__);\r\n",
+    "focus": []
+  },
+  "HashIndex": {
+    "file": "01hash.c",
+    "first": 136,
+    "last": 143,
+    "text": "int funzione_hash_arco(int u, int v, int hashsize)\r\n{\r\n  assert(u >= 0);\r\n  assert(v >= 0);\r\n  assert(hashsize > 0);\r\n  int key = (((long)u + v) * v) % hashsize;\r\n  return key;\r\n}\r\n",
+    "focus": []
+  },
+  "HashChain": {
+    "file": "01hash.c",
+    "first": 158,
+    "last": 171,
+    "text": "static void use_chaining_arco(arco *arco_hash, arco *a)\r\n{\r\n  assert(arco_hash != NULL);\r\n  assert(a != NULL);\r\n\r\n  if (arco_hash->next == NULL)\r\n  {\r\n    arco_hash->next = a;\r\n  }\r\n  else\r\n  {\r\n    use_chaining_arco(arco_hash->next, a);\r\n  }\r\n}\r\n",
+    "focus": []
+  },
+  "HeadInsert": {
+    "file": "02vicini.c",
+    "first": 49,
+    "last": 59,
+    "text": "void aggiorna_vicini(grafo *g, arco *a)\r\n{\r\n  assert(g != NULL && g->vicini != NULL);\r\n  assert(a != NULL && a->u < g->nNodi && a->v < g->nNodi);\r\n\r\n  elemento *tmp_u = g->vicini[a->u], *tmp_v = g->vicini[a->v];\r\n  g->vicini[a->u] = crea_elemento(a, a->v);\r\n  g->vicini[a->v] = crea_elemento(a, a->u);\r\n  g->vicini[a->u]->next = tmp_u;\r\n  g->vicini[a->v]->next = tmp_v;\r\n}\r\n",
+    "focus": []
+  },
+  "Alias": {
+    "file": "02vicini.c",
+    "first": 17,
+    "last": 29,
+    "text": "elemento *crea_elemento(arco *a, int id)\r\n{\r\n  assert(a != NULL);\r\n\r\n  elemento *e = malloc(sizeof(elemento));\r\n  if (e == NULL)\r\n    xtermina(\"malloc fallita\", __LINE__, __FILE__);\r\n  e->id = id;\r\n  e->w = a->weight;\r\n  e->msf = &a->msf;\r\n  e->next = NULL;\r\n  return e;\r\n}\r\n",
+    "focus": []
+  },
+  "ComponentArray": {
+    "file": "03cCon.c",
+    "first": 17,
+    "last": 30,
+    "text": "void aggiorna_cCon(grafo *g, elemento_insieme **nodi)\r\n{\r\n    assert(g != NULL);\r\n    assert(g->cCon != NULL);\r\n    assert(nodi != NULL);\r\n\r\n    for (int i = 0; i < g->nNodi; i++)\r\n    {\r\n        elemento_insieme *current = nodi[i];\r\n        assert(nodi[i] != NULL);\r\n        int min_radix_current = find_set(current)->min;\r\n        g->cCon[i] = min_radix_current;\r\n    }\r\n    return;\r\n",
+    "focus": []
+  },
+  "RankMin": {
+    "file": "04unionFind.c",
+    "first": 81,
+    "last": 97,
+    "text": "        if (rx->rango > ry->rango)\r\n        {\r\n            ry->padre = rx;\r\n            if (ry->min < rx->min)\r\n                rx->min = ry->min;\r\n            ry->min = -1;\r\n        }\r\n        else\r\n        {\r\n            rx->padre = ry;\r\n            if (rx->rango == ry->rango)\r\n                ry->rango++;\r\n            if (rx->min < ry->min)\r\n                ry->min = rx->min;\r\n            rx->min = -1;\r\n        }\r\n        return 1;\r\n",
+    "focus": []
+  },
+  "FinalOutput": {
+    "file": "main.c",
+    "first": 195,
+    "last": 205,
+    "text": "        xtermina(\"grafo vuoto\", __LINE__, __FILE__);\r\n    if (fclose(file_grafo) == EOF)\r\n        xtermina(\"Errore chiusura file grafo\", __LINE__, __FILE__);\r\n\r\n    ordina_vicini(g);\r\n\r\n    g = msf_kruskal(g);\r\n\r\n    printf(\"%d %d %ld\\n\", g->nArchi, g->numCoCo, g->costoMSF);\r\n\r\n    FILE *file_archi = xfopen(argv[optind + 1], \"r\", __LINE__, __FILE__);\r\n",
+    "focus": []
+  }
+}

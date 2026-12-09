@@ -1,0 +1,57 @@
+name: Produci MSF animato
+on:
+  push:
+    branches: [video/minimum-spanning-forest-render]
+    paths:
+      - .github/workflows/msf-animated.yml
+      - videos/algoritmi-e-strutture-dati/minimum-spanning-forest/animated/**
+permissions:
+  actions: read
+  contents: read
+jobs:
+  animated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: video
+          path: original
+          run-id: 48260591295
+          github-token: ${{ github.token }}
+      - name: Prepara la pipeline di compositing
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core fonts-dejavu-mono
+          python -m pip install 'Pillow>=11,<14'
+      - name: Monta le scene animate e verifica la durata
+        run: |
+          mkdir -p build
+          python videos/algoritmi-e-strutture-dati/minimum-spanning-forest/animated/animate.py \
+            --master original/minimum-spanning-forest.mp4 \
+            --output build/astrobit-msf-animato.mp4
+          python - <<'PY'
+          import json, subprocess
+          def probe(path):
+              return json.loads(subprocess.check_output(
+                  ["ffprobe", "-v", "error", "-show_format", "-show_streams", "-of", "json", path]))
+          source = probe("original/minimum-spanning-forest.mp4")
+          output = probe("build/astrobit-msf-animato.mp4")
+          video = next(s for s in output["streams"] if s["codec_type"] == "video")
+          audio = next(s for s in output["streams"] if s["codec_type"] == "audio")
+          original_audio = next(s for s in source["streams"] if s["codec_type"] == "audio")
+          assert (video["width"], video["height"]) == (1920, 1080)
+          assert audio["codec_name"] == original_audio["codec_name"]
+          assert abs(float(video["duration"]) - float(audio["duration"])) < 0.1
+          print("Master verificato:", output["format"]["duration"], "secondi")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: astrobit-msf-animato
+          path: build/astrobit-msf-animato.mp4
+          if-no-files-found: error
+          retention-days: 30
