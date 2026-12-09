@@ -35,28 +35,36 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-lmodern texlive-latex-extra dvisvgm
           python -m pip install -e '.[transcribe]' gdown
-      - name: Scarica, controlla e monta
+      - uses: actions/cache/restore@v4
+        id: transcript
+        with:
+          path: |
+            videos/${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}/words.json
+            videos/${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}/cuts.yaml
+            videos/${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}/transcript.txt
+          key: transcript-v1-${{ hashFiles('videos/**/video.yaml') }}
+      - name: Scarica e trascrivi
+        env:
+          VIDEO_SLUG: ${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}
+        run: |
+          folder="videos/$VIDEO_SLUG"
+          ruttobit fetch "$folder"
+          ruttobit prepare "$folder"
+          test -s "$folder/words.json"
+      - uses: actions/cache/save@v4
+        if: steps.transcript.outputs.cache-hit != 'true'
+        with:
+          path: |
+            videos/${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}/words.json
+            videos/${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}/cuts.yaml
+            videos/${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}/transcript.txt
+          key: ${{ steps.transcript.outputs.cache-primary-key }}
+      - name: Sincronizza e renderizza
         env:
           VIDEO_SLUG: ${{ inputs.slug || 'algoritmi-e-strutture-dati/minimum-spanning-forest' }}
           QUALITY: ${{ inputs.quality || 'h' }}
         run: |
           folder="videos/$VIDEO_SLUG"
-          ruttobit fetch "$folder"
-          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
-            echo "Attesa della trascrizione sul branch di ingest."
-            for attempt in {1..120}; do
-              git fetch --quiet --depth=1 origin refs/heads/video/minimum-spanning-forest
-              if git cat-file -e "FETCH_HEAD:$folder/words.json" 2>/dev/null; then
-                for file in words.json cuts.yaml; do
-                  git show "FETCH_HEAD:$folder/$file" > "$folder/$file"
-                done
-                break
-              fi
-              sleep 15
-            done
-            test -s "$folder/words.json"
-          fi
-          ruttobit prepare "$folder"
           if [[ -f "$folder/sync_timeline.py" ]]; then
             python "$folder/sync_timeline.py" "$folder"
           fi
