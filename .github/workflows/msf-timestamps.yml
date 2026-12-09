@@ -1,0 +1,29 @@
+name: Recupera timestamp MSF
+on:
+  push:
+    branches: [video/minimum-spanning-forest-render]
+    paths: [.github/workflows/msf-timestamps.yml]
+permissions:
+  contents: read
+jobs:
+  timestamps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        id: transcript
+        with:
+          path: |
+            videos/algoritmi-e-strutture-dati/minimum-spanning-forest/words.json
+            videos/algoritmi-e-strutture-dati/minimum-spanning-forest/cuts.yaml
+            videos/algoritmi-e-strutture-dati/minimum-spanning-forest/transcript.txt
+          key: transcript-v1-${{ hashFiles('videos/**/video.yaml') }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: msf-timestamps
+          path: |
+            videos/algoritmi-e-strutture-dati/minimum-spanning-forest/words.json
+            videos/algoritmi-e-strutture-dati/minimum-spanning-forest/cuts.yaml
+            videos/algoritmi-e-strutture-dati/minimum-spanning-forest/transcript.txt
+          if-no-files-found: error
+          retention-days: 7
